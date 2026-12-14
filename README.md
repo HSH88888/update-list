@@ -26,13 +26,13 @@
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
+| **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.1.2 | 412 | 2.3MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.1.2-build42/Rust-llm-pet-v4.1.2-build42.apk) | 2026-12-15 05:30 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.78-ag | 78 | 357KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk) | 2026-12-15 04:41 |
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.10 | 16 | 333KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.10/RustUsbNet-v2.0.10.apk) | 2026-12-15 03:18 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
 | **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.13 | 24 | 8.6MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.13-build21/MyTape-Player-1.1.13-build21.apk) | 2026-12-14 09:00 |
 | **무전기 (Walkie)** | `com.hsh.walkie.server` | 1.0.1 | 2 | 265KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/walkie-v1.0.1/WalkieServer-v1.0.1.apk) | 2026-12-13 20:12 |
 | **업비트 자동매매** | `com.hsh.upbitpaper` | 2.0.1 | 11 | 8.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/upbit-auto-trading-v2.0.1/Upbit-auto-trading-v2.0.1.apk) | 2026-12-13 10:20 |
-| **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.1.0 | 410 | 2.2MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.1.0-build40/Rust-llm-pet-v4.1.0-build40.apk) | 2026-12-12 10:31 |
 | **마이마이 (MyTape)** | `com.hsh.mytape` | 2.0.13 | 45 | 10.1MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-v2.0.13-build53/MyTape-2.0.13-build53.apk) | 2026-12-11 17:16 |
 | **MyTape 3D** | `com.hsh.mytape.d3` | 1.0.3 | 4 | 3.9MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape3d-v1.0.3/MyTape3D-v1.0.3.apk) | 2026-12-11 11:50 |
 | **러스트 브레인 교실** | `com.hsh88888.rustbrain` | 0.2.4 | 9 | 1.9MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-brain-build8/rust-brain-classroom.apk) | 2026-12-09 19:19 |
@@ -113,13 +113,13 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | MyVideo Player | `myvideo-player-v1.0.0` |
 | 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
 | MDIR | `mdir-v1.0.33` |
+| 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.1.2-build42` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
 | RustUsbNet | `rustusbnet-v2.0.10` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
 | MyTape Player | `mytape-player-v1.1.13-build21` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |
 | 업비트 자동매매 | `upbit-auto-trading-v2.0.1` |
-| 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.1.0-build40` |
 | 마이마이 (MyTape) | `mytape-v2.0.13-build53` |
 | MyTape 3D | `mytape3d-v1.0.3` |
 | 러스트 브레인 교실 | `rust-brain-build8` |
