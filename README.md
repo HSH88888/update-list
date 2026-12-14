@@ -30,7 +30,7 @@
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.78-ag | 78 | 357KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk) | 2026-12-15 04:41 |
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.10 | 16 | 333KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.10/RustUsbNet-v2.0.10.apk) | 2026-12-15 03:18 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
-| **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.13 | 24 | 8.6MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.13-build21/MyTape-Player-1.1.13-build21.apk) | 2026-12-14 09:00 |
+| **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.14 | 25 | 8.7MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.14/MyTape-Player-1.1.14.apk) | 2026-12-15 07:45 |
 | **무전기 (Walkie)** | `com.hsh.walkie.server` | 1.0.1 | 2 | 265KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/walkie-v1.0.1/WalkieServer-v1.0.1.apk) | 2026-12-13 20:12 |
 | **업비트 자동매매** | `com.hsh.upbitpaper` | 2.0.1 | 11 | 8.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/upbit-auto-trading-v2.0.1/Upbit-auto-trading-v2.0.1.apk) | 2026-12-13 10:20 |
 | **마이마이 (MyTape)** | `com.hsh.mytape` | 2.0.13 | 45 | 10.1MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-v2.0.13-build53/MyTape-2.0.13-build53.apk) | 2026-12-11 17:16 |
@@ -117,7 +117,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
 | RustUsbNet | `rustusbnet-v2.0.10` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
-| MyTape Player | `mytape-player-v1.1.13-build21` |
+| MyTape Player | `mytape-player-v1.1.14` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |
 | 업비트 자동매매 | `upbit-auto-trading-v2.0.1` |
 | 마이마이 (MyTape) | `mytape-v2.0.13-build53` |
