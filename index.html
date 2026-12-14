@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>HSH88888 — 프로젝트 현황판 · 앱 업데이트</title>
+<meta name="description" content="황세환(HSH88888)의 전체 GitHub 프로젝트 현황과 앱 최신 APK 다운로드 허브">
+<style>
+  :root{
+    --bg:#0f1216; --bg2:#12161c; --panel:#171c23; --panel2:#1d232c; --line:#28303a; --line2:#333d49;
+    --ink:#e9eef5; --ink2:#b3bdcb; --mute:#7f8b9b;
+    --amber:#ffc247; --amber-bg:#2b2210; --amber-line:#4d3c15;
+    --green:#57d98a; --green-bg:#10261a; --green-line:#1e5232;
+    --blue:#79b8ff; --blue-bg:#10203a; --blue-line:#1d3b66;
+    --red:#ff8f7a; --red-bg:#2a1512; --red-line:#5a2a22;
+    --mono:ui-monospace,SFMono-Regular,"JetBrains Mono",Menlo,Consolas,monospace;
+    --sans:"Pretendard",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    --shadow:0 10px 26px -20px #000;
+    --radius:14px;
+  }
+  html[data-theme="light"]{
+    --bg:#f4f1e9; --bg2:#f0ece2; --panel:#fffdf8; --panel2:#f8f4ea; --line:#e3dccd; --line2:#d3c9b6;
+    --ink:#1b1e23; --ink2:#4c525c; --mute:#7e848e;
+    --amber:#8f6100; --amber-bg:#fdf1d3; --amber-line:#e8c887;
+    --green:#1c7a44; --green-bg:#e3f4e9; --green-line:#a9d8bb;
+    --blue:#17548f; --blue-bg:#e4eefa; --blue-line:#b9d3ef;
+    --red:#a2371f; --red-bg:#fbe9e5; --red-line:#eec0b6;
+    --shadow:0 1px 0 rgba(27,30,35,.05),0 8px 22px -18px rgba(27,30,35,.5);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);
+    font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(var(--line) .9px,transparent .9px);background-size:26px 26px;
+    padding-bottom:40px;overflow-x:hidden;
+  }
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  .mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+  a{color:inherit}
+
+  header{padding:26px 0 8px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+  .kicker .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-bg)}
+  h1{margin:10px 0 4px;font-size:clamp(25px,6.6vw,34px);line-height:1.16;letter-spacing:-.02em;font-weight:800}
+  h1 .slash{color:var(--amber)}
+  .sub{margin:0;color:var(--ink2);font-size:13.5px;max-width:64ch}
+  .sub b{color:var(--ink);font-weight:600}
+
+  .topbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}
+  .btn{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:10px;
+    border:1px solid var(--line);background:var(--panel);color:var(--ink2);font-size:12.5px;
+    text-decoration:none;cursor:pointer;font-family:inherit;transition:.14s}
+  .btn:hover{border-color:var(--line2);color:var(--ink);background:var(--panel2)}
+  .btn svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .btn.icon{padding:8px 10px}
+
+  .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+  @media(max-width:560px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+  .stat .k{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-family:var(--mono)}
+  .stat .v{font-size:21px;font-weight:750;letter-spacing:-.02em;margin-top:2px}
+  .stat .v small{font-size:11.5px;font-weight:500;color:var(--mute);letter-spacing:0}
+
+  section{margin-top:30px}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  h2{margin:0;font-size:17px;letter-spacing:-.01em;font-weight:750;display:flex;align-items:center;gap:8px}
+  h2 .n{font-family:var(--mono);font-size:11.5px;font-weight:600;color:var(--amber);
+    background:var(--amber-bg);border:1px solid var(--amber-line);padding:1px 7px;border-radius:999px}
+  .sec-note{font-size:12px;color:var(--mute)}
+
+  /* 앱 카드 */
+  .apps{display:grid;grid-template-columns:repeat(auto-fill,minmax(292px,1fr));gap:12px}
+  .app{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;gap:9px;min-width:0}
+  .app-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .app-name{font-size:15.5px;font-weight:700;letter-spacing:-.01em;line-height:1.3}
+  .app-sub{font-size:12px;color:var(--mute);margin-top:1px}
+  .ver{font-family:var(--mono);font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;
+    background:var(--green-bg);border:1px solid var(--green-line);color:var(--green);white-space:nowrap}
+  .app-notes{font-size:12.5px;color:var(--ink2);margin:0;display:-webkit-box;-webkit-line-clamp:3;
+    -webkit-box-orient:vertical;overflow:hidden}
+  .app-meta{display:flex;flex-wrap:wrap;gap:6px;font-size:11px;color:var(--mute);font-family:var(--mono)}
+  .tag{border:1px solid var(--line);border-radius:6px;padding:1px 6px;background:var(--panel2);color:var(--ink2)}
+  .tag.p{color:var(--blue);border-color:var(--blue-line);background:var(--blue-bg)}
+  .tag.x{color:var(--amber);border-color:var(--amber-line);background:var(--amber-bg)}
+  .app-foot{display:flex;gap:7px;align-items:center;margin-top:auto;padding-top:4px;flex-wrap:wrap}
+  .dl{flex:1 1 auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    background:var(--amber);color:#1b1405;border:1px solid var(--amber);border-radius:9px;
+    padding:8px 10px;font-size:12.5px;font-weight:700;text-decoration:none;min-width:0}
+  .dl:hover{filter:brightness(1.06)}
+  .dl svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .dl small{font-weight:600;opacity:.7;font-family:var(--mono);font-size:11px}
+  .alt{display:inline-flex;align-items:center;gap:5px;padding:7px 9px;border-radius:9px;border:1px solid var(--line);
+    background:var(--panel2);color:var(--ink2);text-decoration:none;font-size:12px;white-space:nowrap}
+  .alt:hover{color:var(--ink);border-color:var(--line2)}
+
+  /* 목록 도구 */
+  .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+  .search{position:relative;flex:1 1 240px;min-width:0}
+  .search input{width:100%;padding:10px 34px 10px 34px;border-radius:10px;border:1px solid var(--line);
+    background:var(--panel);color:var(--ink);font-family:inherit;font-size:13.5px;outline:none}
+  .search input:focus{border-color:var(--amber-line);box-shadow:0 0 0 3px var(--amber-bg)}
+  .search svg.ic{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;
+    fill:none;stroke:var(--mute);stroke-width:2;stroke-linecap:round}
+  .search button{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;
+    color:var(--mute);cursor:pointer;font-size:16px;line-height:1;padding:4px 6px}
+  .chips{display:flex;gap:6px;flex-wrap:wrap}
+  .chip{border:1px solid var(--line);background:var(--panel);color:var(--ink2);border-radius:999px;
+    padding:6px 11px;font-size:12px;cursor:pointer;font-family:inherit;transition:.12s;white-space:nowrap}
+  .chip:hover{border-color:var(--line2);color:var(--ink)}
+  .chip[aria-pressed="true"]{background:var(--amber-bg);border-color:var(--amber-line);color:var(--amber);font-weight:650}
+  .count{font-size:12px;color:var(--mute);font-family:var(--mono);margin-left:auto}
+
+  /* 프로젝트 목록 */
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
+  @media(max-width:700px){.grid{grid-template-columns:1fr}}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px;
+    display:flex;flex-direction:column;gap:7px;min-width:0}
+  .card:hover{border-color:var(--line2)}
+  .c-top{display:flex;align-items:center;gap:7px;min-width:0}
+  .c-name{font-family:var(--mono);font-size:13px;font-weight:650;letter-spacing:-.01em;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .c-name a{text-decoration:none;border-bottom:1px solid transparent}
+  .c-name a:hover{border-bottom-color:var(--line2)}
+  .lock{flex:none;width:12px;height:12px;fill:none;stroke:var(--amber);stroke-width:2}
+  .c-desc{font-size:12.5px;color:var(--ink2);margin:0;min-height:2.6em;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .c-meta{display:flex;flex-wrap:wrap;gap:5px;font-size:10.5px;font-family:var(--mono);color:var(--mute);margin-top:auto}
+  .c-meta .tag{padding:0 5px}
+  .empty{padding:30px 10px;text-align:center;color:var(--mute);font-size:13px;display:none}
+
+  footer{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);color:var(--mute);font-size:11.5px;line-height:1.7}
+  .banner{display:none;margin-top:14px;padding:10px 12px;border-radius:10px;font-size:12.5px;
+    background:var(--red-bg);border:1px solid var(--red-line);color:var(--red)}
+  .banner.show{display:block}
+  .banner code{font-family:var(--mono);font-size:11.5px}
+  .skel{height:118px;border-radius:12px;border:1px solid var(--line);background:
+    linear-gradient(100deg,var(--panel) 30%,var(--panel2) 50%,var(--panel) 70%);background-size:200% 100%;
+    animation:sh 1.2s linear infinite}
+  @keyframes sh{to{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="kicker"><span class="dot"></span>HSH88888 · 프로젝트 현황판 · 앱 업데이트 허브</span>
+    <h1>내 프로젝트 <span class="slash">/</span> 앱 업데이트</h1>
+    <p class="sub">황세환(@HSH88888)의 GitHub 프로젝트 전체 현황과, 각 앱의 <b>최신 APK 내려받기</b>를 한곳에 모았습니다.
+      앱들은 <code class="mono">versions.json</code> 하나만 읽어 새 버전을 확인할 수 있습니다.</p>
+    <div class="topbar">
+      <a class="btn" href="https://github.com/HSH88888/update-list" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg> 저장소</a>
+      <a class="btn" href="https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg> versions.json</a>
+      <a class="btn" href="https://github.com/HSH88888/update-list/releases" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></svg> 릴리스</a>
+      <button class="btn icon" id="theme" title="밝게/어둡게" aria-label="밝게/어둡게">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg></a>
+    </div>
+    <div class="stats" id="stats">
+      <div class="stat"><div class="k">저장소</div><div class="v" id="s-repos">–</div></div>
+      <div class="stat"><div class="k">배포 앱</div><div class="v" id="s-apps">–</div></div>
+      <div class="stat"><div class="k">최근 7일 활동</div><div class="v" id="s-recent">–</div></div>
+      <div class="stat"><div class="k">비공개</div><div class="v" id="s-private">–</div></div>
+    </div>
+    <div class="banner" id="banner">데이터를 불러오지 못했습니다. <code>versions.json</code>·<code>projects.json</code>을
+      같은 폴더에 두거나 GitHub Pages 주소로 열어 주세요.</div>
+  </header>
+
+  <section id="sec-apps">
+    <div class="sec-head">
+      <h2>앱 업데이트 <span class="n" id="n-apps">–</span></h2>
+      <span class="sec-note">최신 버전 APK 하나씩 · 비공개 저장소는 APK만 배포</span>
+    </div>
+    <div class="apps" id="apps"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+  </section>
+
+  <section id="sec-projects">
+    <div class="sec-head">
+      <h2>전체 프로젝트 <span class="n" id="n-projects">–</span></h2>
+      <span class="sec-note" id="stamp"></span>
+    </div>
+    <div class="tools">
+      <div class="search">
+        <svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg>
+        <input id="q" type="search" placeholder="이름·설명·언어로 찾기" autocomplete="off" aria-label="저장소 찾기">
+        <button id="clear" aria-label="지우기" hidden>×</button>
+      </div>
+      <div class="chips" id="cats"></div>
+      <button class="chip" id="priv" aria-pressed="false">비공개만</button>
+      <button class="chip" id="sort" aria-pressed="false">이름순</button>
+      <span class="count" id="shown"></span>
+    </div>
+    <div class="grid" id="projects"></div>
+    <p class="empty" id="empty">그런 프로젝트는 없어 — 다른 말로 찾아봐.</p>
+  </section>
+
+  <footer>
+    <div>깃허브 <span class="mono">@HSH88888</span>에서 <span class="mono" id="f-stamp">2026-12-15 07:30 KST</span>에 읽은 값입니다.
+      버전은 최신 릴리스 태그, <span class="mono">push</span>는 마지막 푸시 시각(한국 시간).</div>
+    <div>APK는 이 저장소의 릴리스 자산입니다 — 소스가 비공개인 앱도 여기서는 내려받을 수 있습니다.</div>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ── 테마 ─────────────────────────── */
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('ul-theme'); } catch (e) {}
+  var mq = window.matchMedia('(prefers-color-scheme: light)');
+  function applyTheme(t) {
+    if (t === 'light' || t === 'dark') root.setAttribute('data-theme', t);
+    else {
+      root.removeAttribute('data-theme');
+      if (mq.matches) root.setAttribute('data-theme', 'light');
+      else root.setAttribute('data-theme', 'dark');
+    }
+  }
+  applyTheme(saved);
+  mq.addEventListener('change', function () { if (!saved) applyTheme(null); });
+  $('theme').addEventListener('click', function () {
+    var now = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+    saved = now; try { localStorage.setItem('ul-theme', now); } catch (e) {}
+    applyTheme(now);
+  });
+
+  /* ── 도우미 ───────────────────────── */
+  var KST = 9 * 3600 * 1000;
+  function d(iso) { return iso ? new Date(iso) : null; }
+  function fmtDate(iso) {
+    var t = d(iso); if (!t) return '–';
+    var k = new Date(t.getTime() + KST);
+    var p = function (n) { return (n < 10 ? '0' : '') + n; };
+    return p(k.getUTCMonth() + 1) + '-' + p(k.getUTCDate()) + ' ' + p(k.getUTCHours()) + ':' + p(k.getUTCMinutes());
+  }
+  function ago(iso) {
+    var t = d(iso); if (!t) return '';
+    var s = (Date.now() - t.getTime()) / 1000;
+    if (s < 3600) return Math.max(1, Math.floor(s / 60)) + '분 전';
+    if (s < 86400) return Math.floor(s / 3600) + '시간 전';
+    var dd = Math.floor(s / 86400);
+    if (dd < 31) return dd + '일 전';
+    if (dd < 365) return Math.floor(dd / 30) + '개월 전';
+    return Math.floor(dd / 365) + '년 전';
+  }
+  function size(n) {
+    if (!n && n !== 0) return '';
+    if (n < 1024) return n + 'B';
+    if (n < 1048576) return (n / 1024).toFixed(0) + 'KB';
+    return (n / 1048576).toFixed(1) + 'MB';
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  var DL = '<svg viewBox="0 0 24 24"><path d="M12 3v11m0 0 4-4m-4 4-4-4M4.5 20h15"/></svg>';
+
+  /* ── 앱 카드 ──────────────────────── */
+  function renderApps(v) {
+    var box = $('apps');
+    var apps = (v.apps || []).slice().sort(function (a, b) {
+      return (d(b.updated_at) || 0) - (d(a.updated_at) || 0);
+    });
+    $('n-apps').textContent = apps.length;
+    $('s-apps').textContent = apps.length;
+    box.innerHTML = apps.map(function (a) {
+      var dl = a.downloads && a.downloads.length
+        ? a.downloads.map(function (x) {
+            return '<a class="dl" href="' + esc(x.apk_url) + '" download>' + DL + esc(x.label) +
+              ' <small>' + esc(size(x.apk_size)) + '</small></a>';
+          }).join('')
+        : '<a class="dl" href="' + esc(a.apk_url) + '" download>' + DL + 'APK 내려받기 <small>' +
+          esc(size(a.apk_size)) + '</small></a>';
+      return '<article class="app">' +
+        '<div class="app-top"><div style="min-width:0">' +
+          '<div class="app-name">' + esc(a.name) + '</div>' +
+          '<div class="app-sub">' + esc(a.subtitle || '') + '</div></div>' +
+          '<span class="ver">v' + esc(a.latest_version) + '</span></div>' +
+        (a.notes ? '<p class="app-notes">' + esc(a.notes) + '</p>' : '') +
+        '<div class="app-meta">' +
+          '<span class="tag">code ' + esc(a.version_code) + '</span>' +
+          '<span class="tag">' + esc(a.package) + '</span>' +
+          (a.source === 'private' ? '<span class="tag x">비공개 소스</span>' : '<span class="tag p">공개</span>') +
+          '<span>' + esc(fmtDate(a.updated_at)) + ' · ' + esc(ago(a.updated_at)) + '</span>' +
+        '</div>' +
+        '<div class="app-foot">' + dl +
+          '<a class="alt" href="' + esc(a.release_url) + '" target="_blank" rel="noopener">릴리스</a>' +
+          '<a class="alt" href="' + esc(a.repo) + '" target="_blank" rel="noopener">저장소</a>' +
+        '</div></article>';
+    }).join('');
+  }
+
+  /* ── 프로젝트 목록 ────────────────── */
+  var all = [], filterCat = '전체', onlyPrivate = false, nameSort = false;
+  var q = $('q'), clearBtn = $('clear'), empty = $('empty');
+
+  function cats(list) {
+    var m = {}, order = [];
+    list.forEach(function (p) {
+      var c = p.category || '기타';
+      if (!m[c]) { m[c] = 0; order.push(c); }
+      m[c]++;
+    });
+    order.sort(function (a, b) { return m[b] - m[a]; });
+    var box = $('cats');
+    box.innerHTML = ['전체'].concat(order).map(function (c) {
+      return '<button class="chip" data-cat="' + esc(c) + '" aria-pressed="' + (c === filterCat) + '">' +
+        esc(c) + (c === '전체' ? '' : ' ' + m[c]) + '</button>';
+    }).join('');
+    Array.prototype.forEach.call(box.querySelectorAll('.chip'), function (b) {
+      b.addEventListener('click', function () {
+        filterCat = b.getAttribute('data-cat');
+        Array.prototype.forEach.call(box.querySelectorAll('.chip'), function (o) {
+          o.setAttribute('aria-pressed', o === b ? 'true' : 'false');
+        });
+        apply();
+      });
+    });
+  }
+
+  function card(p) {
+    var priv = p.visibility === 'private';
+    return '<article class="card">' +
+      '<div class="c-top">' +
+        (priv ? '<svg class="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>' : '') +
+        '<span class="c-name"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.name) + '</a></span>' +
+        (p.latest_release ? '<span class="tag mono" style="margin-left:auto">' + esc(p.latest_release) + '</span>' : '') +
+      '</div>' +
+      '<p class="c-desc">' + esc(p.description) + '</p>' +
+      '<div class="c-meta">' +
+        '<span class="tag">' + esc(p.category) + '</span>' +
+        (p.language ? '<span class="tag">' + esc(p.language) + '</span>' : '') +
+        '<span class="tag">' + (priv ? '비공개' : '공개') + '</span>' +
+        '<span>push ' + esc(fmtDate(p.pushed_at)) + '</span>' +
+        '<span>· ' + esc(ago(p.pushed_at)) + '</span>' +
+      '</div></article>';
+  }
+
+  function apply() {
+    var term = (q.value || '').trim().toLowerCase();
+    var words = term ? term.split(/\s+/) : [];
+    var list = all.filter(function (p) {
+      if (filterCat !== '전체' && p.category !== filterCat) return false;
+      if (onlyPrivate && p.visibility !== 'private') return false;
+      if (!words.length) return true;
+      var hay = [p.name, p.description, p.language, p.category, p.latest_release]
+        .join(' ').toLowerCase();
+      return words.every(function (w) { return hay.indexOf(w) !== -1; });
+    });
+    if (nameSort) list.sort(function (a, b) { return a.name.localeCompare(b.name); });
+    $('projects').innerHTML = list.map(card).join('');
+    $('shown').textContent = list.length + ' / ' + all.length;
+    empty.style.display = list.length ? 'none' : 'block';
+    clearBtn.hidden = !term;
+  }
+  q.addEventListener('input', apply);
+  clearBtn.addEventListener('click', function () { q.value = ''; apply(); q.focus(); });
+  $('priv').addEventListener('click', function () {
+    onlyPrivate = !onlyPrivate;
+    this.setAttribute('aria-pressed', onlyPrivate);
+    apply();
+  });
+  $('sort').addEventListener('click', function () {
+    nameSort = !nameSort;
+    this.setAttribute('aria-pressed', nameSort);
+    apply();
+  });
+
+  function renderProjects(list) {
+    all = list.slice().sort(function (a, b) {
+      return (d(b.pushed_at) || 0) - (d(a.pushed_at) || 0);
+    });
+    $('n-projects').textContent = all.length;
+    $('s-repos').textContent = all.length;
+    $('s-private').textContent = all.filter(function (p) { return p.visibility === 'private'; }).length;
+    $('s-recent').textContent = all.filter(function (p) { return p.days_since_push <= 7; }).length;
+    $('stamp').textContent = '푸시 최신순';
+    if (all.length && all[0].pushed_at) $('f-stamp').textContent = fmtDate(all[0].pushed_at) + ' KST 기준';
+    cats(all);
+    apply();
+  }
+
+  /* ── 불러오기 ─────────────────────── */
+  function getJSON(name) {
+    var bust = '?v=' + Date.now();
+    return fetch(name + bust, { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error(name + ' ' + r.status);
+      return r.json();
+    });
+  }
+  Promise.all([getJSON('versions.json'), getJSON('projects.json')]).then(function (res) {
+    renderApps(res[0]);
+    renderProjects(res[1]);
+  }).catch(function (err) {
+    $('banner').classList.add('show');
+    $('apps').innerHTML = '';
+    $('projects').innerHTML = '';
+    $('shown').textContent = '';
+    console.error(err);
+  });
+})();
+</script>
+</body>
+</html>

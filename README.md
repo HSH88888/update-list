@@ -1,0 +1,135 @@
+# update-list — 프로젝트 현황판 · 앱 업데이트 허브
+
+[@HSH88888](https://github.com/HSH88888)의 GitHub 프로젝트 **전체 현황**과, 각 앱의 **최신 APK 내려받기**를
+한곳에 모은 저장소입니다. 소스가 비공개인 앱도 여기서 APK만 받아 갈 수 있습니다.
+
+- **현황판(웹)**: <https://hsh88888.github.io/update-list/>
+- **앱이 읽는 주소**: <https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json>
+- **전체 저장소 데이터**: [`projects.json`](projects.json) · **앱 버전 데이터**: [`versions.json`](versions.json)
+
+## 지금 상태
+
+| | |
+|---|---|
+| 저장소 | **81개** (공개 68 · 비공개 13) |
+| 최근 7일 안에 푸시된 곳 | **26개** |
+| 여기서 배포 중인 앱 | **13개** |
+| 분류 | 게임·실험 37 · 앱·도구 35 · LLM·판단 뇌 6 · 자동매매 3 |
+| 데이터 기준 | 2026-12-15 07:18 KST |
+
+## 앱 최신 버전
+
+모두 이 저장소의 릴리스 자산입니다. 구버전은 올리지 않고 **앱마다 최신 1개**만 둡니다.
+
+| 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
+|---|---|---|---|---|---|---|---|
+| **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
+| **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
+| **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
+| **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.78-ag | 78 | 357KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk) | 2026-12-15 04:41 |
+| **RustUsbNet** | `com.hsh.usbnet` | 2.0.10 | 16 | 333KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.10/RustUsbNet-v2.0.10.apk) | 2026-12-15 03:18 |
+| **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
+| **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.13 | 24 | 8.6MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.13-build21/MyTape-Player-1.1.13-build21.apk) | 2026-12-14 09:00 |
+| **무전기 (Walkie)** | `com.hsh.walkie.server` | 1.0.1 | 2 | 265KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/walkie-v1.0.1/WalkieServer-v1.0.1.apk) | 2026-12-13 20:12 |
+| **업비트 자동매매** | `com.hsh.upbitpaper` | 2.0.1 | 11 | 8.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/upbit-auto-trading-v2.0.1/Upbit-auto-trading-v2.0.1.apk) | 2026-12-13 10:20 |
+| **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.1.0 | 410 | 2.2MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.1.0-build40/Rust-llm-pet-v4.1.0-build40.apk) | 2026-12-12 10:31 |
+| **마이마이 (MyTape)** | `com.hsh.mytape` | 2.0.13 | 45 | 10.1MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-v2.0.13-build53/MyTape-2.0.13-build53.apk) | 2026-12-11 17:16 |
+| **MyTape 3D** | `com.hsh.mytape.d3` | 1.0.3 | 4 | 3.9MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape3d-v1.0.3/MyTape3D-v1.0.3.apk) | 2026-12-11 11:50 |
+| **러스트 브레인 교실** | `com.hsh88888.rustbrain` | 0.2.4 | 9 | 1.9MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-brain-build8/rust-brain-classroom.apk) | 2026-12-09 19:19 |
+
+## versions.json 규격
+
+앱은 이 파일 하나만 받아 자기 버전과 비교하면 됩니다.
+
+```json
+{
+  "schema": 1,
+  "updated_at": "2026-12-15T07:30:00+09:00",
+  "apps": [
+    {
+      "id": "mdir",
+      "name": "MDIR",
+      "package": "com.hsh.mdir",
+      "latest_version": "1.0.33",
+      "version_code": 34,
+      "apk_url": "https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk",
+      "release_url": "https://github.com/HSH88888/update-list/releases/tag/mdir-v1.0.33",
+      "updated_at": "2026-12-14T21:53:04Z",
+      "notes": "이번 버전에서 바뀐 것",
+      "apk_size": 488295,
+      "apk_sha256": "3207586f…",
+      "source": "public"
+    }
+  ]
+}
+```
+
+### 필드
+
+| 필드 | 설명 |
+|---|---|
+| `id` | 앱을 가리키는 짧은 이름 (`mdir`, `mytape-player`, …) |
+| `name` · `subtitle` · `category` | 화면에 보여 줄 이름과 분류 |
+| `package` | 안드로이드 패키지명 — 앱이 자기를 찾을 때 씀 |
+| `latest_version` / `version_code` | 최신 `versionName` / `versionCode` |
+| `apk_url` | APK 직접 내려받기 주소 (이 저장소 릴리스 자산) |
+| `release_url` | 릴리스 페이지 |
+| `updated_at` | 릴리스 시각 (UTC, ISO 8601) |
+| `notes` | 이번 버전에서 바뀐 것 |
+| `apk_size` · `apk_sha256` | 파일 크기(바이트)와 SHA-256 — 내려받은 뒤 검사용 |
+| `source` | `public` / `private` — `private`면 소스는 비공개이고 APK만 배포 |
+| `downloads[]` | 파일이 여러 개인 앱(무전기 서버/접속자)의 목록 |
+
+### 앱에서 확인하는 법 (Rust 예)
+
+```rust
+let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json")
+    .call()?.into_string()?;
+// apps[] 에서 package 가 com.hsh.mdir 인 항목을 찾아
+// version_code > 내 versionCode 이면 apk_url 로 내려받는다.
+```
+
+## projects.json
+
+전체 저장소 메타데이터입니다. 소스 코드는 담지 않습니다.
+
+| 필드 | 설명 |
+|---|---|
+| `name` · `url` | 저장소 이름과 주소 |
+| `description` | 한 줄 설명 (비공개 저장소는 이름·설명만) |
+| `visibility` | `public` / `private` |
+| `language` | 주 언어 |
+| `created_at` · `pushed_at` | 만든 시각 · 마지막 푸시 시각 (UTC) |
+| `latest_release` · `latest_release_at` | 최신 릴리스 태그와 시각 |
+| `category` | `앱·도구` / `LLM·판단 뇌` / `자동매매` / `게임·실험` |
+| `days_since_push` | 마지막 푸시로부터 지난 날 수 |
+
+## 릴리스 태그 규칙
+
+`{앱 id}-v{버전}` 꼴로 답니다. 여러 파일이면 같은 릴리스에 자산으로 붙입니다.
+
+| 앱 | 태그 |
+|---|---|
+| MyVideo Player | `myvideo-player-v1.0.0` |
+| 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
+| MDIR | `mdir-v1.0.33` |
+| 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
+| RustUsbNet | `rustusbnet-v2.0.10` |
+| Diagram Brain | `diagrams-brain-v2.1.4-build7` |
+| MyTape Player | `mytape-player-v1.1.13-build21` |
+| 무전기 (Walkie) | `walkie-v1.0.1` |
+| 업비트 자동매매 | `upbit-auto-trading-v2.0.1` |
+| 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.1.0-build40` |
+| 마이마이 (MyTape) | `mytape-v2.0.13-build53` |
+| MyTape 3D | `mytape3d-v1.0.3` |
+| 러스트 브레인 교실 | `rust-brain-build8` |
+
+## 운영 규칙
+
+1. **앱마다 최신 것 하나만** 올립니다. 구버전 APK는 지웁니다.
+2. 비공개 저장소는 **소스·커밋을 공개하지 않고** APK와 버전 메타데이터만 냅니다.
+3. 새 버전을 내면 ① 이 저장소에 릴리스 생성 → ② `versions.json` 갱신 → ③ `projects.json`의 버전·푸시 시각 갱신 순서로 합니다.
+4. 현황판(`index.html`)은 두 JSON을 브라우저에서 직접 읽으므로, JSON만 고치면 화면도 같이 바뀝니다.
+
+---
+데이터 갱신: 2026-12-15T07:30:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
