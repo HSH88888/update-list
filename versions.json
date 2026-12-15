@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-16T08:16:59+09:00",
+ "updated_at": "2026-12-16T08:52:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -81,16 +81,16 @@
    "repo": "https://github.com/HSH88888/mytape-player",
    "source": "private",
    "package": "com.hsh.mytapeplayer",
-   "latest_version": "1.1.17",
-   "version_code": 28,
-   "updated_at": "2026-12-16T08:16:59+09:00",
-   "notes": "포커스를 내준 뒤 스스로 다시 틀지 않음 — 지도 앱(네이버 지도) 마이크 “다른 앱에서 오디오 사용 중” 수정, 알림·잠금도 멈춤으로",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.17/MyTape-Player-1.1.17.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mytape-player-v1.1.17",
+   "latest_version": "1.1.18",
+   "version_code": 29,
+   "updated_at": "2026-12-16T08:52:00+09:00",
+   "notes": "⚙ 설정 [기록 보기]·기록 창 [복사] 추가 — 오디오 포커스(change 숫자값·granted/denied)·AudioTrack play/pause·MediaSession 상태·마이크 소스(MIC·VOICE_RECOGNITION·HOTWORD) 기록 보강",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.18/MyTape-Player-1.1.18.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mytape-player-v1.1.18",
    "apk_size": 9083880,
-   "apk_sha256": "ac1f34d005c87037f5b7bbdb09fd1dbb6bbebb1a6bb3b08d7873290ac42703d7",
+   "apk_sha256": "49e2103a327d4712e743648d88eaa523240d2359fcf27ab182a7adafb4f67ecd",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포",
-   "source_release_url": "https://github.com/HSH88888/mytape-player/releases/tag/v1.1.17"
+   "source_release_url": "https://github.com/HSH88888/mytape-player/releases/tag/v1.1.18"
   },
   {
    "id": "mytape",
