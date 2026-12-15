@@ -23,7 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
-| **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.0 | 1 | 745KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.0/InconvenientHome-v1.0.0.apk) | 2026-12-15 12:51 |
+| **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.1 | 2 | 1.5MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.1/InconvenientHome-v1.0.1.apk) | 2026-12-15 17:06 |
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |

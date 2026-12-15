@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-15T12:52:00+09:00",
+ "updated_at": "2026-12-15T17:06:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -277,15 +277,15 @@
    "repo": "https://github.com/HSH88888/Uncomfortable-Home",
    "source": "public",
    "package": "com.hsh.inconvenienthome",
-   "latest_version": "1.0.0",
-   "version_code": 1,
-   "updated_at": "2026-12-15T03:51:09Z",
-   "notes": "첫 빌드 — 2열 할 일, 요일+시계, 달력·마이크·완료, 전화·문자·카톡, 초성 앱 목록, 흑백 위젯. 순수 Rust 두뇌 + 얇은 Java 껍데기, 약 745KB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.0/InconvenientHome-v1.0.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.0",
-   "apk_size": 762889,
-   "apk_sha256": "6507fd2dc6a3a9e667b7eef02af855aa190035eedc0017b73d5e3f16a57eeae1",
-   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.0"
+   "latest_version": "1.0.1",
+   "version_code": 2,
+   "updated_at": "2026-12-15T08:06:00Z",
+   "notes": "백지 자유 배치 — 홈의 모든 요소를 꾹 눌러 끌어 원하는 자리로(정규화 좌표로 Rust 코어에 저장, 기본 배치는 v1.0.0 그대로). 화 16:42 탭 → 큰 시계 토글(큰 시계도 드래그). 설정에 기본 배치로 되돌리기. 글꼴 다섯 벌(고딕·명조·타자 D2Coding·손글씨 Gaegu·둥근 Jua, 모두 OFL). 약 1.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.1/InconvenientHome-v1.0.1.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.1",
+   "apk_size": 1570370,
+   "apk_sha256": "f9a3cf233f8510e83e2a11a57f04bbf07aa16fea4776db52410f7ba3f2ee52cb",
+   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.1"
   }
  ]
 }
