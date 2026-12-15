@@ -29,7 +29,7 @@
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
 | **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.1.2 | 412 | 2.3MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.1.2-build42/Rust-llm-pet-v4.1.2-build42.apk) | 2026-12-15 05:30 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.78-ag | 78 | 357KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk) | 2026-12-15 04:41 |
-| **RustUsbNet** | `com.hsh.usbnet` | 2.0.10 | 16 | 333KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.10/RustUsbNet-v2.0.10.apk) | 2026-12-15 03:18 |
+| **RustUsbNet** | `com.hsh.usbnet` | 2.0.11 | 17 | 337KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.11/RustUsbNet-v2.0.11.apk) | 2026-12-15 17:14 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
 | **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.14 | 25 | 8.7MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.14/MyTape-Player-1.1.14.apk) | 2026-12-15 07:45 |
 | **무전기 (Walkie)** | `com.hsh.walkie.server` | 1.0.1 | 2 | 265KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/walkie-v1.0.1/WalkieServer-v1.0.1.apk) | 2026-12-13 20:12 |
@@ -117,7 +117,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | MDIR | `mdir-v1.0.33` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.1.2-build42` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
-| RustUsbNet | `rustusbnet-v2.0.10` |
+| RustUsbNet | `rustusbnet-v2.0.11` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
 | MyTape Player | `mytape-player-v1.1.14` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |

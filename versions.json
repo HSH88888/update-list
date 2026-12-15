@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-15T17:12:00+09:00",
+ "updated_at": "2026-12-15T17:15:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -135,15 +135,15 @@
    "repo": "https://github.com/HSH88888/Rust-usb-net-oneweb",
    "source": "public",
    "package": "com.hsh.usbnet",
-   "latest_version": "2.0.10",
-   "version_code": 16,
-   "updated_at": "2026-12-14T18:18:01Z",
-   "notes": "한앱 데이터 통합, USB-C로 새 버전 전송, QUIC 차단·흐름 제어 2MB, VPN underlying 수정",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.10/RustUsbNet-v2.0.10.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/rustusbnet-v2.0.10",
-   "apk_size": 340919,
-   "apk_sha256": "623508818f93654de4f7d5df57c9a1cfb1bb559215b82a6f31e96e882d956e5c",
-   "source_release_url": "https://github.com/HSH88888/Rust-usb-net-oneweb/releases/tag/v2.0.10"
+   "latest_version": "2.0.11",
+   "version_code": 17,
+   "updated_at": "2026-12-15T08:14:39Z",
+   "notes": "제목줄 [업데이트] 버튼(versions.json 확인·새 판이면 APK 바로 받기), IPv6 블랙홀 누수 차단, 차단 VPN 재구성 틈 없앰",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.11/RustUsbNet-v2.0.11.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/rustusbnet-v2.0.11",
+   "apk_size": 345015,
+   "apk_sha256": "99f9f458ac40a4ac629c638880a322818278c439bf6cdcec64566cea0ea7d4b3",
+   "source_release_url": "https://github.com/HSH88888/Rust-usb-net-oneweb/releases/tag/v2.0.11"
   },
   {
    "id": "my-browser",
