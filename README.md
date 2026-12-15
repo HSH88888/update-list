@@ -11,11 +11,11 @@
 
 | | |
 |---|---|
-| 저장소 | **81개** (공개 68 · 비공개 13) |
-| 최근 7일 안에 푸시된 곳 | **26개** |
-| 여기서 배포 중인 앱 | **13개** |
-| 분류 | 게임·실험 37 · 앱·도구 35 · LLM·판단 뇌 6 · 자동매매 3 |
-| 데이터 기준 | 2026-12-15 07:18 KST |
+| 저장소 | **82개** (공개 69 · 비공개 13) |
+| 최근 7일 안에 푸시된 곳 | **27개** |
+| 여기서 배포 중인 앱 | **14개** |
+| 분류 | 게임·실험 37 · 앱·도구 36 · LLM·판단 뇌 6 · 자동매매 3 |
+| 데이터 기준 | 2026-12-15 12:52 KST |
 
 ## 앱 최신 버전
 
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.0 | 1 | 745KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.0/InconvenientHome-v1.0.0.apk) | 2026-12-15 12:51 |
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
@@ -110,6 +111,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.0` |
 | MyVideo Player | `myvideo-player-v1.0.0` |
 | 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
 | MDIR | `mdir-v1.0.33` |
@@ -132,4 +134,4 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 4. 현황판(`index.html`)은 두 JSON을 브라우저에서 직접 읽으므로, JSON만 고치면 화면도 같이 바뀝니다.
 
 ---
-데이터 갱신: 2026-12-15T07:30:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
+데이터 갱신: 2026-12-15T12:52:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
