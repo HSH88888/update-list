@@ -13,7 +13,7 @@
 |---|---|
 | 저장소 | **83개** (공개 70 · 비공개 13) |
 | 최근 7일 안에 푸시된 곳 | **28개** |
-| 여기서 배포 중인 앱 | **15개** |
+| 여기서 배포 중인 앱 | **17개** |
 | 분류 | 게임·실험 37 · 앱·도구 37 · LLM·판단 뇌 6 · 자동매매 3 |
 | 데이터 기준 | 2026-12-16 13:12 KST |
 
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **포커스폰 (Force Phone)** | `com.focusphone` | 0.2.126 | 126 | 2.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.126/force-phone-0.2.126.apk) | 2026-12-16 17:53 |
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
 | **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.15 | 21 | 594KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.15/PhoneToPhoneTether-v2.0.15.apk) | 2026-12-16 13:05 |
 | **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.8 | 9 | 1.5MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.8/InconvenientHome-v1.0.8.apk) | 2026-12-16 16:52 |
@@ -112,6 +113,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| 포커스폰 (Force Phone) | `force-phone-v0.2.126` |
 | 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.8` |
 | MyVideo Player | `myvideo-player-v1.0.0` |
 | 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
