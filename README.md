@@ -15,7 +15,7 @@
 | 최근 7일 안에 푸시된 곳 | **28개** |
 | 여기서 배포 중인 앱 | **15개** |
 | 분류 | 게임·실험 37 · 앱·도구 37 · LLM·판단 뇌 6 · 자동매매 3 |
-| 데이터 기준 | 2026-12-16 11:47 KST |
+| 데이터 기준 | 2026-12-16 12:32 KST |
 
 ## 앱 최신 버전
 
@@ -24,7 +24,7 @@
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
-| **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.13 | 19 | 590KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.13/PhoneToPhoneTether-v2.0.13.apk) | 2026-12-16 11:45 |
+| **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.14 | 20 | 594KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.14/PhoneToPhoneTether-v2.0.14.apk) | 2026-12-16 12:29 |
 | **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.5 | 6 | 1.5MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.5/InconvenientHome-v1.0.5.apk) | 2026-12-16 12:27 |
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
@@ -119,7 +119,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.1.2-build42` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
 | RustUsbNet | `rustusbnet-v2.0.12` |
-| 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.13` |
+| 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.14` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
 | MyTape Player | `mytape-player-v1.1.19` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |
@@ -136,4 +136,4 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 4. 현황판(`index.html`)은 두 JSON을 브라우저에서 직접 읽으므로, JSON만 고치면 화면도 같이 바뀝니다.
 
 ---
-데이터 갱신: 2026-12-16T11:47:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
+데이터 갱신: 2026-12-16T12:32:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)

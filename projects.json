@@ -1,13 +1,13 @@
 [
  {
   "name": "phone-to-phone-tethering",
-  "description": "폰투폰테더링 — USB-C 한 줄로 두 폰 인터넷 공유 + 고른 앱만 데이터(순수 Rust). v2.0.13에서 데이터 차단 앱(RustUsbNet)과 패키지·저장소를 갈라 나란히 설치",
+  "description": "폰투폰테더링 — USB-C 한 줄로 두 폰 인터넷 공유 + 고른 앱만 데이터(순수 Rust). v2.0.13에서 데이터 차단 앱(RustUsbNet)과 패키지·저장소를 갈라 나란히 설치, v2.0.14에서 USB 16KB 청크·첫 프레임 정렬로 트래픽 몰릴 때 끊김 수정",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-16T02:30:43Z",
-  "pushed_at": "2026-12-16T02:45:42Z",
-  "latest_release": "v2.0.13",
-  "latest_release_at": "2026-12-16T02:45:43Z",
+  "pushed_at": "2026-12-16T03:29:07Z",
+  "latest_release": "v2.0.14",
+  "latest_release_at": "2026-12-16T03:29:07Z",
   "category": "앱·도구",
   "url": "https://github.com/HSH88888/phone-to-phone-tethering",
   "days_since_push": 0

@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-16T11:55:00+09:00",
+ "updated_at": "2026-12-16T12:32:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -153,15 +153,15 @@
    "repo": "https://github.com/HSH88888/phone-to-phone-tethering",
    "source": "public",
    "package": "com.hsh.p2ptether",
-   "latest_version": "2.0.13",
-   "version_code": 19,
-   "updated_at": "2026-12-16T02:45:43Z",
-   "notes": "앱 이름 폰투폰테더링 + 새 런처 아이콘(적응형). 데이터 차단 앱(RustUsbNet)과 패키지·USB 액세서리 모델을 갈라(com.hsh.p2ptether) 한 폰에 나란히 설치된다. 동작·Rust 코어·프로토콜은 같고 기능은 두 탭(USB 인터넷·데이터 차단) 그대로",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.13/PhoneToPhoneTether-v2.0.13.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/p2ptether-v2.0.13",
-   "apk_size": 603607,
-   "apk_sha256": "c0e3874a91d69577de0ca9b919f7510b6b1a095b7e44ba6c1ee250cb0518b98b",
-   "source_release_url": "https://github.com/HSH88888/phone-to-phone-tethering/releases/tag/v2.0.13"
+   "latest_version": "2.0.14",
+   "version_code": 20,
+   "updated_at": "2026-12-16T03:29:07Z",
+   "notes": "트래픽이 몰릴 때 USB 가 끊기던 문제 수정 — USB 한 번에 16KB(USBFS/AOA 커널 상한)씩만 주고받아 바이트 유실로 프레임 경계가 어긋나던 것을 고쳤고(액세서리 쓰기는 실제 쓴 바이트 수 확인), 다시 붙을 때 프레임 중간에서 시작해도 첫 프레임 자리를 찾아 이어 읽습니다. 재연결 뒤 옛 세션도 정리",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.14/PhoneToPhoneTether-v2.0.14.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/p2ptether-v2.0.14",
+   "apk_size": 607703,
+   "apk_sha256": "4d42bbbfd79da3e77cf3f4f6a4fd337e5deac9299ffc5ab3d0c2a7ba7d5aba4c",
+   "source_release_url": "https://github.com/HSH88888/phone-to-phone-tethering/releases/tag/v2.0.14"
   },
   {
    "id": "my-browser",
