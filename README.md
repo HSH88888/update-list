@@ -29,7 +29,7 @@
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
-| **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.2.1 | 421 | 2.4MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.1-build55/Rust-llm-pet-v4.2.1-build55.apk) | 2026-12-16 13:10 |
+| **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.2.1 | 421 | 2.4MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.1-build56/Rust-llm-pet-v4.2.1-build56.apk) | 2026-12-16 13:10 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.78-ag | 78 | 357KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk) | 2026-12-15 04:41 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
 | **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.19 | 30 | 8.7MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.19/MyTape-Player-1.1.19.apk) | 2026-12-16 09:55 |
@@ -116,7 +116,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | MyVideo Player | `myvideo-player-v1.0.0` |
 | 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
 | MDIR | `mdir-v1.0.33` |
-| 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.1-build55` |
+| 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.1-build56` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
 | RustUsbNet | `rustusbnet-v2.0.12` |
 | 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.15` |
