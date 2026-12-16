@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-16T11:47:00+09:00",
+ "updated_at": "2026-12-16T11:55:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -295,15 +295,15 @@
    "repo": "https://github.com/HSH88888/Uncomfortable-Home",
    "source": "public",
    "package": "com.hsh.inconvenienthome",
-   "latest_version": "1.0.3",
-   "version_code": 4,
-   "updated_at": "2026-12-16T02:34:00Z",
-   "notes": "선 자유 이동 — 1dp 선(line1~line3)도 꾹 눌러 끌어 옮긴다. elemAt 이 두 단계로 찾는다(먼저 글자·시계·점 메뉴, 하나도 안 맞았을 때만 선). 잡는 자리는 최소 36dp 라 1dp 선도 편하게 잡히고 글자 터치는 뺏기지 않는다. 선을 짧게 눌러도 빈 곳으로 보지 않아 할 일 적기 창이 엉뚱하게 열리지 않는다. 다섯 글꼴·백지 자유 배치·큰 시계·업데이트 확인은 그대로. 약 1.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.3/InconvenientHome-v1.0.3.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.3",
-   "apk_size": 1574466,
-   "apk_sha256": "0a235032a974a79421f74210fe47d7c31c37a26b0200d1ad8a005bbdf15a21de",
-   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.3"
+   "latest_version": "1.0.4",
+   "version_code": 5,
+   "updated_at": "2026-12-16T02:54:29Z",
+   "notes": "모든 앱 — 앱 이름을 꾹 누르면 [열기 · 앱 정보 · 제거] 창. 꾹 누른 터치의 UP 을 삼켜 onClick 이 겹치지 않고, 글자 위에서만 뜬다. 위쪽 큰 시계는 얇은 흰 원의 아날로그 시계(12시간 눈금, 시침·분침, 중심점, 아래 작은 날짜)가 되었고, 두 손가락으로 0.4~2.5배 크기를 바꾼다(핀치 중 엔진 미리보기, 손을 떼면 S bigscale 로 저장, 아래 시계줄을 덮지 않게 위로 자람). 약 1.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.4/InconvenientHome-v1.0.4.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.4",
+   "apk_size": 1578562,
+   "apk_sha256": "dfe947d9010a495cc88f98d8e374a82084d733c60b5f8ce58f2eb65b8dc14d35",
+   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.4"
   }
  ]
 }
