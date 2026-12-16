@@ -295,15 +295,15 @@
    "repo": "https://github.com/HSH88888/Uncomfortable-Home",
    "source": "public",
    "package": "com.hsh.inconvenienthome",
-   "latest_version": "1.0.5",
-   "version_code": 6,
-   "updated_at": "2026-12-16T03:27:33Z",
-   "notes": "원형 시계가 이제 보이는 원 안쪽만 터치로 잡는다(v1.0.4 는 원을 감싸는 정사각형 전체라, 시계를 키워 아이콘을 덮으면 그 아이콘을 눌러도 시계가 꺼졌다). 시계의 원에 칸이 덮여 누를 수 없는 요소는 회색(0xFF808080)으로 그려지고, 시계를 치우거나 끄면 곧바로 제 색으로 돌아온다. 터치 판정과 회색 판정이 같은 셈(Cover.java)이라 1:1 로 맞는다. 약 1.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.5/InconvenientHome-v1.0.5.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.5",
+   "latest_version": "1.0.6",
+   "version_code": 7,
+   "updated_at": "2026-12-16T04:08:21Z",
+   "notes": "휴지통 — 할 일을 꾹 눌러 끌기 시작할 때만 화면 아래 가운데에 검은 바탕·흰 테두리의 휴지통이 나타나고, 그 위에 손가락이 오면 '놓으면 삭제'로 바뀌며 놓으면 그 할 일이 바로 지워진다(밖에 놓으면 그 자리로 옮겨진다). 가려진 글자의 회색 판정이 칸 한가운데에서 실제 보이는 글자 영역으로 바뀌어, 회색이면 절대 안 눌리고 시계와 겹치면 무조건 회색이 된다(1:1). 제자리 꾹 누르기가 손가락 흔들림으로 끌기로 넘어가던 것을 슬롭 12dp로 막아 [수정·삭제]가 제대로 열린다. 약 1.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.6/InconvenientHome-v1.0.6.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.6",
    "apk_size": 1578562,
-   "apk_sha256": "2d2bf5dad0d2213c41fba211babc8665ecb41616fe95e95803b5799b576f9f33",
-   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.5"
+   "apk_sha256": "d99ac651d6f34bd183600ee43159f8ca011b7208d25fb876887f9d73feb252e9",
+   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.6"
   }
  ]
 }
