@@ -111,7 +111,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
-| 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.0` |
+| 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.3` |
 | MyVideo Player | `myvideo-player-v1.0.0` |
 | 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
 | MDIR | `mdir-v1.0.33` |
