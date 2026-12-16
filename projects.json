@@ -1,5 +1,18 @@
 [
  {
+  "name": "phone-to-phone-tethering",
+  "description": "폰투폰테더링 — USB-C 한 줄로 두 폰 인터넷 공유 + 고른 앱만 데이터(순수 Rust). v2.0.13에서 데이터 차단 앱(RustUsbNet)과 패키지·저장소를 갈라 나란히 설치",
+  "visibility": "public",
+  "language": "Rust",
+  "created_at": "2026-12-16T02:30:43Z",
+  "pushed_at": "2026-12-16T02:45:42Z",
+  "latest_release": "v2.0.13",
+  "latest_release_at": "2026-12-16T02:45:43Z",
+  "category": "앱·도구",
+  "url": "https://github.com/HSH88888/phone-to-phone-tethering",
+  "days_since_push": 0
+ },
+ {
   "name": "Uncomfortable-Home",
   "description": "불편한 홈(Inconvenient Home) — 아이콘도 색도 사진도 없는 흑백 홈 화면. 두뇌는 순수 Rust, 화면은 얇은 Java 껍데기",
   "visibility": "public",
@@ -122,9 +135,9 @@
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-14T08:08:58Z",
-  "pushed_at": "2026-12-15T08:14:03Z",
-  "latest_release": "v2.0.11",
-  "latest_release_at": "2026-12-15T08:14:22Z",
+  "pushed_at": "2026-12-15T22:02:35Z",
+  "latest_release": "v2.0.12",
+  "latest_release_at": "2026-12-16T02:46:13Z",
   "category": "앱·도구",
   "url": "https://github.com/HSH88888/Rust-usb-net-oneweb",
   "days_since_push": 0

@@ -11,11 +11,11 @@
 
 | | |
 |---|---|
-| 저장소 | **82개** (공개 69 · 비공개 13) |
-| 최근 7일 안에 푸시된 곳 | **27개** |
-| 여기서 배포 중인 앱 | **14개** |
-| 분류 | 게임·실험 37 · 앱·도구 36 · LLM·판단 뇌 6 · 자동매매 3 |
-| 데이터 기준 | 2026-12-15 12:52 KST |
+| 저장소 | **83개** (공개 70 · 비공개 13) |
+| 최근 7일 안에 푸시된 곳 | **28개** |
+| 여기서 배포 중인 앱 | **15개** |
+| 분류 | 게임·실험 37 · 앱·도구 37 · LLM·판단 뇌 6 · 자동매매 3 |
+| 데이터 기준 | 2026-12-16 11:47 KST |
 
 ## 앱 최신 버전
 
@@ -23,13 +23,14 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
+| **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.13 | 19 | 590KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.13/PhoneToPhoneTether-v2.0.13.apk) | 2026-12-16 11:45 |
 | **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.3 | 4 | 1.5MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.3/InconvenientHome-v1.0.3.apk) | 2026-12-16 11:34 |
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
 | **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.1.2 | 412 | 2.3MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.1.2-build42/Rust-llm-pet-v4.1.2-build42.apk) | 2026-12-15 05:30 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.78-ag | 78 | 357KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk) | 2026-12-15 04:41 |
-| **RustUsbNet** | `com.hsh.usbnet` | 2.0.11 | 17 | 337KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.11/RustUsbNet-v2.0.11.apk) | 2026-12-15 17:14 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
 | **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.19 | 30 | 8.7MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.19/MyTape-Player-1.1.19.apk) | 2026-12-16 09:55 |
 | **무전기 (Walkie)** | `com.hsh.walkie.server` | 1.0.1 | 2 | 265KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/walkie-v1.0.1/WalkieServer-v1.0.1.apk) | 2026-12-13 20:12 |
@@ -117,7 +118,8 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | MDIR | `mdir-v1.0.33` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.1.2-build42` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.78` |
-| RustUsbNet | `rustusbnet-v2.0.11` |
+| RustUsbNet | `rustusbnet-v2.0.12` |
+| 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.13` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
 | MyTape Player | `mytape-player-v1.1.19` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |
@@ -134,4 +136,4 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 4. 현황판(`index.html`)은 두 JSON을 브라우저에서 직접 읽으므로, JSON만 고치면 화면도 같이 바뀝니다.
 
 ---
-데이터 갱신: 2026-12-15T12:52:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
+데이터 갱신: 2026-12-16T11:47:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
