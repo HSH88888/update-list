@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-16T14:36:35+09:00",
+ "updated_at": "2026-12-16T15:59:55+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -295,15 +295,15 @@
    "repo": "https://github.com/HSH88888/Uncomfortable-Home",
    "source": "public",
    "package": "com.hsh.inconvenienthome",
-   "latest_version": "1.0.6",
-   "version_code": 7,
-   "updated_at": "2026-12-16T04:08:21Z",
-   "notes": "휴지통 — 할 일을 꾹 눌러 끌기 시작할 때만 화면 아래 가운데에 검은 바탕·흰 테두리의 휴지통이 나타나고, 그 위에 손가락이 오면 '놓으면 삭제'로 바뀌며 놓으면 그 할 일이 바로 지워진다(밖에 놓으면 그 자리로 옮겨진다). 가려진 글자의 회색 판정이 칸 한가운데에서 실제 보이는 글자 영역으로 바뀌어, 회색이면 절대 안 눌리고 시계와 겹치면 무조건 회색이 된다(1:1). 제자리 꾹 누르기가 손가락 흔들림으로 끌기로 넘어가던 것을 슬롭 12dp로 막아 [수정·삭제]가 제대로 열린다. 약 1.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.6/InconvenientHome-v1.0.6.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.6",
+   "latest_version": "1.0.7",
+   "version_code": 8,
+   "updated_at": "2026-12-16T06:59:09Z",
+   "notes": "원형 시계는 켜는 길과 끄는 길이 다르다. 시간(화 16:42) 글자를 짧게 누르면 원형 시계가 켜지기만 하고(이미 켜져 있을 때 눌러도 꺼지지 않는다), 원형 시계 자체를 짧게 눌러도 아무 일이 없어 실수로 사라지지 않는다. 끄기는 시계를 꾹 눌러 끌어 화면 아래 휴지통에 버리는 것 하나뿐 — 할 일과 똑같이 휴지통이 나타나고, 그 위에서 놓으면 자리를 옮기지 않고 시계가 꺼진다(home.setBigClock 0 으로 저장). 밖에서 놓으면 위치만 옮긴다. 약 1.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.7/InconvenientHome-v1.0.7.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.7",
    "apk_size": 1578562,
-   "apk_sha256": "d99ac651d6f34bd183600ee43159f8ca011b7208d25fb876887f9d73feb252e9",
-   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.6"
+   "apk_sha256": "fcbce6135f0feccbea5b0669cbc082fe9c545cceb2aa002b189f2d31e4eb9013",
+   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.7"
   },
   {
    "id": "hwp-viewer",
