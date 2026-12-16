@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-16T12:32:00+09:00",
+ "updated_at": "2026-12-16T13:12:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -153,15 +153,15 @@
    "repo": "https://github.com/HSH88888/phone-to-phone-tethering",
    "source": "public",
    "package": "com.hsh.p2ptether",
-   "latest_version": "2.0.14",
-   "version_code": 20,
-   "updated_at": "2026-12-16T03:29:07Z",
-   "notes": "트래픽이 몰릴 때 USB 가 끊기던 문제 수정 — USB 한 번에 16KB(USBFS/AOA 커널 상한)씩만 주고받아 바이트 유실로 프레임 경계가 어긋나던 것을 고쳤고(액세서리 쓰기는 실제 쓴 바이트 수 확인), 다시 붙을 때 프레임 중간에서 시작해도 첫 프레임 자리를 찾아 이어 읽습니다. 재연결 뒤 옛 세션도 정리",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.14/PhoneToPhoneTether-v2.0.14.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/p2ptether-v2.0.14",
+   "latest_version": "2.0.15",
+   "version_code": 21,
+   "updated_at": "2026-12-16T04:05:57Z",
+   "notes": "USB 인터넷 탭의 '상태 로그' 상자가 찌그러져 글자가 안 보이던 문제 수정 — 위쪽 카드에 밀려 남은 높이(weight 1)가 몇 dp 로 줄던 자리를 고정 높이 dp(232)로 바꾸고, USB 인터넷 화면 전체를 ScrollView 로 감쌌습니다. 로그 상자 안에서 손가락으로 위아래를 넘길 수 있고(바깥 스크롤이 가로채지 않음), 로그 긴 줄은 줄바꿈됩니다. 상단 카드 여백도 조금 줄임",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.15/PhoneToPhoneTether-v2.0.15.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/p2ptether-v2.0.15",
    "apk_size": 607703,
-   "apk_sha256": "4d42bbbfd79da3e77cf3f4f6a4fd337e5deac9299ffc5ab3d0c2a7ba7d5aba4c",
-   "source_release_url": "https://github.com/HSH88888/phone-to-phone-tethering/releases/tag/v2.0.14"
+   "apk_sha256": "391b736a8f339b285ba327fd59e025ccdfcbf74dbaf362a193988dd1f551b3a7",
+   "source_release_url": "https://github.com/HSH88888/phone-to-phone-tethering/releases/tag/v2.0.15"
   },
   {
    "id": "my-browser",
