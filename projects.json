@@ -92,13 +92,13 @@
  },
  {
   "name": "Rust-llm-pet-gemini",
-  "description": "말 대신 120표정으로 답하는 러스트 로봇 펫 마을 — Gemini 판, 거리 연동 효과음·앱 안 업데이트·3D 마을·레이싱·경제",
+  "description": "말 대신 120표정으로 답하는 러스트 로봇 펫 마을 — Gemini 판, 거리 연동 효과음·앱 안 업데이트·3D 마을·2배속 자동차 레이싱·경제",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-06T14:21:17Z",
-  "pushed_at": "2026-12-16T04:21:29Z",
-  "latest_release": "v4.2.1",
-  "latest_release_at": "2026-12-16T04:21:29Z",
+  "pushed_at": "2026-12-16T07:05:23Z",
+  "latest_release": "v4.2.2",
+  "latest_release_at": "2026-12-16T07:05:23Z",
   "category": "앱·도구",
   "url": "https://github.com/HSH88888/Rust-llm-pet-gemini",
   "days_since_push": 0
