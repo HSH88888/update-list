@@ -295,15 +295,15 @@
    "repo": "https://github.com/HSH88888/Uncomfortable-Home",
    "source": "public",
    "package": "com.hsh.inconvenienthome",
-   "latest_version": "1.0.4",
-   "version_code": 5,
-   "updated_at": "2026-12-16T02:54:29Z",
-   "notes": "모든 앱 — 앱 이름을 꾹 누르면 [열기 · 앱 정보 · 제거] 창. 꾹 누른 터치의 UP 을 삼켜 onClick 이 겹치지 않고, 글자 위에서만 뜬다. 위쪽 큰 시계는 얇은 흰 원의 아날로그 시계(12시간 눈금, 시침·분침, 중심점, 아래 작은 날짜)가 되었고, 두 손가락으로 0.4~2.5배 크기를 바꾼다(핀치 중 엔진 미리보기, 손을 떼면 S bigscale 로 저장, 아래 시계줄을 덮지 않게 위로 자람). 약 1.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.4/InconvenientHome-v1.0.4.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.4",
+   "latest_version": "1.0.5",
+   "version_code": 6,
+   "updated_at": "2026-12-16T03:27:33Z",
+   "notes": "원형 시계가 이제 보이는 원 안쪽만 터치로 잡는다(v1.0.4 는 원을 감싸는 정사각형 전체라, 시계를 키워 아이콘을 덮으면 그 아이콘을 눌러도 시계가 꺼졌다). 시계의 원에 칸이 덮여 누를 수 없는 요소는 회색(0xFF808080)으로 그려지고, 시계를 치우거나 끄면 곧바로 제 색으로 돌아온다. 터치 판정과 회색 판정이 같은 셈(Cover.java)이라 1:1 로 맞는다. 약 1.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.5/InconvenientHome-v1.0.5.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/uncomfortable-home-v1.0.5",
    "apk_size": 1578562,
-   "apk_sha256": "dfe947d9010a495cc88f98d8e374a82084d733c60b5f8ce58f2eb65b8dc14d35",
-   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.4"
+   "apk_sha256": "2d2bf5dad0d2213c41fba211babc8665ecb41616fe95e95803b5799b576f9f33",
+   "source_release_url": "https://github.com/HSH88888/Uncomfortable-Home/releases/tag/v1.0.5"
   }
  ]
 }
