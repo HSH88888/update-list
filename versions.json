@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-16T13:12:00+09:00",
+ "updated_at": "2026-12-16T13:12:29+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -202,20 +202,20 @@
   {
    "id": "rust-llm-pet",
    "name": "러스트 펫 (Gemini 판)",
-   "subtitle": "120표정 로봇 펫 마을",
+   "subtitle": "120표정 로봇 펫 마을 · 거리 연동 효과음 · 앱 안 업데이트",
    "category": "LLM·판단",
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gemini",
    "source": "public",
    "package": "com.hsh88888.rustpet.gemini",
-   "latest_version": "4.1.2",
-   "version_code": 412,
-   "updated_at": "2026-12-14T20:30:21Z",
-   "notes": "먼 산맥 세 겹·호수·지평선 안개, 롤러코스터 레일 경사, 레이싱 45바퀴 60fps 보간·1등 시상식. 원본 릴리스 build-42의 자산 이름은 rust-pet-claude.apk지만 내용은 4.1.2",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.1.2-build42/Rust-llm-pet-v4.1.2-build42.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/rust-llm-pet-v4.1.2-build42",
-   "apk_size": 2366213,
-   "apk_sha256": "31c19db72f0b430c489ae755ca19a4cc7753f270ef200b3ffa42c8fe30ccaf61",
-   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gemini/releases/tag/build-42"
+   "latest_version": "4.2.1",
+   "version_code": 421,
+   "updated_at": "2026-12-16T04:11:32Z",
+   "notes": "외부 음원 0개 효과음(오실레이터·노이즈·MIDI, 카메라 거리 감쇠) · ⬇ 앱 안 업데이트(update-list 확인·내려받기·설치) · 상단 두 줄 동그라미(42dp 🔊·⬇) · 나무 470그루로 넓힌 숲 · 호수 건너까지 카메라 ±520 · 조깅 트랙·서킷 바닥 레인 라인과 연속 리본 연석(서킷 Z-fighting 0)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.1-build55/Rust-llm-pet-v4.2.1-build55.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/rust-llm-pet-v4.2.1-build55",
+   "apk_size": 2438532,
+   "apk_sha256": "de3cd26c3ffa35501de5f1f32b80de33bcf45ad78a4ebb1d3d095faaa72af7bb",
+   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gemini/releases/tag/build-55"
   },
   {
    "id": "rust-brain",
