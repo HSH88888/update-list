@@ -11,10 +11,10 @@
 
 | | |
 |---|---|
-| 저장소 | **83개** (공개 70 · 비공개 13) |
-| 최근 7일 안에 푸시된 곳 | **28개** |
-| 여기서 배포 중인 앱 | **18개** |
-| 분류 | 게임·실험 37 · 앱·도구 37 · LLM·판단 뇌 6 · 자동매매 3 |
+| 저장소 | **84개** (공개 70 · 비공개 14) |
+| 최근 7일 안에 푸시된 곳 | **29개** |
+| 여기서 배포 중인 앱 | **19개** |
+| 분류 | 게임·실험 37 · 앱·도구 38 · LLM·판단 뇌 6 · 자동매매 3 |
 | 데이터 기준 | 2026-12-16 13:12 KST |
 
 ## 앱 최신 버전
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **MyTape Claude** | `com.hsh.mytapeclaude` | 2.0.2 | 202 | 8.1MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk) | 2026-12-18 07:25 |
 | **포커스폰 (Force Phone)** | `com.focusphone` | 0.2.127 | 127 | 2.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.127/force-phone-0.2.127.apk) | 2026-12-17 09:06 |
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
 | **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.15 | 21 | 594KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.15/PhoneToPhoneTether-v2.0.15.apk) | 2026-12-16 13:05 |
@@ -124,6 +125,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | RustUsbNet | `rustusbnet-v2.0.12` |
 | 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.15` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
+| MyTape Claude | 파일 `downloads/MyTape-Claude-2.0.2.apk` |
 | MyTape Player | `mytape-player-v1.1.19` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |
 | 업비트 자동매매 | `upbit-auto-trading-v2.0.1` |

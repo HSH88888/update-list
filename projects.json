@@ -169,6 +169,19 @@
   "days_since_push": 0
  },
  {
+  "name": "mytape-player-claude",
+  "description": "MyTape Player 새 판 — 스킨을 부품으로 만드는 Rust 모양 엔진 (비공개 소스)",
+  "visibility": "private",
+  "language": "Rust",
+  "created_at": "2026-12-17T09:47:09Z",
+  "pushed_at": "2026-12-17T21:58:02Z",
+  "latest_release": "v2.0.2-build7",
+  "latest_release_at": "2026-12-17T22:00:00Z",
+  "category": "앱·도구",
+  "url": "https://github.com/HSH88888/mytape-player-claude",
+  "days_since_push": 0
+ },
+ {
   "name": "mytape-player",
   "description": "순수 러스트 오디오 엔진 카세트 플레이어 (비공개 소스)",
   "visibility": "private",

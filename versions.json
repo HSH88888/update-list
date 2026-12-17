@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-17T15:59:35+09:00",
+ "updated_at": "2026-12-18T07:25:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -90,6 +90,24 @@
    "apk_size": 238448,
    "apk_sha256": "29d10b37fe35ad3db92c9d68628b525cf60cccf88680143bb57fc97fef6265f6",
    "source_release_url": "https://github.com/HSH88888/myvideo-player/releases/tag/v1.0.0"
+  },
+  {
+   "id": "mytape-player-claude",
+   "name": "MyTape Claude",
+   "subtitle": "스킨을 직접 만드는 카세트 플레이어 (MyTape Player 새 판)",
+   "category": "미디어",
+   "repo": "https://github.com/HSH88888/mytape-player-claude",
+   "source": "private",
+   "package": "com.hsh.mytapeclaude",
+   "latest_version": "2.0.2",
+   "version_code": 202,
+   "updated_at": "2026-12-18T07:25:00+09:00",
+   "notes": "스킨을 쉽게 만들도록 처음부터 다시 짠 새 MyTape (예전 앱과 나란히 설치). 만들기 화면 반반(두 손가락 확대·그림 단추·되돌리기), 화면 배경(색·사진·움직이는 배경 6가지), 아래 판 색 고르기 고침, 스캔을 뒤에서 처리(튕김 방지), 꺼지면 까닭을 기록에 남김, 그림 메모리 절약, 주황 아이콘",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk",
+   "apk_size": 8479285,
+   "apk_sha256": "398c61481d1f832c49d8511479148c5648b7f61bdbe5a1d6ae3634192a3c224e",
+   "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
    "id": "mytape-player",
