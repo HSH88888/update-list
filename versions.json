@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-17T11:12:30+09:00",
+ "updated_at": "2026-12-17T11:45:06+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -243,14 +243,14 @@
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "4.6.4",
-   "version_code": 464,
-   "updated_at": "2026-12-17T02:12:30Z",
-   "notes": "차고와 수리소를 서킷 옆으로 옮기고 곡선 진입로와 주차 공간을 정비했습니다. Android arm64용입니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/49fc42adc5704a5098de82db630058948aca2df5/downloads/Haesol-100-4.6.4-arm64.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/49fc42adc5704a5098de82db630058948aca2df5/downloads/Haesol-100-4.6.4-arm64.apk",
+   "latest_version": "4.6.5",
+   "version_code": 465,
+   "updated_at": "2026-12-17T02:45:06Z",
+   "notes": "분수 수면과 광장, 보도, 공원, 서킷의 겹침을 수정하고 줌 거리에 따른 줄무늬와 깜빡임을 줄였습니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/2bdebd700adc161a54561a8b0e01fbc8f78cac45/downloads/Haesol-100-4.6.5-arm64.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/2bdebd700adc161a54561a8b0e01fbc8f78cac45/downloads/Haesol-100-4.6.5-arm64.apk",
    "apk_size": 2536964,
-   "apk_sha256": "d778c6a5bfce4d7fb711794e377d96a5cbb1d964a65e07312a6d092d3564093a"
+   "apk_sha256": "df8b58661d51fe7d4cb02dc759baeb699cbbe3d680013fc46cbb3d7e306a8c24"
   },
   {
    "id": "rust-brain",
