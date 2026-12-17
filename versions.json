@@ -243,14 +243,14 @@
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "4.6.5",
-   "version_code": 465,
-   "updated_at": "2026-12-17T02:45:06Z",
-   "notes": "분수 수면과 광장, 보도, 공원, 서킷의 겹침을 수정하고 줌 거리에 따른 줄무늬와 깜빡임을 줄였습니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/2bdebd700adc161a54561a8b0e01fbc8f78cac45/downloads/Haesol-100-4.6.5-arm64.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/2bdebd700adc161a54561a8b0e01fbc8f78cac45/downloads/Haesol-100-4.6.5-arm64.apk",
-   "apk_size": 2536964,
-   "apk_sha256": "df8b58661d51fe7d4cb02dc759baeb699cbbe3d680013fc46cbb3d7e306a8c24"
+   "latest_version": "4.6.6",
+   "version_code": 466,
+   "updated_at": "2026-12-17T04:47:41Z",
+   "notes": "윤슬호 낚시터, 해솔학교, 첨단개발 산업단지와 핵융합연구소를 추가했습니다. 나침반으로 이동하고 더 넓게 지도를 볼 수 있습니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/3d397c4d86432c8eb96dc28c9b778816637a2529/downloads/Haesol-100-4.6.6-arm64.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/3d397c4d86432c8eb96dc28c9b778816637a2529/downloads/Haesol-100-4.6.6-arm64.apk",
+   "apk_size": 2537025,
+   "apk_sha256": "8cfaf26b26e630af8b329a1c8555003a2eab00c5ea2b2f92c7a4c262f214cba2"
   },
   {
    "id": "rust-brain",
