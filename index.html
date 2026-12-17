@@ -295,7 +295,7 @@
         '</div>' +
         '<div class="app-foot">' + dl +
           '<a class="alt" href="' + esc(a.release_url) + '" target="_blank" rel="noopener">릴리스</a>' +
-          '<a class="alt" href="' + esc(a.repo) + '" target="_blank" rel="noopener">저장소</a>' +
+          (a.repo ? '<a class="alt" href="' + esc(a.repo) + '" target="_blank" rel="noopener">저장소</a>' : '') +
         '</div></article>';
     }).join('');
   }

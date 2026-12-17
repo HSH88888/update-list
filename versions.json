@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-17T11:45:06+09:00",
+ "updated_at": "2026-12-17T13:50:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -356,6 +356,23 @@
    "release_url": "https://github.com/HSH88888/update-list/releases/tag/hwp-viewer-v1.2.0",
    "apk_size": 451444,
    "apk_sha256": "ef86728429610aaa55c06f32dde0ce5c98a539ecf1c3055f991298cb1eb08ee2"
+  },
+  {
+   "id": "virtual-stock-sim",
+   "name": "가상 주가 시뮬레이터",
+   "subtitle": "100종목 가상 장 · 판단 LLM 4성향 · 내 모의투자 계좌",
+   "category": "자동매매",
+   "source": "private",
+   "package": "com.hsh.virtualstock",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-17T13:50:00+09:00",
+   "notes": "100개 가상 기업(10섹터×10종목) 실시간 장 · 판단 LLM 4성향 기계적 즉시 손절 · 비전(차트 픽셀·화면 캡처·영상 프레임) 판단 · 내 모의투자 계좌(1,000만 원) 수동 매수/매도 · 시드 고정 재현 · 시세/체결 CSV·JSON 내보내기",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/virtual-stock-sim-v1.0.0/virtual-stock-sim-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/virtual-stock-sim-v1.0.0",
+   "apk_size": 8485894,
+   "apk_sha256": "77776c4844805e1ee25bab5548d4c57cf92f97bc9b78364f2d5e7d685c53ab45",
+   "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
   }
  ]
 }
