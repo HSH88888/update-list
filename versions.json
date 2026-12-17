@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-17T13:50:00+09:00",
+ "updated_at": "2026-12-17T13:52:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -371,7 +371,7 @@
    "apk_url": "https://github.com/HSH88888/update-list/releases/download/virtual-stock-sim-v1.0.0/virtual-stock-sim-1.0.0.apk",
    "release_url": "https://github.com/HSH88888/update-list/releases/tag/virtual-stock-sim-v1.0.0",
    "apk_size": 8485894,
-   "apk_sha256": "77776c4844805e1ee25bab5548d4c57cf92f97bc9b78364f2d5e7d685c53ab45",
+   "apk_sha256": "9e634a4bfa375213f1824af20571fb7853fae282722ee81a5e4335dadabbd123",
    "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
   }
  ]
