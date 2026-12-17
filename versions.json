@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-17T14:07:43+09:00",
+ "updated_at": "2026-12-17T15:21:03+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -243,14 +243,14 @@
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "4.6.7",
-   "version_code": 467,
-   "updated_at": "2026-12-17T05:07:43Z",
-   "notes": "로봇 가슴창에 감정 LED가 나오지 않던 문제 수정 · 표시 데이터 수신 확인과 재시도 · 야간 가독성 개선",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/8279a87d42b55dcbaf30ace3a677300b4c9456ba/downloads/Haesol-100-4.6.7-arm64.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/8279a87d42b55dcbaf30ace3a677300b4c9456ba/downloads/Haesol-100-4.6.7-arm64.apk",
-   "apk_size": 2537025,
-   "apk_sha256": "0597b9f1ec07f8ce6ed06169284f9f60ef924822844e5c56e65f3009e9c14fd3"
+   "latest_version": "4.6.8",
+   "version_code": 468,
+   "updated_at": "2026-12-17T06:21:03Z",
+   "notes": "남쪽에 3D 솔빛산과 은빛성당, 새봄교회, 솔빛사를 추가했습니다. 나침반에서 산 정상과 각 건물로 이동할 수 있습니다. 솔빛사는 초기 설계의 10배 크기이며 업데이트 버튼은 위쪽 화살표입니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/87b5c119f1fb6b07db0e9ecd955edb5271a41636/downloads/Haesol-100-4.6.8-arm64.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/87b5c119f1fb6b07db0e9ecd955edb5271a41636/downloads/Haesol-100-4.6.8-arm64.apk",
+   "apk_size": 2553470,
+   "apk_sha256": "06a905e8a5ae775286c11aea507a0df139b95bd08ff8033be2d619ba48305920"
   },
   {
    "id": "rust-brain",
