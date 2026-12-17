@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-17T15:21:03+09:00",
+ "updated_at": "2026-12-17T15:51:42+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -243,14 +243,14 @@
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "4.6.8",
-   "version_code": 468,
-   "updated_at": "2026-12-17T06:21:03Z",
-   "notes": "남쪽에 3D 솔빛산과 은빛성당, 새봄교회, 솔빛사를 추가했습니다. 나침반에서 산 정상과 각 건물로 이동할 수 있습니다. 솔빛사는 초기 설계의 10배 크기이며 업데이트 버튼은 위쪽 화살표입니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/87b5c119f1fb6b07db0e9ecd955edb5271a41636/downloads/Haesol-100-4.6.8-arm64.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/87b5c119f1fb6b07db0e9ecd955edb5271a41636/downloads/Haesol-100-4.6.8-arm64.apk",
-   "apk_size": 2553470,
-   "apk_sha256": "06a905e8a5ae775286c11aea507a0df139b95bd08ff8033be2d619ba48305920"
+   "latest_version": "4.7.0",
+   "version_code": 470,
+   "updated_at": "2026-12-17T06:51:42Z",
+   "notes": "솔빛산 높이와 면적 5배, 솔빛사 경내 11채, 마을에서 정상까지 1~4대 탑승 관광 케이블카를 추가했습니다. 완주 시 기쁨과 활력을 얻고 운임은 공동금고로 돌아갑니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/f05fd8bdc747f4cc3bee50ff2bb1a53f72892ac8/downloads/Haesol-100-4.7.0-arm64.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/f05fd8bdc747f4cc3bee50ff2bb1a53f72892ac8/downloads/Haesol-100-4.7.0-arm64.apk",
+   "apk_size": 2557566,
+   "apk_sha256": "9846534000a3f8588d7ad70cece699cd049e3c12d85c68c2f0386c569dc60149"
   },
   {
    "id": "rust-brain",
