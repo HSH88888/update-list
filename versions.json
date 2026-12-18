@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-18T16:10:00+09:00",
+ "updated_at": "2026-12-19T06:25:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -381,10 +381,10 @@
    "category": "자동매매",
    "source": "private",
    "package": "com.hsh.virtualstock",
-   "latest_version": "1.1.0",
-   "version_code": 3,
-   "updated_at": "2026-12-18T15:02:00+09:00",
-   "notes": "24H 백그라운드를 실제로 돌립니다 — 토글을 켜면 상단 고정 알림에 Gen·총자산·최고 수익률이 뜨고, 화면을 끄거나 앱을 내려도 가상 장·자동 세대 진화가 계속 돕니다(알림의 [24H 중지]로 정지). 차트 기본 36봉(15/36/60/72봉 전환), 실전 증권사식 매도 10·매수 10 호가창(등락률·잔량 막대·체결강도·호가 터치 후 매수/매도), 호가창 비전·숫자 OCR 카드, 🎛️ LLM 튜닝 탭(4대 판단 축·손절/익절/트레일링/문턱·자동 진화·역대 최고 버전 Top 5 채택), 자동 세대 진화(하루 끝 성적 순위로 하위 도태·상위 유전자 교배·변이).",
+   "latest_version": "1.1.1",
+   "version_code": 4,
+   "updated_at": "2026-12-19T06:25:00+09:00",
+   "notes": "폴드 펼침에서 호가창·차트가 잘리던 문제를 고쳤습니다 — 오른쪽 패널이 좁으면(560dp 미만) 호가·비전·계좌를 한 줄 폭으로 쌓고 차트를 키워(폰 190dp·폴드 210dp) 실전 10호가의 가격·잔량·등락률·현재가·예상 금액이 글자 쪼개짐 없이 보입니다. 720~900dp 펼침에서는 상단 바를 2줄로 정리해 [버전]·[업데이트 확인]·속도 칩이 화면 밖으로 밀리지 않습니다. 자동매매 봇 카드마다 [매매 내역] 버튼을 추가해 봇별 최신 체결 24건(시각·종목·단가·수량·실현손익·사유·판단 µs)을 카드 안에서 펼쳐 볼 수 있습니다.",
    "source_note": "소스·APK 모두 비공개 — update-list에는 업데이트가 있는지 여부만 기록(공개 APK·릴리스 없음)"
   }
  ]
