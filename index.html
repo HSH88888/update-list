@@ -93,6 +93,7 @@
     background:var(--amber);color:#1b1405;border:1px solid var(--amber);border-radius:9px;
     padding:8px 10px;font-size:12.5px;font-weight:700;text-decoration:none;min-width:0}
   .dl:hover{filter:brightness(1.06)}
+  .dl.off{background:var(--panel2);color:var(--ink2);border-color:var(--line);font-weight:600;pointer-events:none}
   .dl svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
   .dl small{font-weight:600;opacity:.7;font-family:var(--mono);font-size:11px}
   .alt{display:inline-flex;align-items:center;gap:5px;padding:7px 9px;border-radius:9px;border:1px solid var(--line);
@@ -279,8 +280,10 @@
             return '<a class="dl" href="' + esc(x.apk_url) + '" download>' + DL + esc(x.label) +
               ' <small>' + esc(size(x.apk_size)) + '</small></a>';
           }).join('')
-        : '<a class="dl" href="' + esc(a.apk_url) + '" download>' + DL + 'APK 내려받기 <small>' +
-          esc(size(a.apk_size)) + '</small></a>';
+        : (a.apk_url
+            ? '<a class="dl" href="' + esc(a.apk_url) + '" download>' + DL + 'APK 내려받기 <small>' +
+              esc(size(a.apk_size)) + '</small></a>'
+            : '<span class="dl off">비공개 배포</span>');
       return '<article class="app">' +
         '<div class="app-top"><div style="min-width:0">' +
           '<div class="app-name">' + esc(a.name) + '</div>' +
@@ -294,7 +297,7 @@
           '<span>' + esc(fmtDate(a.updated_at)) + ' · ' + esc(ago(a.updated_at)) + '</span>' +
         '</div>' +
         '<div class="app-foot">' + dl +
-          '<a class="alt" href="' + esc(a.release_url) + '" target="_blank" rel="noopener">릴리스</a>' +
+          (a.release_url ? '<a class="alt" href="' + esc(a.release_url) + '" target="_blank" rel="noopener">릴리스</a>' : '') +
           (a.repo ? '<a class="alt" href="' + esc(a.repo) + '" target="_blank" rel="noopener">저장소</a>' : '') +
         '</div></article>';
     }).join('');

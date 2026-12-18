@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-18T12:20:41+09:00",
+ "updated_at": "2026-12-18T12:49:53+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -386,11 +386,7 @@
    "version_code": 2,
    "updated_at": "2026-12-18T12:20:41+09:00",
    "notes": "시스템 상태바·내비게이션 바와 겹치던 상단·하단 바 여백 수정(edge-to-edge) — [업데이트 확인]이 눌리지 않던 문제 해결, 누르면 확인 중·결과 창에 릴리스 노트와 [릴리스 페이지 열기]. 100종목 가상 장 · 판단 LLM 4성향 · 내 모의투자 계좌는 그대로",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/virtual-stock-sim-v1.0.1/virtual-stock-sim-1.0.1.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/virtual-stock-sim-v1.0.1",
-   "apk_size": 8485894,
-   "apk_sha256": "2840b84387d11b86eb241af05e5b06846bb4175420a6ef64d3506b08f21d7777",
-   "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
+   "source_note": "소스·APK 모두 비공개 — update-list에는 업데이트가 있는지 여부만 기록(공개 APK·릴리스 없음)"
   }
  ]
 }
