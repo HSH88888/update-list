@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-18T15:20:17+09:00",
+ "updated_at": "2026-12-18T16:10:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -206,14 +206,14 @@
    "repo": "https://github.com/HSH88888/my-browser-antigravity",
    "source": "private",
    "package": "com.hsh.mybrowser.antigravity",
-   "latest_version": "2.0.78-ag",
-   "version_code": 78,
-   "updated_at": "2026-12-14T19:41:00Z",
-   "notes": "Antigravity 최적화·강화 포크. 영상 전체화면·비율·위치 조절",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.78/MyBrowser-Anti-2.0.78.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.78",
-   "apk_size": 365338,
-   "apk_sha256": "9107bb6ba5e5cc2f7c18f1d875967f5ae63b9c83993203c7329a07632030d84d",
+   "latest_version": "2.0.81-ag",
+   "version_code": 81,
+   "updated_at": "2026-12-18T07:10:10Z",
+   "notes": "싱크 조절 표시를 부호 대신 방향 말로 — '영상보다 음성을 300ms 앞서게' / '영상보다 음성을 120ms 뒤로' / '영상과 음성 그대로 (0ms)'. 숫자·슬라이더·1/10단위 칩은 그대로 (2.0.79 Rust 두뇌·2.0.80 광고 새로고침 제한 옵션 포함)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.81/MyBrowser-Anti-2.0.81.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.81",
+   "apk_size": 804845,
+   "apk_sha256": "88b8b482d9414fddc6cee3ac0a9c9a09e953f9cae9018c0fbd372ed6814356ee",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
