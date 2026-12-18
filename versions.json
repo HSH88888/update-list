@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-18T12:49:53+09:00",
+ "updated_at": "2026-12-18T13:11:57+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -45,15 +45,14 @@
    "repo": "https://github.com/HSH88888/Mdir-android",
    "source": "public",
    "package": "com.hsh.mdir",
-   "latest_version": "1.0.33",
-   "version_code": 34,
-   "updated_at": "2026-12-14T21:53:04Z",
-   "notes": "제목줄 버전 표시 + [업데이트], 사진 자동 넘김 [◀ 3초 ▶], 키보드 [없음][기본][두 줄][쿼티], 붙여넣기·롱탭 메뉴·공유",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mdir-v1.0.33",
-   "apk_size": 488295,
-   "apk_sha256": "3207586f990638b6a56208eea0345247c2943fc2c00cfb662639153573281659",
-   "source_release_url": "https://github.com/HSH88888/Mdir-android/releases/tag/v1.0.33"
+   "latest_version": "1.0.34",
+   "version_code": 35,
+   "updated_at": "2026-12-18T13:11:57+09:00",
+   "notes": "문서 뷰어 내장 — hwp·hwpx·pdf·docx·doc·txt·md를 누르면 내장 뷰어로 바로 열림, [업데이트] 확인은 update-list 기준. 서명 키가 바뀌어 기존 MDIR 위에는 덮어 설치되지 않음(삭제 후 설치, 설정 초기화 가능)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.34/mdir-v1.0.34-docviewer.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mdir-v1.0.34",
+   "apk_size": 1627058,
+   "apk_sha256": "b4967f6d9327a151be0c05e4902313d4baa0af1675b93f7c51de6c3d6a6be0ce"
   },
   {
    "id": "capture-draw",
@@ -360,20 +359,20 @@
   },
   {
    "id": "hwp-viewer",
-   "name": "HWP 뷰어 (HwpViewer)",
-   "subtitle": "한글 문서 뷰어·에디터",
+   "name": "HWP·PDF 뷰어",
+   "subtitle": "한글·PDF·워드·텍스트 통합 문서 뷰어·에디터",
    "category": "파일·도구",
    "repo": "https://github.com/HSH88888/hwp-viewer-android",
    "source": "public",
    "package": "com.hsh.hwpviewer",
-   "latest_version": "1.2.0",
-   "version_code": 8,
-   "updated_at": "2026-12-16T05:36:35Z",
-   "notes": "가로 드래그 따라오기 쪽 넘기기, Rust 편집 엔진 대폭 개선(글자·문단 서식, 다시 실행, 찾기·바꾸기, 표 편집, 그림·표 삽입, 리본형 도구 모음). v1.1.4부터 서명 키가 바뀌어 v1.1.3 이하 위에는 덮어 설치되지 않음(삭제 후 설치)",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/hwp-viewer-v1.2.0/hwp-viewer-1.2.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/hwp-viewer-v1.2.0",
-   "apk_size": 451444,
-   "apk_sha256": "ef86728429610aaa55c06f32dde0ce5c98a539ecf1c3055f991298cb1eb08ee2"
+   "latest_version": "1.3.0",
+   "version_code": 9,
+   "updated_at": "2026-12-18T13:11:57+09:00",
+   "notes": "통합 문서 뷰어 — HWP·HWPX 읽기/편집/HWPX 저장, PDF, DOCX, 제한적 DOC(글자만), TXT·MD. MDIR에서 문서 파일을 누르면 바로 열림. 각주/미주 내용을 본문 뒤에 남김",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/hwp-pdf-viewer-v1.3.0/hwp-pdf-viewer-v1.3.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/hwp-pdf-viewer-v1.3.0",
+   "apk_size": 947060,
+   "apk_sha256": "d5b4e7878eefb935f891d4377a6837f2dd3a4fd3ccae7c1dae3385c1606c283f"
   },
   {
    "id": "virtual-stock-sim",
