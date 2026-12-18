@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-18T15:02:00+09:00",
+ "updated_at": "2026-12-18T15:20:17+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -27,14 +27,14 @@
    "repo": "https://github.com/HSH88888/force-phone",
    "source": "private",
    "package": "com.focusphone",
-   "latest_version": "0.2.128",
-   "version_code": 128,
-   "updated_at": "2026-12-18T11:37:48+09:00",
-   "notes": "할 일 고치기 창 한 줄로 — 시간·알람·날짜·반복을 이름표(왼쪽)+단추(오른쪽) 한 줄로(접힌 화면에서 '반복' 잘림 0, 115% 초과면 알람 이름 '기본'·'강한'으로 줄임) · '내용 / 메모'는 한 줄(48dp)에서 시작해 글이 길면 236dp까지 자동 확장 · 사진·[크게]·마이크는 칸 아래 가로 한 줄 · 위아래 여백 축소",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.128/force-phone-0.2.128.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/force-phone-v0.2.128",
-   "apk_size": 2964865,
-   "apk_sha256": "be46f6ca1f13945ad4ccf4f08bf0bf9a643092d8f44349b4cd59d2636ed95d93",
+   "latest_version": "0.2.129",
+   "version_code": 129,
+   "updated_at": "2026-12-18T15:20:17+09:00",
+   "notes": "할 일 고치기 '내용 / 메모' 에서 엔터(↵)는 줄바꿈 — 커서 자리에 줄이 바뀌고 칸이 그만큼 커짐(48dp→236dp), 엔터로 창이 닫히거나 저장되지 않음, [저장] 뒤에도 줄바꿈 그대로. 제목 칸은 한 줄 유지",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.129/force-phone-0.2.129.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/force-phone-v0.2.129",
+   "apk_size": 2981249,
+   "apk_sha256": "edc354dcad4cf6236b538a4c28637a79a2311de5da0cbcd3bac7a59f1e5d147e",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
