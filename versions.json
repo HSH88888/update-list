@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T06:25:00+09:00",
+ "updated_at": "2026-12-19T07:50:13+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "english-1000",
+   "name": "English 1000",
+   "subtitle": "영어 회화 1,000문장 인출 학습",
+   "category": "홈·생활",
+   "source": "private",
+   "package": "com.hsh.english1000",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-19T07:50:13+09:00",
+   "notes": "첫 배포 — 실용 영어 회화 1,000문장(10개 카테고리 × 100문장). 한국어 1회 → 생각 공백(1~10초) → 영어 2회 오디오 루프(배속 0.8x/1.0x/1.2x · 전체/★ 별표/카테고리/오늘 복습), 3초 반사 즉답(3.0초 카운트다운 · 탭해서 정답 보기 · ✓ 외웠음/★ 다시 보기), 별표·[외웠음] 1·3·7일 복습, 1,000문장 검색 목록, 다크 네이비/밝은 아날로그 페이퍼 테마, 폴드 펼침 레이아웃, 운전용 전경 재생 서비스. 순수 Rust 코어 + Jetpack Compose, 광고·외부 SDK 0개, 오프라인 동작(인터넷은 [업데이트 확인]에만). 약 8.4MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.0/english-1000-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.0",
+   "apk_size": 8439568,
+   "apk_sha256": "590a3fc1433cefd6cb990eff3d2067245e1e823a9ae1154b575e11f5995d21d9",
+   "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
+  },
   {
    "id": "force-phone",
    "name": "포커스폰 (Force Phone)",
