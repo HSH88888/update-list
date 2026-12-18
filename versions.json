@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T08:22:54+09:00",
+ "updated_at": "2026-12-19T08:54:59+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -26,14 +26,14 @@
    "category": "홈·생활",
    "source": "private",
    "package": "com.hsh.english1000",
-   "latest_version": "1.0.1",
-   "version_code": 2,
-   "updated_at": "2026-12-19T08:22:54+09:00",
-   "notes": "v1.0.1 — TTS 3종 선택(📱 폰 TTS / 🔊 구글 음성 서비스 / 🌐 구글 번역 TTS mp3·MediaPlayer 배속·실패 시 기기 TTS 폴백), 영어 단어·문장 터치 즉시 발음(오디오 루프·3초 반사 정답·1,000문장 목록), 오디오 루프 실제 재생(한국어 1회 → 생각 공백 → 영어 1회 → 영어 2회 → 다음 문장, ⏸ 즉시 정지, 이전/다음·별표·범위·배속·공백 반영, TTS 안전 타임아웃), 3초 반사 실제 카운트다운·0.0초 자동 공개·영어 1회 발음, 별표·외움 진도·TTS 선택 SharedPreferences 저장, 상·하단 시스템바 여백 수정. 약 8.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.1/english-1000-1.0.1.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.1",
-   "apk_size": 8472372,
-   "apk_sha256": "df7e361972540e43edeaa9017410d852bf1bcfa132a663bc209a4d274e67fb09",
+   "latest_version": "1.0.2",
+   "version_code": 3,
+   "updated_at": "2026-12-19T08:54:59+09:00",
+   "notes": "v1.0.2 — ⚡ 반사 모드: 한국어 먼저, 자동 공개 타이머 없이 [👁 탭해서 정답 보기]를 누를 때만 정답 공개 + 영어 1회 발음 · 좌우 스와이프 복습(오른쪽=지나온 문장 정답 바로 열림, 왼쪽=최신 문장 복귀) · 🧩 빈칸 힌트 모드(터치할 때마다 앞에서부터 한 단어씩 공개·새 단어/전체 문장 발음, [✓ 외웠음]/[★ 다시 보기]/스와이프/예문 3개) · 앱 안 Google AI(udm=50) 실생활 예문 3개 WebView 팝업(대상 문장·로딩 바·[닫기], 오디오 루프 재생 중 열면 일시정지) · 큰 [🔊 문장 듣기] 버튼(46dp)·목록 44dp 스피커 버튼 · 업데이트 확인 창 [다운로드 열기]. 약 8.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.2/english-1000-1.0.2.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.2",
+   "apk_size": 8488756,
+   "apk_sha256": "50a143e9282cd4c3a24e36b7813c8571f9bf131ae69aa55a677e5484eb85b73e",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
