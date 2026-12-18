@@ -23,7 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
-| **English 1000** | `com.hsh.english1000` | 1.0.0 | 1 | 8.4MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.0/english-1000-1.0.0.apk) | 2026-12-19 07:50 |
+| **English 1000** | `com.hsh.english1000` | 1.0.1 | 2 | 8.5MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.1/english-1000-1.0.1.apk) | 2026-12-19 08:22 |
 | **MyTape Claude** | `com.hsh.mytapeclaude` | 2.0.2 | 202 | 8.1MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk) | 2026-12-18 07:25 |
 | **포커스폰 (Force Phone)** | `com.focusphone` | 0.2.129 | 129 | 2.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.129/force-phone-0.2.129.apk) | 2026-12-18 15:20 |
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
@@ -116,7 +116,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
-| English 1000 | `english-1000-v1.0.0` |
+| English 1000 | `english-1000-v1.0.1` |
 | 포커스폰 (Force Phone) | `force-phone-v0.2.129` |
 | 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.8` |
 | MyVideo Player | `myvideo-player-v1.0.0` |
