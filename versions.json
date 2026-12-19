@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T12:53:21+09:00",
+ "updated_at": "2026-12-19T13:47:06+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -79,14 +79,14 @@
    "repo": "https://github.com/HSH88888/Mdir-android",
    "source": "public",
    "package": "com.hsh.mdir",
-   "latest_version": "1.0.37",
-   "version_code": 38,
-   "updated_at": "2026-12-19T11:17:48+09:00",
-   "notes": "열면 최근 파일(오늘·이번 주·이번 달·이전 그룹)부터 표시, 기존 도스식 패널은 [폴더]로 그대로 유지. 내장 뷰어 연결 수정 반영",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.37/mdir-v1.0.37-docviewer.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mdir-v1.0.37",
-   "apk_size": 1635250,
-   "apk_sha256": "e24add4fdec761e553e0acb20e98b163c27df7f4ad163ae4ffcae0a703981708"
+   "latest_version": "1.0.38",
+   "version_code": 39,
+   "updated_at": "2026-12-19T13:47:06+09:00",
+   "notes": "별도 최근 파일 화면을 없애고, 실행하면 기존 도스식 파란 패널에서 [최근파일]이 눌린 상태로 시작. 목록은 오늘·이번 주·이번 달·이전 그룹으로 표시",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.38/mdir-v1.0.38-docviewer.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mdir-v1.0.38",
+   "apk_size": 1631154,
+   "apk_sha256": "84761547dca5470aacc51b8af1a0b02f94eeed17976557c903248ec0fd154e5d"
   },
   {
    "id": "capture-draw",
