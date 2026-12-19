@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T13:47:06+09:00",
+ "updated_at": "2026-12-20T08:12:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "ai-roundtable",
+   "name": "AI 원탁 (AI Roundtable)",
+   "subtitle": "여러 AI가 한 주제로 3라운드 토론하고 합의하는 협업 톡방",
+   "category": "LLM·판단",
+   "source": "private",
+   "package": "com.hsh.airoundtable",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-19T23:12:00Z",
+   "notes": "첫 배포 — 로컬 Rust AI 즉답·요약·할 일 추출, OpenAI/Anthropic/Gemini API 키 실제 REST 호출(백그라운드·타임아웃·오류 시 로컬 폴백), 무료 웹 AI 인앱 웹뷰 팝업 프롬프트 전달(Google AI 검색 포함), 3라운드 토론(의견→반론·보완→합의 요약), 폴드 펼침 2단, 업데이트 확인(ai-roundtable)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/ai-roundtable-v1.0.0/ai-roundtable-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/ai-roundtable-v1.0.0",
+   "apk_size": 7325915,
+   "apk_sha256": "74c4e7b35a3519fd7cfebd400d30a980a65c773bbcf3e1b2d19669f4553652cb",
+   "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
+  },
   {
    "id": "my-control",
    "name": "MyControl",
