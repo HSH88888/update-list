@@ -280,12 +280,12 @@
    "latest_version": "4.8.0",
    "version_code": 480,
    "updated_at": "2026-12-19T00:09:50Z",
-   "notes": "로봇들이 돈이 없던 원인(예금을 꺼낼 수 없고 이자가 150초마다 붙음) 수리 — 출금·하루 기준 이자·예금 먼저 쓰고 대출은 나중 · 건설 로봇이 의뢰받아 집을 짓고 공사비를 범 · 오솔길 포장 도로(위에서 1.35배 빨리 걷기) · 6시간마다 대통령 선거(공약이 이자·도로·복지를 바꿈) · 자산 패널 📤 데이터 내보내기(CSV 5개). 4.7.1(해솔 100)과 서명 키가 달라 덮어 설치되지 않습니다 — 지우고 새로 설치하세요(마을 데이터는 처음부터).",
-   "apk_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/download/v4.8.0-build4/Rust-llm-pet-gtp-4.8.0-build4.apk",
-   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.8.0-build4",
+   "notes": "로봇들이 돈이 없던 원인(예금을 꺼낼 수 없고 이자가 150초마다 붙음) 수리 — 출금·하루 기준 이자·예금 먼저 쓰고 대출은 나중 · 건설 로봇이 의뢰받아 집을 짓고 공사비를 범 · 오솔길 포장 도로(위에서 1.35배 빨리 걷기) · 6시간마다 대통령 선거(공약이 이자·도로·복지를 바꿈) · 자산 패널 📤 데이터 내보내기(CSV 5개). 4.7.1(해솔 100)과 서명 키가 달라 덮어 설치되지 않습니다 — 지우고 새로 설치하세요(마을 데이터는 처음부터). 이번 판부터 GTP 고정 서명 키라 다음 업데이트는 앱 안에서 덮어 설치됩니다.",
+   "apk_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/download/v4.8.0-build6/Rust-llm-pet-gtp-4.8.0-build6.apk",
+   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.8.0-build6",
    "apk_size": 2748948,
-   "apk_sha256": "f13f8a2cd01bde6f06f85659744685ee2b49a0049204c35154e4dce0d659a2f9",
-   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.8.0-build4"
+   "apk_sha256": "7593c0a17bd8984a3687ce9691fab9f00fa0b115edcf22bc7bf63f3f16a9ed91",
+   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.8.0-build6"
   },
   {
    "id": "rust-brain",
