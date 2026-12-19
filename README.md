@@ -32,7 +32,7 @@
 | **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
 | **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
-| **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 4.7.1 | 471 | 2.4MB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/73bd4d2fed839567aee239bfc8de25724a9c9389/downloads/Haesol-100-4.7.1-arm64.apk) | 2026-12-17 15:59 |
+| **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 4.8.0 | 480 | 2.6MB | 공개 | [내려받기](https://github.com/HSH88888/Rust-llm-pet-gtp/releases/download/v4.8.0-build4/Rust-llm-pet-gtp-4.8.0-build4.apk) | 2026-12-19 09:09 |
 | **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.2.2 | 422 | 2.4MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.2-build57/Rust-llm-pet-v4.2.2-build57.apk) | 2026-12-16 16:05 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.81-ag | 81 | 786KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.81/MyBrowser-Anti-2.0.81.apk) | 2026-12-18 16:10 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |

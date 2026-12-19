@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T08:54:59+09:00",
+ "updated_at": "2026-12-19T09:09:55+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -272,19 +272,20 @@
   {
    "id": "rust-llm-pet-gtp",
    "name": "러스트 펫 GTP",
-   "subtitle": "로봇 100명의 마을 · 24시간 생활과 성장 달력",
+   "subtitle": "33마리 마을 · 건설 로봇·도로·대통령 선거·데이터 내보내기",
    "category": "LLM·판단",
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "4.7.1",
-   "version_code": 471,
-   "updated_at": "2026-12-17T06:59:35Z",
-   "notes": "두 손가락을 위로 밀어 지면 가까이에서 산 정상을 올려다볼 수 있습니다. 솔빛산 전경과 정상 정자의 카메라를 낮추고 가까운 물체가 잘리는 현상을 조정했습니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/73bd4d2fed839567aee239bfc8de25724a9c9389/downloads/Haesol-100-4.7.1-arm64.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/73bd4d2fed839567aee239bfc8de25724a9c9389/downloads/Haesol-100-4.7.1-arm64.apk",
-   "apk_size": 2557566,
-   "apk_sha256": "3e2db6d8e5562d0383838b68be38518f78b5e4204c873096e31bc036737fc7cb"
+   "latest_version": "4.8.0",
+   "version_code": 480,
+   "updated_at": "2026-12-19T00:09:50Z",
+   "notes": "로봇들이 돈이 없던 원인(예금을 꺼낼 수 없고 이자가 150초마다 붙음) 수리 — 출금·하루 기준 이자·예금 먼저 쓰고 대출은 나중 · 건설 로봇이 의뢰받아 집을 짓고 공사비를 범 · 오솔길 포장 도로(위에서 1.35배 빨리 걷기) · 6시간마다 대통령 선거(공약이 이자·도로·복지를 바꿈) · 자산 패널 📤 데이터 내보내기(CSV 5개). 4.7.1(해솔 100)과 서명 키가 달라 덮어 설치되지 않습니다 — 지우고 새로 설치하세요(마을 데이터는 처음부터).",
+   "apk_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/download/v4.8.0-build4/Rust-llm-pet-gtp-4.8.0-build4.apk",
+   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.8.0-build4",
+   "apk_size": 2748948,
+   "apk_sha256": "f13f8a2cd01bde6f06f85659744685ee2b49a0049204c35154e4dce0d659a2f9",
+   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.8.0-build4"
   },
   {
    "id": "rust-brain",
