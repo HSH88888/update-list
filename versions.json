@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T11:17:48+09:00",
+ "updated_at": "2026-12-19T12:53:21+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "my-control",
+   "name": "MyControl",
+   "subtitle": "내 앱 8개를 한 화면에서 제어하는 마스터 컨트롤 허브",
+   "category": "홈·생활",
+   "source": "private",
+   "package": "com.hsh.mycontrol",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-19T12:53:21+09:00",
+   "notes": "첫 배포 — 내 앱 8개(MyBrowser-Anti · 포커스폰 · 가상 주가 시뮬레이터 · MyTape · English 1000 · MDIR · HWP·PDF 뷰어 · 러스트 펫)를 한 화면에 모은 마스터 컨트롤 허브. 🎛️ 내 앱 허브(2열 카드 그리드 · 접근성 터치 3 / CLI 연동 5 배지 · 실시간 검색 · 빠른 매크로 칩 · 폴드 펼침 2단 상세), ⌨️ CLI 콘솔(명령 32개를 Rust 검증기가 확인한 뒤 실행 · 실행 기록), 🕹️ 매크로 · 리모컨(다른 앱 위 플로팅 리모컨 4버튼 · 매크로 단계 추가/삭제 · 저장: Rust nativeValidateMacro 검증 → SharedPreferences 영구 저장 · 앱 재시작 복원 · macro run 실행), 순수 Rust 코어(my-control-engine, std only, 외부 크레이트 0) libmycontrol_jni.so(arm64-v8a) + Jetpack Compose. 기존 내 앱 8개 원형 코드는 한 줄도 수정하지 않음(접근성 서비스 + 명시적 브로드캐스트). 상단 버전 배지 + [업데이트 확인]. 약 7.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/my-control-v1.0.0/my-control-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/my-control-v1.0.0",
+   "apk_size": 7265504,
+   "apk_sha256": "39957543bef835d6716d044ec7b2c14c7193f43951f4f4da9d619bfecf1b08cf",
+   "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
+  },
   {
    "id": "english-1000",
    "name": "English 1000",

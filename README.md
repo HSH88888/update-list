@@ -13,9 +13,9 @@
 |---|---|
 | 저장소 | **88개** (공개 72 · 비공개 16) |
 | 최근 7일 안에 푸시된 곳 | **26개** |
-| 여기서 배포 중인 앱 | **21개** (APK 20 · 버전만 1) |
+| 여기서 배포 중인 앱 | **22개** (APK 21 · 버전만 1) |
 | 분류 | 게임·실험 37 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
-| 데이터 기준 | 2026-12-19 09:20 KST |
+| 데이터 기준 | 2026-12-19 12:53 KST |
 
 ## 앱 최신 버전
 
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **MyControl** | `com.hsh.mycontrol` | 1.0.0 | 1 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-control-v1.0.0/my-control-1.0.0.apk) | 2026-12-19 12:53 |
 | **English 1000** | `com.hsh.english1000` | 1.0.3 | 4 | 8.5MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.3/english-1000-1.0.3.apk) | 2026-12-19 09:17 |
 | **MyTape Claude** | `com.hsh.mytapeclaude` | 2.0.2 | 202 | 8.1MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk) | 2026-12-18 07:25 |
 | **포커스폰 (Force Phone)** | `com.focusphone` | 0.2.129 | 129 | 2.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.129/force-phone-0.2.129.apk) | 2026-12-18 15:20 |
@@ -117,6 +118,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| MyControl | `my-control-v1.0.0` |
 | English 1000 | `english-1000-v1.0.3` |
 | 포커스폰 (Force Phone) | `force-phone-v0.2.129` |
 | 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.8` |
@@ -145,4 +147,4 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 4. 현황판(`index.html`)은 두 JSON을 브라우저에서 직접 읽으므로, JSON만 고치면 화면도 같이 바뀝니다.
 
 ---
-데이터 갱신: 2026-12-19T09:20:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
+데이터 갱신: 2026-12-19T12:53:21+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
