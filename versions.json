@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-19T09:09:55+09:00",
+ "updated_at": "2026-12-19T09:15:19+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -97,15 +97,15 @@
    "repo": "https://github.com/HSH88888/myvideo-player",
    "source": "public",
    "package": "com.hsh.myvideo",
-   "latest_version": "1.0.0",
-   "version_code": 1,
-   "updated_at": "2026-12-14T22:17:28Z",
-   "notes": "MDIR v1.0.33의 자체 동영상 재생기를 독립 앱으로. 광고·외부 SDK 0개",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/myvideo-player-v1.0.0",
-   "apk_size": 238448,
-   "apk_sha256": "29d10b37fe35ad3db92c9d68628b525cf60cccf88680143bb57fc97fef6265f6",
-   "source_release_url": "https://github.com/HSH88888/myvideo-player/releases/tag/v1.0.0"
+   "latest_version": "1.1.0",
+   "version_code": 2,
+   "updated_at": "2026-12-15T06:29:24Z",
+   "notes": "순수 Rust 재생 엔진 추가 — MediaPlayer가 못 여는 22개 형식(avi·flv·ts·wmv·ogv·vob 등)을 매직바이트로 확인해 자동 재생. 광고·외부 SDK 0개, v1.0.0과 같은 서명 키",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.1.0/myvideo-player-1.1.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/myvideo-player-v1.1.0",
+   "apk_size": 484208,
+   "apk_sha256": "374a7c0787c3a648383bbfbfb6654e9b531d11672dc7e5c41c4b930e8dbbe25c",
+   "source_release_url": "https://github.com/HSH88888/myvideo-player/releases/tag/v1.1.0"
   },
   {
    "id": "mytape-player-claude",

@@ -11,15 +11,15 @@
 
 | | |
 |---|---|
-| 저장소 | **84개** (공개 70 · 비공개 14) |
-| 최근 7일 안에 푸시된 곳 | **29개** |
-| 여기서 배포 중인 앱 | **19개** |
-| 분류 | 게임·실험 37 · 앱·도구 38 · LLM·판단 뇌 6 · 자동매매 3 |
-| 데이터 기준 | 2026-12-16 13:12 KST |
+| 저장소 | **88개** (공개 72 · 비공개 16) |
+| 최근 7일 안에 푸시된 곳 | **26개** |
+| 여기서 배포 중인 앱 | **21개** (APK 20 · 버전만 1) |
+| 분류 | 게임·실험 37 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
+| 데이터 기준 | 2026-12-19 09:20 KST |
 
 ## 앱 최신 버전
 
-모두 이 저장소의 릴리스 자산입니다. 구버전은 올리지 않고 **앱마다 최신 1개**만 둡니다.
+앱마다 **최신 1개**만 둡니다. APK는 이 저장소 릴리스 자산이거나(일부는 앱 저장소의 최신 릴리스 자산) 바로 내려받을 수 있습니다.
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
@@ -29,9 +29,10 @@
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
 | **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.15 | 21 | 594KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.15/PhoneToPhoneTether-v2.0.15.apk) | 2026-12-16 13:05 |
 | **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.8 | 9 | 1.5MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.8/InconvenientHome-v1.0.8.apk) | 2026-12-16 16:52 |
-| **MyVideo Player** | `com.hsh.myvideo` | 1.0.0 | 1 | 233KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.0.0/myvideo-player-1.0.0.apk) | 2026-12-15 07:17 |
+| **MyVideo Player** | `com.hsh.myvideo` | 1.1.0 | 2 | 473KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.1.0/myvideo-player-1.1.0.apk) | 2026-12-15 15:29 |
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.0.0 | 1 | 137KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk) | 2026-12-15 07:17 |
-| **MDIR** | `com.hsh.mdir` | 1.0.33 | 34 | 477KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.33/Mdir-v1.0.33.apk) | 2026-12-15 06:53 |
+| **MDIR** | `com.hsh.mdir` | 1.0.35 | 36 | 1.6MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.35/mdir-v1.0.35-docviewer.apk) | 2026-12-19 07:56 |
+| **HWP·PDF 뷰어** | `com.hsh.hwpviewer` | 1.3.1 | 10 | 925KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/hwp-pdf-viewer-v1.3.1/hwp-pdf-viewer-v1.3.1.apk) | 2026-12-19 07:56 |
 | **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 4.8.0 | 480 | 2.6MB | 공개 | [내려받기](https://github.com/HSH88888/Rust-llm-pet-gtp/releases/download/v4.8.0-build4/Rust-llm-pet-gtp-4.8.0-build4.apk) | 2026-12-19 09:09 |
 | **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.2.2 | 422 | 2.4MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.2-build57/Rust-llm-pet-v4.2.2-build57.apk) | 2026-12-16 16:05 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.81-ag | 81 | 786KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.81/MyBrowser-Anti-2.0.81.apk) | 2026-12-18 16:10 |
@@ -119,9 +120,10 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | English 1000 | `english-1000-v1.0.2` |
 | 포커스폰 (Force Phone) | `force-phone-v0.2.129` |
 | 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.8` |
-| MyVideo Player | `myvideo-player-v1.0.0` |
+| MyVideo Player | `myvideo-player-v1.1.0` |
 | 캡처 드로우 (CaptureDraw) | `capture-draw-v1.0.0` |
-| MDIR | `mdir-v1.0.33` |
+| MDIR | `mdir-v1.0.35` |
+| HWP·PDF 뷰어 | `hwp-pdf-viewer-v1.3.1` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.2-build57` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.81` |
 | RustUsbNet | `rustusbnet-v2.0.12` |
@@ -143,4 +145,4 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 4. 현황판(`index.html`)은 두 JSON을 브라우저에서 직접 읽으므로, JSON만 고치면 화면도 같이 바뀝니다.
 
 ---
-데이터 갱신: 2026-12-16T13:12:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
+데이터 갱신: 2026-12-19T09:20:00+09:00 · 만든이 [@HSH88888](https://github.com/HSH88888)
