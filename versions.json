@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T11:12:01+09:00",
+ "updated_at": "2026-12-20T12:42:20+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -112,14 +112,14 @@
    "repo": "https://github.com/HSH88888/force-phone",
    "source": "private",
    "package": "com.focusphone",
-   "latest_version": "0.2.129",
-   "version_code": 129,
-   "updated_at": "2026-12-18T15:20:17+09:00",
-   "notes": "할 일 고치기 '내용 / 메모' 에서 엔터(↵)는 줄바꿈 — 커서 자리에 줄이 바뀌고 칸이 그만큼 커짐(48dp→236dp), 엔터로 창이 닫히거나 저장되지 않음, [저장] 뒤에도 줄바꿈 그대로. 제목 칸은 한 줄 유지",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.129/force-phone-0.2.129.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/force-phone-v0.2.129",
+   "latest_version": "0.2.130",
+   "version_code": 130,
+   "updated_at": "2026-12-20T12:42:20+09:00",
+   "notes": "지금 시각 칸 오른쪽 위에 실시간 배터리 — 작은 가로형 사각형 배터리 아이콘(잔량 게이지)+숫자(50%, 충전 중 ⚡50%), 보통 회색·20% 이하 경고 주황빛 빨강·충전 중 흰 강조, 권한 없이 ACTION_BATTERY_CHANGED·BatteryManager 로 실시간 갱신, 접힌 화면·펼친 화면 공용",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.130/force-phone-0.2.130.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/force-phone-v0.2.130",
    "apk_size": 2981249,
-   "apk_sha256": "edc354dcad4cf6236b538a4c28637a79a2311de5da0cbcd3bac7a59f1e5d147e",
+   "apk_sha256": "451be348f905476b386b9872bdd089f118e088ecbc9cdd0181ea4584f8c33ff4",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
