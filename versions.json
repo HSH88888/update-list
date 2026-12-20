@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T13:19:58+09:00",
+ "updated_at": "2026-12-20T15:29:25+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "my-vision",
+   "name": "MyVision",
+   "subtitle": "순수 Rust 실시간 카메라 비전 + AI 상황 설명",
+   "category": "사진·도구",
+   "source": "private",
+   "package": "com.hsh.myvision",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-20T15:29:25+09:00",
+   "notes": "첫 배포 — 실시간 카메라 프레임을 순수 Rust 코어(std only, 외부 크레이트 0)가 매 프레임 분석해 윤곽선 밀도·대비·움직임·장면 변화를 수치화하고, 16×12 격자 블록 클러스터링으로 바운딩 박스를 뽑아 주며(최대 6개), 장면 변화가 임계치를 넘고 3초 쿨다운이 지나면 자동 AI 트리거를 발행합니다. OpenAI·Anthropic·Gemini 비전 API 키를 넣으면 현재 프레임(JPEG Base64)을 보내 한국어 상황 설명을 받고, 키가 없거나 오프라인이면 Rust 로컬 장면 요약으로 자동 폴백하며 한국어 TTS로 읽어 줍니다. 5개 모드(OBJECT·TELEMETRY·MEASURE·THERMAL 밝기 기반 의사 온도·OCR 글자 영역 검출), 폴드 펼침 2단 화면, 상단 버전 배지 v1.0.0 + [업데이트 확인](update-list my-vision). arm64-v8a libmyvision_jni.so + Jetpack Compose. 약 7.9MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/my-vision-v1.0.0",
+   "apk_size": 7937144,
+   "apk_sha256": "31d9bf8ef37f25804af0e0457375ba579571a9da18d55247b0fa2f135e98685d",
+   "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
+  },
   {
    "id": "force-phone-web",
    "name": "포커스폰 웹 (Force Phone Web)",

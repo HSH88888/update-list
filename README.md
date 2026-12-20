@@ -13,7 +13,7 @@
 |---|---|
 | 저장소 | **88개** (공개 72 · 비공개 16) |
 | 최근 7일 안에 푸시된 곳 | **26개** |
-| 여기서 배포 중인 앱 | **25개** (APK 24 · 버전만 1) |
+| 여기서 배포 중인 앱 | **26개** (APK 25 · 버전만 1) |
 | 분류 | 게임·실험 37 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
 | 데이터 기준 | 2026-12-19 12:53 KST |
 
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **MyVision** | `com.hsh.myvision` | 1.0.0 | 1 | 7.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk) | 2026-12-20 15:29 |
 | **포커스폰 웹 (Force Phone Web)** | `com.focusphone.web` | 0.2.130-web | 130 | 2.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-web-v0.2.130/force-phone-web-0.2.130.apk) | 2026-12-20 11:11 |
 | **MyBrowser Upscaling** | `com.hsh.mybrowserupscale` | 1.0.0 | 1 | 7.1MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-browser-upscale-v1.0.0/my-browser-upscale-1.0.0.apk) | 2026-12-20 09:22 |
 | **AI 원탁 (AI Roundtable)** | `com.hsh.airoundtable` | 1.0.0 | 1 | 7.0MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/ai-roundtable-v1.0.0/ai-roundtable-1.0.0.apk) | 2026-12-20 08:11 |
@@ -121,6 +122,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| MyVision | `my-vision-v1.0.0` |
 | 포커스폰 웹 (Force Phone Web) | `force-phone-web-v0.2.130` |
 | MyBrowser Upscaling | `my-browser-upscale-v1.0.0` |
 | AI 원탁 (AI Roundtable) | `ai-roundtable-v1.0.0` |
