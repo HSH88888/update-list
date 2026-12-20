@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T17:25:11+09:00",
+ "updated_at": "2026-12-20T17:32:55+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -164,15 +164,15 @@
    "repo": "https://github.com/HSH88888/Capture-draw",
    "source": "public",
    "package": "com.hsh.photodraw",
-   "latest_version": "1.4.1",
-   "version_code": 7,
-   "updated_at": "2026-12-20T08:25:11Z",
-   "notes": "상단 바 7버튼(열기·저장·공유·↶·↷·지우기·CLI)을 가로 전체 너비에 가중치 1로 균등 분배해 큼직하게 — 전면(약 340dp) 높이 50dp·글자 13sp·간격 2dp, 펼친 화면(600dp 이상) 56dp·17sp·간격 4dp, 접기/펼치기 때 즉시 갱신. 버전 표시(v1.4.1)는 아래 줄 맞춤·업데이트 옆으로 이동(누르면 업데이트 확인). 되돌리기·다시하기 비활성 흐림 0.35→0.45. v1.4.0의 CLI·HTTP 서버·명령 붙여넣기·그리기·저장·공유 포함. 약 157KB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.4.1/CaptureDraw-v1.4.1.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/capture-draw-v1.4.1",
+   "latest_version": "1.4.2",
+   "version_code": 8,
+   "updated_at": "2026-12-20T17:32:55+09:00",
+   "notes": "상하단 균형 조절 — 상단 ↶·↷ 기호를 전용 크기(전면 18sp·펼침 23sp)로 키워 열기·저장·공유·지우기·CLI 와 시각적 균형을 맞추고, 상단 버튼 높이는 전면 48dp·펼침 52dp(바 56·64dp)로 단정하게 낮췄습니다. 하단 도구(펜·형광펜·○·□·→·T) 버튼 높이는 전면 43dp·펼침 47dp 로 키우고 ○·□·→·T 기호도 전면 17.5sp·펼침 21sp(글자 13·15.5sp)로 키웠습니다. 맨 아래 줄(색상·두께·맞춤·업데이트·v1.4.2)은 전면 36dp·펼침 40dp 높이로 넓히고 버전 글자를 조금 밝게, draw.setBars 에 하단 합계 높이(전면 95dp·펼침 106dp)를 정확히 반영. 단위 테스트 96건 통과. 약 157KB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.4.2/CaptureDraw-v1.4.2.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/capture-draw-v1.4.2",
    "apk_size": 160989,
-   "apk_sha256": "6b6d210be2dded6a904696a64abe5f6b425cbf490d0d2c2ceec53ae349114e95",
-   "source_release_url": "https://github.com/HSH88888/Capture-draw/releases/tag/v1.4.1"
+   "apk_sha256": "0c38076997872c60232c4c7c40dee7d03c828b3f1a73bec09be39df0bee89ecf",
+   "source_release_url": "https://github.com/HSH88888/Capture-draw/releases/tag/v1.4.2"
   },
   {
    "id": "myvideo-player",

@@ -35,7 +35,7 @@
 | **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.15 | 21 | 594KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.15/PhoneToPhoneTether-v2.0.15.apk) | 2026-12-16 13:05 |
 | **불편한 홈 (Uncomfortable Home)** | `com.hsh.inconvenienthome` | 1.0.8 | 9 | 1.5MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/uncomfortable-home-v1.0.8/InconvenientHome-v1.0.8.apk) | 2026-12-16 16:52 |
 | **MyVideo Player** | `com.hsh.myvideo` | 1.1.0 | 2 | 473KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/myvideo-player-v1.1.0/myvideo-player-1.1.0.apk) | 2026-12-15 15:29 |
-| **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.4.1 | 7 | 157KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.4.1/CaptureDraw-v1.4.1.apk) | 2026-12-20 17:25 |
+| **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.4.2 | 8 | 157KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.4.2/CaptureDraw-v1.4.2.apk) | 2026-12-20 17:33 |
 | **MDIR** | `com.hsh.mdir` | 1.0.35 | 36 | 1.6MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.35/mdir-v1.0.35-docviewer.apk) | 2026-12-19 07:56 |
 | **HWP·PDF 뷰어** | `com.hsh.hwpviewer` | 1.3.1 | 10 | 925KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/hwp-pdf-viewer-v1.3.1/hwp-pdf-viewer-v1.3.1.apk) | 2026-12-19 07:56 |
 | **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 4.8.0 | 480 | 2.6MB | 공개 | [내려받기](https://github.com/HSH88888/Rust-llm-pet-gtp/releases/download/v4.8.0-build6/Rust-llm-pet-gtp-4.8.0-build6.apk) | 2026-12-19 09:09 |
@@ -131,7 +131,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | 포커스폰 (Force Phone) | `force-phone-v0.2.132` |
 | 불편한 홈 (Uncomfortable Home) | `uncomfortable-home-v1.0.8` |
 | MyVideo Player | `myvideo-player-v1.1.0` |
-| 캡처 드로우 (CaptureDraw) | `capture-draw-v1.4.1` |
+| 캡처 드로우 (CaptureDraw) | `capture-draw-v1.4.2` |
 | MDIR | `mdir-v1.0.35` |
 | HWP·PDF 뷰어 | `hwp-pdf-viewer-v1.3.1` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.2-build57` |
