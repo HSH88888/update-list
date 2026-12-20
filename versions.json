@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T10:21:23+09:00",
+ "updated_at": "2026-12-20T11:12:01+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "force-phone-web",
+   "name": "포커스폰 웹 (Force Phone Web)",
+   "subtitle": "메모·그림 통합과 내장 웹뷰를 얹은 포커스폰 실험판 — 기존 포커스폰과 나란히 설치",
+   "category": "홈·생활",
+   "source": "private",
+   "package": "com.focusphone.web",
+   "latest_version": "0.2.130-web",
+   "version_code": 130,
+   "updated_at": "2026-12-20T11:12:01+09:00",
+   "notes": "포커스폰 웹 첫 실험판 — 기존 포커스폰(0.2.129)과 나란히 설치되는 별도 앱(com.focusphone.web). 독 1번 메모 안에 메모|그림 탭 통합, 독 2번 '웹'(인터넷 창)으로 내장 웹뷰(EmbeddedWebPanel) 열림 — 다른 칸에 다녀와도 보던 페이지 유지, 주소/검색줄·뒤로/앞으로/새로고침·전체화면. 업데이트 확인은 update-list force-phone-web 항목",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/force-phone-web-v0.2.130/force-phone-web-0.2.130.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/force-phone-web-v0.2.130",
+   "apk_size": 3018409,
+   "apk_sha256": "9dc4cc65617ef70326e7d943e6e86595f0da7580f09dc86134272f5c77f2ec28",
+   "source_note": "로컬 저장소(실험 버전) — APK만 배포"
+  },
   {
    "id": "my-browser-upscale",
    "name": "MyBrowser Upscaling",
