@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T09:23:12+09:00",
+ "updated_at": "2026-12-20T09:31:29+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -77,14 +77,14 @@
    "category": "홈·생활",
    "source": "private",
    "package": "com.hsh.english1000",
-   "latest_version": "1.0.4",
-   "version_code": 5,
-   "updated_at": "2026-12-20T09:05:27+09:00",
-   "notes": "v1.0.4 — 🔊 전체 듣기: ✨ 예문 3개·💬 짧은 대화 팝업 우상단 [🔊 전체 듣기](재생 중 [⏹ 정지]) → 본문의 발음 가능한 영어 문장(data-e1k-tts)을 위에서 아래로 DOM 순서대로·중복 없이 수집(상단 사용자 질문 박스 data-e1k-question·질문 원문/한국어 꼬리말로 제외) → window.English1000Tts.speakAll(jsonArray) 브리지 → 현재 선택한 TTS(폰 TTS·구글 음성·구글 번역 TTS mp3)로 한 문장이 완전히 끝난 뒤 약 350ms 텀을 두고 다음 문장을 읽는 겹침 없는 순차 재생(안전 타임아웃 포함) · 현재 읽는 문장 부드러운 하이라이트(window.__e1kAiTts.highlight(index)) · [⏹ 정지]·팝업 닫기(onClose/DisposableEffect) 시 즉시 자동 정지. 약 8.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.4/english-1000-1.0.4.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.4",
-   "apk_size": 8521524,
-   "apk_sha256": "dc2600c151dc66b3849b39bff4dafafe71724523af64e702c49f64291e30ea83",
+   "latest_version": "1.0.5",
+   "version_code": 6,
+   "updated_at": "2026-12-20T09:31:29+09:00",
+   "notes": "v1.0.5 — 열린 영어 단어 터치 → 단어 뜻·발음 팝업: 현재 TTS 모드로 1회 발음 + 영단어·발음기호·한글 뜻(Google Translate translate_a/single dt=bd 품사별 뜻, 실패 시 clients5 백업)·영영 풀이(Free Dictionary API 최대 3개 + 첫 풀이 한글 해석)·[🔊 발음]·[⭐ 단어장에 추가/저장됨 ✓]·[닫기], 오프라인/실패 시 발음은 그대로 + 안내·[다시 시도] · 빈칸 힌트에서 가려진 ____ 칸은 기존처럼 다음 단어 공개 · ⭐ 단어장(SharedPreferences english1000_vocab 영구 저장·중복 방지·삭제·최대 500·저장된 뜻 캐시·메인 상단 [⭐ 단어장 N]) · ⭐ 단어장 탭(단어·발음기호·한글 뜻·영영 뜻 해석·영영 풀이·🔊 발음·✕ 삭제) · 🎯 퀴즈 탭(4개 이상 4지선다 영단어→한글 뜻 4개 중 고르기·정답 ✓/오답 ✕·[다음 문제] / 4개 미만 카드 뒤집기 [뜻 보기]→[알았어요]/[몰랐어요], 맞힌 개수·진행률·[다시 풀기]). 약 8.6MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.5/english-1000-1.0.5.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.5",
+   "apk_size": 8570676,
+   "apk_sha256": "be33445b2d56c27e7cf82d559453e90449127b74f1e265293f5d88aec5700ff1",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
