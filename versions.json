@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T09:05:27+09:00",
+ "updated_at": "2026-12-20T09:23:12+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "my-browser-upscale",
+   "name": "MyBrowser Upscaling",
+   "subtitle": "유튜브·웹 영상을 더 선명하게 — WebGL2 CAS 업스케일 브라우저",
+   "category": "브라우저",
+   "source": "private",
+   "package": "com.hsh.mybrowserupscale",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-20T00:22:47Z",
+   "notes": "첫 배포 — WebGL2 GPU CAS(Contrast Adaptive Sharpening)+색감 보정 셰이더 업스케일, CORS·DRM 으로 texImage2D 가 막히면 CSS 필터+SVG unsharp 자동 폴백, 반반 비교 스플릿, 1080p 렌더 타깃 클램프, 주입 JS 의 requestAnimationFrame FPS 표본을 1초마다 MBUpscaleNative.onFps→Rust nativeReportFps 로 넘겨 24 FPS 미만 자동 경량 720p(28 FPS 회복 시 복귀), 프리셋 4종(원본·선명·애니·시네마), 폴드 펼침 2단, 순수 Rust 코어(std only) libmybrowserupscale_jni.so arm64-v8a + Jetpack Compose, 업데이트 다이얼로그 새 버전 시 [⬇ 다운로드 열기]. 약 7.1MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/my-browser-upscale-v1.0.0/my-browser-upscale-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/my-browser-upscale-v1.0.0",
+   "apk_size": 7439162,
+   "apk_sha256": "c0ef0bca4b586aae362f9c290d03ae23f50f5bdbe7e9246f92ec79c6be6553b0",
+   "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
+  },
   {
    "id": "ai-roundtable",
    "name": "AI 원탁 (AI Roundtable)",
