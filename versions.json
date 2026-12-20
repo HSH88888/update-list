@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T08:12:00+09:00",
+ "updated_at": "2026-12-20T09:01:55+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -60,14 +60,14 @@
    "category": "홈·생활",
    "source": "private",
    "package": "com.hsh.english1000",
-   "latest_version": "1.0.3",
-   "version_code": 4,
-   "updated_at": "2026-12-19T09:17:28+09:00",
-   "notes": "v1.0.3 — ✨ 예문 3개 WebView 팝업 안 영어 문장 터치 발음(문장 자체 또는 옆의 작은 🔊 버튼 → 현재 선택한 TTS(폰 TTS·구글 음성·구글 번역)로 1회 재생, window.English1000Tts 브리지·data-e1k-tts 중복 방지·링크 이동 차단·MutationObserver 스트리밍 대응, 문장 단위만·입력창/버튼/상단 질문 박스 제외) · 💬 짧은 대화(같은 팝업에서 A/B 4줄 내외 실생활 영어 대화와 한국어 해석, 오디오 루프·반사·빈칸·목록에 [예문 3개]와 함께 배치) · 반사·빈칸 하단 버튼 3개 [✓ 외웠음](1·3·7일 복습 예약) / [✗ 못 외웠음](별표 없이 못 외움 기록) / [★ 다시 보기](★ 별표+다시 보기) · 👀 문장별 본 횟수(seenCount) 카드 왼쪽 위 표시·SharedPreferences 저장 · 1회독 우선 큐(안 본 문장을 #001→#1000 순서로 무조건 최우선, 모두 본 뒤 1·3·7일 복습 예정 → 못 외웠음/다시 보기 → 나머지, 본 횟수 적은 문장 우선) · 한국어 제목 줄간격 확대. 약 8.5MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.3/english-1000-1.0.3.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.3",
-   "apk_size": 8505140,
-   "apk_sha256": "6492507f72ad6e28e9339961e272ea20e5b1e0dbb4c11a72db30a402e04f0297",
+   "latest_version": "1.0.4",
+   "version_code": 5,
+   "updated_at": "2026-12-20T09:01:55+09:00",
+   "notes": "v1.0.4 — 🔊 전체 듣기: ✨ 예문 3개·💬 짧은 대화 팝업 우상단 [🔊 전체 듣기](재생 중 [⏹ 정지]) → 본문의 발음 가능한 영어 문장(data-e1k-tts)을 위에서 아래로 DOM 순서대로·중복 없이 수집(상단 사용자 질문 박스 data-e1k-question·질문 원문/한국어 꼬리말로 제외) → window.English1000Tts.speakAll(jsonArray) 브리지 → 현재 선택한 TTS(폰 TTS·구글 음성·구글 번역 TTS mp3)로 한 문장이 완전히 끝난 뒤 약 350ms 텀을 두고 다음 문장을 읽는 겹침 없는 순차 재생(안전 타임아웃 포함) · 현재 읽는 문장 부드러운 하이라이트(window.__e1kAiTts.highlight(index)) · [⏹ 정지]·팝업 닫기(onClose/DisposableEffect) 시 즉시 자동 정지. 약 8.5MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.4/english-1000-1.0.4.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/english-1000-v1.0.4",
+   "apk_size": 8521524,
+   "apk_sha256": "199996ab86ee3191845130575984e65beeffe87b49ce53d59110f96430a85801",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
