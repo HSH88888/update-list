@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T15:41:29+09:00",
+ "updated_at": "2026-12-20T17:25:11+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -164,15 +164,15 @@
    "repo": "https://github.com/HSH88888/Capture-draw",
    "source": "public",
    "package": "com.hsh.photodraw",
-   "latest_version": "1.0.0",
-   "version_code": 1,
-   "updated_at": "2026-12-14T22:17:06Z",
-   "notes": "사진그림(PhotoDraw) 후속 — 펜·형광펜·도형·글자, 외부 SDK 0개 약 137KB. 패키지가 같아 덮어 설치된다",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.0.0/CaptureDraw-v1.0.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/capture-draw-v1.0.0",
-   "apk_size": 140509,
-   "apk_sha256": "9c9c9c00f4f558b6bf9d4bff00a1dc3995e4fcb869a28a8836dd53611c82f0e1",
-   "source_release_url": "https://github.com/HSH88888/Capture-draw/releases/tag/v1.0.0"
+   "latest_version": "1.4.1",
+   "version_code": 7,
+   "updated_at": "2026-12-20T08:25:11Z",
+   "notes": "상단 바 7버튼(열기·저장·공유·↶·↷·지우기·CLI)을 가로 전체 너비에 가중치 1로 균등 분배해 큼직하게 — 전면(약 340dp) 높이 50dp·글자 13sp·간격 2dp, 펼친 화면(600dp 이상) 56dp·17sp·간격 4dp, 접기/펼치기 때 즉시 갱신. 버전 표시(v1.4.1)는 아래 줄 맞춤·업데이트 옆으로 이동(누르면 업데이트 확인). 되돌리기·다시하기 비활성 흐림 0.35→0.45. v1.4.0의 CLI·HTTP 서버·명령 붙여넣기·그리기·저장·공유 포함. 약 157KB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.4.1/CaptureDraw-v1.4.1.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/capture-draw-v1.4.1",
+   "apk_size": 160989,
+   "apk_sha256": "6b6d210be2dded6a904696a64abe5f6b425cbf490d0d2c2ceec53ae349114e95",
+   "source_release_url": "https://github.com/HSH88888/Capture-draw/releases/tag/v1.4.1"
   },
   {
    "id": "myvideo-player",
