@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-20T17:32:55+09:00",
+ "updated_at": "2026-12-21T10:01:27+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "my-alarm",
+   "name": "MyAlarm",
+   "subtitle": "레트로 크림·에스프레소 알람 + 홈 화면 위젯 4종",
+   "category": "홈·생활",
+   "source": "private",
+   "package": "com.hsh.myalarm",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-21T10:01:27+09:00",
+   "notes": "첫 배포 — 레트로 크림·에스프레소 알람 앱. 알람 데이터 모델·반복 규칙(주간 요일·2주 격주·월간 N주차/마지막주·1회성)·다음 울림 시각·한국 공휴일(양력 8개 + 음력 2024~2035 + 대체공휴일) 제외·카운트다운·업데이트 버전 비교를 전부 순수 Rust 코어(std only, 외부 크레이트 0)가 계산하고, Kotlin은 AlarmManager.setAlarmClock 정확한 알람 스케줄링·기본 알림/강한 알람(잠금화면 전체화면, 5분 미루기)·부팅 후 재등록·홈 화면 위젯 4종(2×1·4×1·4×2·4×4, 바탕 투명/실선/아날로그 테두리)·Compose UI를 담당합니다. 한 줄 가로 스냅 시간 휠(시 00~23·분 00~55·±1분), 상단 버전 배지 v1.0.0 + [업데이트 확인](update-list my-alarm). arm64-v8a libmyalarm_jni.so + Jetpack Compose. 약 7.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.0/my-alarm-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/my-alarm-v1.0.0",
+   "apk_size": 7264811,
+   "apk_sha256": "f2439f2fbe239256cf94bf51daf692586a855efff945709170e100b0beccfd6f",
+   "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
+  },
   {
    "id": "my-vision",
    "name": "MyVision",
