@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-21T15:10:00+09:00",
+ "updated_at": "2026-12-22T08:54:05+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -342,14 +342,14 @@
    "category": "브라우저",
    "source": "private",
    "package": "com.hsh.mybrowser.adblock",
-   "latest_version": "1.0.1",
-   "version_code": 2,
-   "updated_at": "2026-12-21T13:34:41+09:00",
-   "notes": "v1.0.1 핫픽스 — 1.0.0 실행 직후 삼성 안드로이드에서 \"설치된 웹뷰 버전이 MyBrowser Anti AdBlock에서 충돌을 일으킵니다\" 팝업과 함께 크래시하던 문제를 고쳤습니다. 원인은 shouldInterceptRequest가 웹뷰 IO 스레드(Chrome_IOThread)에서 불리는데 그 안에서 UI 스레드 전용 view.getUrl()을 불러 \"A WebView method was called on thread 'Chrome_IOThread'\" 예외가 난 것. ① shouldInterceptRequest에서 view.getUrl()을 완전히 제거하고 요청 헤더 Referer(대소문자 무시, AdBlock.Pure.referer) → UI 스레드가 갱신하는 volatile currentUrl 순서로 발생 페이지를 얻습니다. ② 광고 목록 백그라운드 적재(AdBlock.loadBlockList)는 UI 스레드에서 미리 잡은 AssetManager만 쓰도록 바꿔 Activity가 닫혀도 안전하게 했습니다. ③ currentUrl·adblockOn·Engine.state volatile, blockedOnPage·blockedTotal AtomicInteger, Rust JNI catch_unwind(panic=abort 아님) 점검. ④ 회귀 검사: 정적 검사 check_adblock_thread_101(shouldInterceptRequest에 view. 없음·Referer→currentUrl 순서) + AdBlockCheck Pure.referer 7건. 그 밖의 기능·UI·광고 차단 엔진은 1.0.0 그대로. 약 4.3MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.1/mybrowser-anti-adblock-1.0.1.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.1",
+   "latest_version": "1.0.2",
+   "version_code": 3,
+   "updated_at": "2026-12-22T08:54:05+09:00",
+   "notes": "v1.0.2 — 더보기(⋮) 첫 화면(바둑판은 자주 쓰는 것)에 「광고 데이터 추출」 버튼을 넣었습니다. 광고가 뜬 화면에서 한 번 누르면 ① 기본 정보(시각 KST·앱 버전·페이지 주소·제목·광고 차단 켬/끔·필터 목록 규칙 줄 수·코스메틱 CSS 상태) ② 최근 네트워크 요청 최신 300건(막음/통과·종류·호스트·발생 페이지·이유·정리한 주소, 누적 전체/막음/통과) ③ 페이지의 iframe(최대 30개)과 광고 의심 DOM(script/img/a/div/ins/aside, 합쳐 최대 80개: 태그·id·class·src/href·크기·보임) + 주입된 광고 숨김 style 태그(myb-adblock-css) 규칙/길이를 한 글(.txt)로 뽑아 클립보드에 바로 복사하고 [클립보드 복사]·[파일 저장/공유] 카드를 띄웁니다. 공유는 파일(.txt)과 글을 함께 보내며 cacheDir/share를 ShareProvider content://로 엽니다. 주소의 쿼리 값(토큰)·#조각·아이디:비밀번호는 지우고 헤더(쿠키·Authorization)는 기록하지 않습니다. 1.0.1 웹뷰 IO 스레드 핫픽스는 그대로. 약 4.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.2/mybrowser-anti-adblock-1.0.2.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.2",
    "apk_size": 4524830,
-   "apk_sha256": "38241198ab16c5b046aa12db22d15bbc2691a80256261d0f15a677415ce11c0e",
+   "apk_sha256": "82a18363740b21e00f19bb5d6668748c916c21ba1c868ade0cc2cee40bec91a1",
    "source_note": "로컬 저장소(비공개) — GitHub 소스 저장소는 아직 만들지 않음, APK만 배포"
   },
   {
