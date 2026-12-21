@@ -23,7 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
-| **MyAlarm** | `com.hsh.myalarm` | 1.0.6 | 7 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.6/my-alarm-1.0.6.apk) | 2026-12-21 14:50 |
+| **MyAlarm** | `com.hsh.myalarm` | 1.0.7 | 8 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.7/my-alarm-1.0.7.apk) | 2026-12-21 15:10 |
 | **MyBrowser Anti AdBlock** | `com.hsh.mybrowser.adblock` | 1.0.1 | 2 | 4.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.1/mybrowser-anti-adblock-1.0.1.apk) | 2026-12-21 13:34 |
 | **MyVision** | `com.hsh.myvision` | 1.0.0 | 1 | 7.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk) | 2026-12-20 15:29 |
 | **포커스폰 웹 (Force Phone Web)** | `com.focusphone.web` | 0.2.130-web | 130 | 2.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-web-v0.2.130/force-phone-web-0.2.130.apk) | 2026-12-20 11:11 |
@@ -124,7 +124,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
-| MyAlarm | `my-alarm-v1.0.6` |
+| MyAlarm | `my-alarm-v1.0.7` |
 | MyVision | `my-vision-v1.0.0` |
 | 포커스폰 웹 (Force Phone Web) | `force-phone-web-v0.2.130` |
 | MyBrowser Upscaling | `my-browser-upscale-v1.0.0` |
