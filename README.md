@@ -23,7 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
-| **MyAlarm** | `com.hsh.myalarm` | 1.0.0 | 1 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.0/my-alarm-1.0.0.apk) | 2026-12-21 10:01 |
+| **MyAlarm** | `com.hsh.myalarm` | 1.0.1 | 2 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.1/my-alarm-1.0.1.apk) | 2026-12-21 10:25 |
 | **MyVision** | `com.hsh.myvision` | 1.0.0 | 1 | 7.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk) | 2026-12-20 15:29 |
 | **포커스폰 웹 (Force Phone Web)** | `com.focusphone.web` | 0.2.130-web | 130 | 2.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-web-v0.2.130/force-phone-web-0.2.130.apk) | 2026-12-20 11:11 |
 | **MyBrowser Upscaling** | `com.hsh.mybrowserupscale` | 1.0.0 | 1 | 7.1MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-browser-upscale-v1.0.0/my-browser-upscale-1.0.0.apk) | 2026-12-20 09:22 |
@@ -123,7 +123,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
-| MyAlarm | `my-alarm-v1.0.0` |
+| MyAlarm | `my-alarm-v1.0.1` |
 | MyVision | `my-vision-v1.0.0` |
 | 포커스폰 웹 (Force Phone Web) | `force-phone-web-v0.2.130` |
 | MyBrowser Upscaling | `my-browser-upscale-v1.0.0` |
