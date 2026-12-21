@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-21T10:25:05+09:00",
+ "updated_at": "2026-12-21T11:26:07+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -22,18 +22,18 @@
   {
    "id": "my-alarm",
    "name": "MyAlarm",
-   "subtitle": "레트로 크림·에스프레소 알람 + 홈 화면 위젯 4종",
+   "subtitle": "고대비 화이트·블랙 알람 + 가변 크기 홈 화면 위젯 4종",
    "category": "홈·생활",
    "source": "private",
    "package": "com.hsh.myalarm",
-   "latest_version": "1.0.1",
-   "version_code": 2,
-   "updated_at": "2026-12-21T10:25:05+09:00",
-   "notes": "v1.0.1 — 메인 하단 카드에 중복으로 있던 버전·패키지·날짜 줄과 [업데이트 확인] 버튼·구분선을 제거하고 상단 바의 v1.0.1 배지 + [업데이트 확인] 한 곳만 남김. 하단 카드는 위젯 바탕(투명/실선/아날로그)과 [홈 화면 위젯 4종 미리보기 →] 유지. 레이아웃 외 기능 변화 없음 — 레트로 크림·에스프레소 알람 앱, 순수 Rust 코어(std only)가 반복 규칙(주간·2주 격주·월간 N주차/마지막주·1회성)·다음 울림·한국 공휴일(양력·음력 2024~2035·대체공휴일) 제외·카운트다운·업데이트 비교를 계산하고, Kotlin은 AlarmManager.setAlarmClock 정확한 알람·기본 알림/강한 알람(잠금화면 전체화면, 5분 미루기)·부팅 후 재등록·홈 화면 위젯 4종(2×1·4×1·4×2·4×4, 바탕 투명/실선/아날로그)·Compose UI·한 줄 가로 스냅 시간 휠을 담당. arm64-v8a libmyalarm_jni.so + Jetpack Compose. 약 7.3MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.1/my-alarm-1.0.1.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/my-alarm-v1.0.1",
-   "apk_size": 7264831,
-   "apk_sha256": "c9230026cabad2e48d155f14167e267b9c323e6900cec351bee5eef8b36e90f1",
+   "latest_version": "1.0.2",
+   "version_code": 3,
+   "updated_at": "2026-12-21T11:26:07+09:00",
+   "notes": "v1.0.2 — 시인성(가독성) 대폭 개선 + 시스템 다크/라이트 연동 화이트·블랙 2가지 고대비 테마(화이트 #FFFFFF/#F5F6F8·#111111/#333333, 블랙 #000000/#141416·#FFFFFF/#D8DCE2, 글자 크기 대폭 확대 — 메인 목록 시각 30sp·다음 알람 64sp·편집 48sp·강한 알람 86sp·위젯 확대). 강한 알람 단일화 — 기본/강한 알람 선택 UI 제거, 모든 알람이 항상 잠금화면 위 전체화면 AlarmActivity + 소리·진동 + [5분 미루기]/[끄기]로만 동작(저장 JSON strong:false 호환 유지, 실행은 항상 강한 알람), 메인·위젯의 강한 알람 배지 제거. 상·하단 시스템바 침범 제거 — statusBars/navigationBars/IME 인셋 정확 적용 + 테마에 맞춘 상태바·내비게이션바 아이콘 명암(화이트=어두운 아이콘, 블랙=밝은 아이콘), 위젯 미리보기 화면 스크롤·안전영역 고정. 편집 화면 시간 선택기를 세로 스냅 휠(시·분 3칸: 이전/현재/다음, 가운데 오렌지 강조 띠·28sp vs 이웃 18sp, 위아래 순환 스냅)로 변경(-1분/+1분 유지). 홈 화면 위젯 4종 가로·세로 자유 가변 크기(resizeMode=horizontal|vertical, minResize 110×40dp, maxResize 제한 없음) + onAppWidgetOptionsChanged 가 OPTION_APPWIDGET_MIN_WIDTH/HEIGHT(dp)를 읽어 2×1↔4×1↔4×2↔4×3/4×4 자동 전환, 폭·높이별 아이콘·라벨·줄 수·글자 크기 적응, 위젯도 시스템 다크/라이트 자동(values-night). 순수 Rust 코어 v1.0.2(std only). 단위 테스트 30개 + 위젯 가변 크기 시뮬레이션(25가지 dp 크기×화이트/블랙, 넘침·글자 잘림 없음·대비 4.5:1 이상 검증) 통과. 약 7.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.2/my-alarm-1.0.2.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/my-alarm-v1.0.2",
+   "apk_size": 7282403,
+   "apk_sha256": "d000af6a66dfff05f3c5461b15ca06fd320d3bd260e0a7f8728fe6bc7d2b6ef4",
    "source_note": "아직 GitHub 소스 저장소로 올리지 않음 — APK만 배포"
   },
   {
