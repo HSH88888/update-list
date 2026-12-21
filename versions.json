@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-21T12:27:00+09:00",
+ "updated_at": "2026-12-21T12:52:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -334,6 +334,23 @@
    "apk_size": 821229,
    "apk_sha256": "6a2068e1113acc7f05f6a81283bdb6316762267620a5144d5f533c2b69dd81ff",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
+  },
+  {
+   "id": "mybrowser-anti-adblock",
+   "name": "MyBrowser Anti AdBlock",
+   "subtitle": "광고 차단 특화 브라우저 — Brave adblock-rust (EasyList · List-KR)",
+   "category": "브라우저",
+   "source": "private",
+   "package": "com.hsh.mybrowser.adblock",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-21T12:52:00+09:00",
+   "notes": "v1.0.0 첫 배포 — MyBrowser-Anti(2.0.85-ag)에서 광고 차단(AdBlock)만 Brave adblock-rust 0.13.11로 업그레이드한 별도 앱(com.hsh.mybrowser.adblock, 기존 MyBrowser-Anti와 나란히 설치)입니다. 사용자 목록 adblock.txt + EasyList + List-KR(총 87,158규칙줄)을 하나의 adblock::Engine으로 적재, shouldInterceptRequest가 host만이 아니라 URL 경로 패턴·리소스 종류(Sec-Fetch-Dest/확장자)·발생 페이지(referer)로 판정(@@ 예외·$important 포함), AdBlock.pageScript가 페이지별 코스메틱 필터(url_cosmetic_resources·hidden_class_id_selectors, display:none!important, #@#·$generichide 예외)를 보강합니다. 아이콘 3안(검은 타일·흰 지구본·빨간 방패, adaptive+PNG), 전용 릴리스 키스토어. [업데이트 확인]은 update-list mybrowser-anti-adblock 항목을 봅니다. 나머지 UI·기능·자막·음성 명령은 2.0.85-ag 그대로. 약 4.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.0/mybrowser-anti-adblock-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.0",
+   "apk_size": 4524830,
+   "apk_sha256": "4de4a30f260c0bc06cf964248e24bf1e64141746df74717cf7f4e65467138cf2",
+   "source_note": "로컬 저장소(비공개) — GitHub 소스 저장소는 아직 만들지 않음, APK만 배포"
   },
   {
    "id": "diagrams-brain",

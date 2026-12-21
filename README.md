@@ -13,7 +13,7 @@
 |---|---|
 | 저장소 | **88개** (공개 72 · 비공개 16) |
 | 최근 7일 안에 푸시된 곳 | **26개** |
-| 여기서 배포 중인 앱 | **27개** (APK 26 · 버전만 1) |
+| 여기서 배포 중인 앱 | **28개** (APK 27 · 버전만 1) |
 | 분류 | 게임·실험 37 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
 | 데이터 기준 | 2026-12-19 12:53 KST |
 
@@ -24,6 +24,7 @@
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
 | **MyAlarm** | `com.hsh.myalarm` | 1.0.4 | 5 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.4/my-alarm-1.0.4.apk) | 2026-12-21 12:27 |
+| **MyBrowser Anti AdBlock** | `com.hsh.mybrowser.adblock` | 1.0.0 | 1 | 4.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.0/mybrowser-anti-adblock-1.0.0.apk) | 2026-12-21 12:52 |
 | **MyVision** | `com.hsh.myvision` | 1.0.0 | 1 | 7.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk) | 2026-12-20 15:29 |
 | **포커스폰 웹 (Force Phone Web)** | `com.focusphone.web` | 0.2.130-web | 130 | 2.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-web-v0.2.130/force-phone-web-0.2.130.apk) | 2026-12-20 11:11 |
 | **MyBrowser Upscaling** | `com.hsh.mybrowserupscale` | 1.0.0 | 1 | 7.1MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-browser-upscale-v1.0.0/my-browser-upscale-1.0.0.apk) | 2026-12-20 09:22 |
@@ -138,6 +139,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | HWP·PDF 뷰어 | `hwp-pdf-viewer-v1.3.1` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.2-build57` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.85` |
+| MyBrowser Anti AdBlock | `mybrowser-anti-adblock-v1.0.0` |
 | RustUsbNet | `rustusbnet-v2.0.12` |
 | 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.15` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
