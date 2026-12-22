@@ -13,7 +13,7 @@
 |---|---|
 | 저장소 | **88개** (공개 72 · 비공개 16) |
 | 최근 7일 안에 푸시된 곳 | **26개** |
-| 여기서 배포 중인 앱 | **28개** (APK 27 · 버전만 1) |
+| 여기서 배포 중인 앱 | **29개** (APK 28 · 버전만 1) |
 | 분류 | 게임·실험 37 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
 | 데이터 기준 | 2026-12-19 12:53 KST |
 
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **무음 카메라 (SilentCam)** | `com.hsh.silentcam` | 1.0.0 | 1 | 18.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/silent-cam-v1.0.0/silent-cam-1.0.0.apk) | 2026-12-22 09:35 |
 | **MyAlarm** | `com.hsh.myalarm` | 1.0.7 | 8 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.7/my-alarm-1.0.7.apk) | 2026-12-21 15:10 |
 | **MyBrowser Anti AdBlock** | `com.hsh.mybrowser.adblock` | 1.0.2 | 3 | 4.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.2/mybrowser-anti-adblock-1.0.2.apk) | 2026-12-22 08:54 |
 | **MyVision** | `com.hsh.myvision` | 1.0.0 | 1 | 7.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk) | 2026-12-20 15:29 |
@@ -124,6 +125,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| 무음 카메라 (SilentCam) | `silent-cam-v1.0.0` |
 | MyAlarm | `my-alarm-v1.0.7` |
 | MyVision | `my-vision-v1.0.0` |
 | 포커스폰 웹 (Force Phone Web) | `force-phone-web-v0.2.130` |

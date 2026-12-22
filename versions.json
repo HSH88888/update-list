@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-22T09:15:00+09:00",
+ "updated_at": "2026-12-22T09:40:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -19,6 +19,23 @@
   "홈·생활"
  ],
  "apps": [
+  {
+   "id": "silent-cam",
+   "name": "무음 카메라 (SilentCam)",
+   "subtitle": "순수 Rust 사진 처리 + 조용한 YUV 촬영 · 5안 파스텔 라벤더 아이콘",
+   "category": "사진·도구",
+   "source": "private",
+   "package": "com.hsh.silentcam",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-22T09:35:00+09:00",
+   "notes": "첫 배포 — 파스텔 라벤더 5안 아이콘(조용히 눈 감은 카메라)으로 만든 무음 카메라. 사진 처리 전부를 순수 Rust 코어(std only, 외부 크레이트 0)가 담당: YUV_420_888→NV21→RGB 변환, 센서 회전(0/90/180/270), 전면 좌우 미러, 구도 자르기(4:3·16:9·1:1·전체), 톤 보정(자연·밝게·선명: 가벼운 노이즈 억제+언샤프), 해상도 상한 축소(표준 최대 2560px), 4:2:0 베이스라인 JPEG 인코더(정수 DCT·표준 허프만, 품질 82/95), EXIF 정책(기본 제거 — 메타데이터 0, 끄면 촬영 시각·기기명만 담은 최소 EXIF, GPS는 어떤 설정에서도 저장 안 함), 캡처 상태 머신(타이머 OFF/3초/10초 카운트다운·연사·쿨다운), update-list 버전 비교, SHA-256. 조용한 촬영: 프리뷰는 Camera2 TEMPLATE_PREVIEW 반복 요청만, 셔터 순간에는 별도 YUV ImageReader로 TEMPLATE_STILL_CAPTURE 요청을 한 번 보내 프레임을 직접 받음 — MediaActionSound·레거시 android.hardware.Camera·takePicture·오디오 API 미사용(APK dex 0건). 화면: 전체 뷰파인더·플래시 OFF/TORCH·구도 4:3/16:9/1:1/전체·타이머 OFF/3초/10초·격자·버전 v1.0.0+[업데이트 확인](silent-cam)·큰 라벤더 무음 셔터·최근 사진 보기·전면/후면 전환·조용한 화면 어둡게·짧은 진동(기본 OFF)·설정 시트(EXIF 제거·저장 화질 표준/고화질·톤 보정)·인앱 APK 다운로드·SHA-256 검증·FileProvider 원탭 설치. Rust 15 + Android 18 테스트 통과. arm64-v8a libsilentcam_jni.so + Jetpack Compose. 약 18.8MB(minSdk 29)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/silent-cam-v1.0.0/silent-cam-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/silent-cam-v1.0.0",
+   "apk_size": 18811360,
+   "apk_sha256": "5b3a9ce49fbd5d01c195b156f10228872f46eecfe324e1fd5516aca32353485a",
+   "source_note": "아직 GitHub 소스 저장소로 올리지 않음(로컬 git 저장소만) — APK만 배포"
+  },
   {
    "id": "my-alarm",
    "name": "MyAlarm",
