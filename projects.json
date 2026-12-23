@@ -14,13 +14,13 @@
  },
  {
   "name": "Rust-llm-pet-gtp",
-  "description": "러스트 펫 GTP — 로봇 100명의 마을, 24시간 생활·경제 수리·건설 로봇·대통령 선거·데이터 내보내기 (4.8.0)",
+  "description": "러스트 펫 GTP · 해솔마을 로봇 100대, 솔빛산과 4인승 케이블카 (4.7.1)",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-16T05:37:48Z",
-  "pushed_at": "2026-12-19T00:12:16Z",
-  "latest_release": "v4.8.0-build4",
-  "latest_release_at": "2026-12-19T00:09:01Z",
+  "pushed_at": "2026-12-23T14:49:14Z",
+  "latest_release": "v4.7.1",
+  "latest_release_at": "2026-12-23T14:49:14Z",
   "category": "앱·도구",
   "url": "https://github.com/HSH88888/Rust-llm-pet-gtp",
   "days_since_push": 0
