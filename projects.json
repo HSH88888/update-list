@@ -14,13 +14,13 @@
  },
  {
   "name": "Rust-llm-pet-gtp",
-  "description": "러스트 펫 GTP · 해솔마을 로봇 100대, 솔빛산과 4인승 케이블카 (4.7.1)",
+  "description": "러스트 펫 GTP · 해솔과 미래시 로봇 200대, 철도와 가족 (5.0.0)",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-16T05:37:48Z",
-  "pushed_at": "2026-12-23T14:49:14Z",
-  "latest_release": "v4.7.1",
-  "latest_release_at": "2026-12-23T14:49:14Z",
+  "pushed_at": "2026-12-23T15:59:25Z",
+  "latest_release": "v5.0.0",
+  "latest_release_at": "2026-12-23T15:59:25Z",
   "category": "앱·도구",
   "url": "https://github.com/HSH88888/Rust-llm-pet-gtp",
   "days_since_push": 0

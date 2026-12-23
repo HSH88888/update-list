@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-23T23:49:32+09:00",
+ "updated_at": "2026-12-24T00:59:25+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -408,20 +408,20 @@
   {
    "id": "rust-llm-pet-gtp",
    "name": "러스트 펫 GTP",
-   "subtitle": "해솔마을 로봇 100대 · 솔빛산과 4인승 케이블카",
+   "subtitle": "해솔과 미래시의 로봇 200대",
    "category": "LLM·판단",
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "4.7.1",
-   "version_code": 471,
-   "updated_at": "2026-12-23T14:49:14Z",
-   "notes": "해솔마을 100대 원본 4.7.1입니다. 이미 4.7.1이면 재설치할 필요가 없습니다. 서명이 다른 33대판에는 덮어 설치할 수 없습니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/73bd4d2fed839567aee239bfc8de25724a9c9389/downloads/Haesol-100-4.7.1-arm64.apk",
-   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.7.1",
-   "apk_size": 2557566,
-   "apk_sha256": "3e2db6d8e5562d0383838b68be38518f78b5e4204c873096e31bc036737fc7cb",
-   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v4.7.1"
+   "latest_version": "5.0.0",
+   "version_code": 500,
+   "updated_at": "2026-12-23T15:59:25Z",
+   "notes": "해솔과 미래시 200대, 열차·버스 교류, 가족 탄생과 백그라운드 요약 처리. 4.7.1과 같은 서명입니다. 저장 형식이 변경되므로 업데이트 전 백업을 권장합니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/cb2a6bf4155373889bc5d84421a4288eb37c4b67/downloads/Haesol-100-5.0.0-arm64.apk",
+   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v5.0.0",
+   "apk_size": 2643643,
+   "apk_sha256": "51febdb95d8a8cfaf1f9531076f4e4affa20e70e02569215a7eb636659c61d40",
+   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v5.0.0"
   },
   {
    "id": "rust-brain",
