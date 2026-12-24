@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-24T12:45:00+09:00",
+ "updated_at": "2026-12-24T13:18:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -342,14 +342,14 @@
    "repo": "https://github.com/HSH88888/my-browser-antigravity",
    "source": "private",
    "package": "com.hsh.mybrowser.antigravity",
-   "latest_version": "2.0.86-ag",
-   "version_code": 86,
-   "updated_at": "2026-12-24T03:45:00Z",
-   "notes": "AI 질문 창 입력줄([물어볼 글] 오른쪽·[보내기] 왼쪽)에 둥근 🔊 버튼 — 톡 누르면 가장 최근 AI 답변을 문장마다 차례로 끝까지 읽어 주고(재생 중 ⏹·보라색, 다시 누르면 정지), 답변이 비면 입력칸 글을 대신 읽습니다. 길게 누르면 설정 카드 — TTS 엔진 3종(구글 번역 음성 MP3 기본 · 구글 음성 서비스 · 기기 기본 TTS), 읽기 속도 0.75×·0.9×·1.0×·1.2×, 문장 터치 발음 ON/OFF(기본 켜짐 — 답변 문장을 톡 누르면 그 문장만 읽고 링크·버튼은 그대로 눌려요). 언어 자동 감지(한국어·영어·일본어·중국어), 실패 시 기기 TTS 자동 폴백. 새 독립 모듈 AiSpeak.java(ThemeHelper·FullscreenBar·VideoControls 무수정). 포함: 2.0.85 더보기 [업데이트 확인] 칩, 2.0.82~84 주소창 즐겨찾기 드롭다운·편집 모드",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.86/MyBrowser-Anti-2.0.86.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.86",
-   "apk_size": 824616,
-   "apk_sha256": "38549942d50ff4082b223b5761ead3d19e187b6a649f60bfaf8170d555e611ce",
+   "latest_version": "2.0.88-ag",
+   "version_code": 88,
+   "updated_at": "2026-12-24T04:18:00Z",
+   "notes": "AI 답변 듣기 UI 업그레이드(English 1000 스크린샷 반영) + 설정 진입 추가 — ① AI 질문 창 머리줄(✦ AI 질문 … ✕)의 ✕ 바로 왼쪽에 [🔊 전체 듣기] 필 버튼(재생 중 [⏹ 정지]·보라색, 길게=설정). 입력줄의 작은 🔊 아이콘은 빼서 [물어볼 글] 입력칸이 줄 가득 넓어짐(좁은 화면 글자 잘림 해결). ② 답변 문장마다 점선 밑줄 + 문장 끝에 작은 🔊 아이콘 버튼(탭하면 그 문장만 읽기, 링크·버튼·입력칸·탭 바·유저 질문 말풍선 제외, 스트리밍 새 문장 자동 부착, 지금 읽는 문장은 옅은 보라 강조, 문장 터치 OFF면 원복). ③ AI 버튼 길게(또는 더보기 › 도구 › AI 질문 설정) 카드 맨 위 🔊 AI 소리 듣기 설정 줄을 누르면 소리 설정이 바로 열림 — TTS 엔진 3종(구글 번역 음성 MP3 기본 · 구글 음성 서비스 · 기기 기본 TTS)을 ◉/○ 라디오·✓ 선택됨 배지로 표시, 미설치 엔진도 고를 수 있고 안내 문구 표시 · 읽기 속도 0.75×·0.9×·1.0×·1.2× · 문장 터치 발음 ON/OFF. 새 독립 모듈 AiSpeak.java(ThemeHelper·FullscreenBar·VideoControls 무수정). 포함: 2.0.86 AI 답변 듣기·TTS 3종, 2.0.85 더보기 [업데이트 확인] 칩, 2.0.82~84 주소창 즐겨찾기 드롭다운·편집 모드 (빌드 #87은 새 테스트 좌표 문제로 실패, #88에서 수정 빌드)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.88/MyBrowser-Anti-2.0.88.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.88",
+   "apk_size": 827832,
+   "apk_sha256": "69f09168626edcdfc4f2b3782b9051631114e65a0827f526cecb319e28ea3188",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
