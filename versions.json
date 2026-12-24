@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-24T10:45:00+09:00",
+ "updated_at": "2026-12-24T12:45:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -342,14 +342,14 @@
    "repo": "https://github.com/HSH88888/my-browser-antigravity",
    "source": "private",
    "package": "com.hsh.mybrowser.antigravity",
-   "latest_version": "2.0.85-ag",
-   "version_code": 85,
-   "updated_at": "2026-12-20T01:21:23Z",
-   "notes": "더보기 맨 아래 버전 줄에 [업데이트 확인] 칩 — 누르면 update-list에서 최신 버전 확인(최신이면 토스트 / 새 버전이면 변경사항 카드·[다운로드] → DownloadManager 알림으로 설치). 주소창 즐겨찾기 드롭다운(2.0.82 삼성 인터넷 스타일 격자·1,000개 이상 스크롤·실시간 필터·폴더/편집 · 2.0.83 2줄 제목 잘림 수정·격자 그대로 편집 모드 빨간 ✕ 즉시 삭제 · 2.0.84 편집 중 삭제해도 보던 스크롤 위치 유지) 포함",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.85/MyBrowser-Anti-2.0.85.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.85",
-   "apk_size": 821229,
-   "apk_sha256": "6a2068e1113acc7f05f6a81283bdb6316762267620a5144d5f533c2b69dd81ff",
+   "latest_version": "2.0.86-ag",
+   "version_code": 86,
+   "updated_at": "2026-12-24T03:45:00Z",
+   "notes": "AI 질문 창 입력줄([물어볼 글] 오른쪽·[보내기] 왼쪽)에 둥근 🔊 버튼 — 톡 누르면 가장 최근 AI 답변을 문장마다 차례로 끝까지 읽어 주고(재생 중 ⏹·보라색, 다시 누르면 정지), 답변이 비면 입력칸 글을 대신 읽습니다. 길게 누르면 설정 카드 — TTS 엔진 3종(구글 번역 음성 MP3 기본 · 구글 음성 서비스 · 기기 기본 TTS), 읽기 속도 0.75×·0.9×·1.0×·1.2×, 문장 터치 발음 ON/OFF(기본 켜짐 — 답변 문장을 톡 누르면 그 문장만 읽고 링크·버튼은 그대로 눌려요). 언어 자동 감지(한국어·영어·일본어·중국어), 실패 시 기기 TTS 자동 폴백. 새 독립 모듈 AiSpeak.java(ThemeHelper·FullscreenBar·VideoControls 무수정). 포함: 2.0.85 더보기 [업데이트 확인] 칩, 2.0.82~84 주소창 즐겨찾기 드롭다운·편집 모드",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.86/MyBrowser-Anti-2.0.86.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.86",
+   "apk_size": 824616,
+   "apk_sha256": "38549942d50ff4082b223b5761ead3d19e187b6a649f60bfaf8170d555e611ce",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
