@@ -43,7 +43,7 @@
 | **HWP·PDF 뷰어** | `com.hsh.hwpviewer` | 1.3.1 | 10 | 925KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/hwp-pdf-viewer-v1.3.1/hwp-pdf-viewer-v1.3.1.apk) | 2026-12-19 07:56 |
 | **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 5.0.0 | 500 | 2.64MB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/cb2a6bf4155373889bc5d84421a4288eb37c4b67/downloads/Haesol-100-5.0.0-arm64.apk) | 2026-12-24 00:59 |
 | **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.2.2 | 422 | 2.4MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.2-build57/Rust-llm-pet-v4.2.2-build57.apk) | 2026-12-16 16:05 |
-| **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.89-ag | 89 | 808KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.89/MyBrowser-Anti-2.0.89.apk) | 2026-12-24 17:28 |
+| **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.90-ag | 90 | 808KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.90/MyBrowser-Anti-2.0.90.apk) | 2026-12-24 18:07 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
 | **MyTape Player** | `com.hsh.mytapeplayer` | 1.1.19 | 30 | 8.7MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mytape-player-v1.1.19/MyTape-Player-1.1.19.apk) | 2026-12-16 09:55 |
 | **무전기 (Walkie)** | `com.hsh.walkie.server` | 1.0.1 | 2 | 265KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/walkie-v1.0.1/WalkieServer-v1.0.1.apk) | 2026-12-13 20:12 |
@@ -140,7 +140,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | MDIR | `mdir-v1.0.35` |
 | HWP·PDF 뷰어 | `hwp-pdf-viewer-v1.3.1` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.2-build57` |
-| 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.89` |
+| 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.90` |
 | MyBrowser Anti AdBlock | `mybrowser-anti-adblock-v1.0.2` |
 | RustUsbNet | `rustusbnet-v2.0.12` |
 | 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.15` |
