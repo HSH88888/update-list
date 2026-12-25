@@ -14,13 +14,13 @@
  },
  {
   "name": "bird-paradise",
-  "description": "새들의 낙원 — 인형 새가 네 개의 섬을 날아다니는 모험 게임, 새 꾸미기 (순수 Rust, 1.0.2)",
+  "description": "새들의 낙원 — 인형 새가 네 섬에서 새 40종을 만나는 모험 게임, 새 도감·새 꾸미기 (순수 Rust, 1.0.3)",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-25T06:49:44Z",
-  "pushed_at": "2026-12-25T07:16:26Z",
-  "latest_release": "v1.0.2",
-  "latest_release_at": "2026-12-25T07:16:27Z",
+  "pushed_at": "2026-12-25T09:52:05Z",
+  "latest_release": "v1.0.3",
+  "latest_release_at": "2026-12-25T09:52:06Z",
   "category": "게임·실험",
   "url": "https://github.com/HSH88888/bird-paradise",
   "days_since_push": 0
