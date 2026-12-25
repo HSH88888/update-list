@@ -13,6 +13,19 @@
   "days_since_push": 0
  },
  {
+  "name": "bird-paradise",
+  "description": "새들의 낙원 — 인형 새가 네 계절 섬을 날아다니는 모험 게임, 새 꾸미기 (순수 Rust, 1.0.1)",
+  "visibility": "public",
+  "language": "Rust",
+  "created_at": "2026-12-25T06:49:44Z",
+  "pushed_at": "2026-12-25T06:52:05Z",
+  "latest_release": "v1.0.1",
+  "latest_release_at": "2026-12-25T06:52:05Z",
+  "category": "게임·실험",
+  "url": "https://github.com/HSH88888/bird-paradise",
+  "days_since_push": 0
+ },
+ {
   "name": "Rust-llm-pet-gtp",
   "description": "러스트 펫 GTP · 주민 200대, 대통령 선거와 새봄마을 건설, 유람선 순환 (5.3.0)",
   "visibility": "public",

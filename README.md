@@ -11,10 +11,10 @@
 
 | | |
 |---|---|
-| 저장소 | **88개** (공개 72 · 비공개 16) |
+| 저장소 | **89개** (공개 73 · 비공개 16) |
 | 최근 7일 안에 푸시된 곳 | **26개** |
-| 여기서 배포 중인 앱 | **29개** (APK 28 · 버전만 1) |
-| 분류 | 게임·실험 37 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
+| 여기서 배포 중인 앱 | **30개** (APK 29 · 버전만 1) |
+| 분류 | 게임·실험 38 · 앱·도구 42 · LLM·판단 뇌 6 · 자동매매 3 |
 | 데이터 기준 | 2026-12-19 12:53 KST |
 
 ## 앱 최신 버전
@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **새들의 낙원 (Bird Paradise)** | `com.birdparadise.app` | 1.0.1 | 1 | 800KB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/acffac9ea0d26dac74efe90fb13615ad97d1b122/downloads/Bird-Paradise-1.0.1.apk) | 2026-12-25 15:53 |
 | **무음 카메라 (SilentCam)** | `com.hsh.silentcam` | 1.0.0 | 1 | 18.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/silent-cam-v1.0.0/silent-cam-1.0.0.apk) | 2026-12-22 09:35 |
 | **MyAlarm** | `com.hsh.myalarm` | 1.0.7 | 8 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.7/my-alarm-1.0.7.apk) | 2026-12-21 15:10 |
 | **MyBrowser Anti AdBlock** | `com.hsh.mybrowser.adblock` | 1.0.2 | 3 | 4.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.2/mybrowser-anti-adblock-1.0.2.apk) | 2026-12-22 08:54 |
@@ -125,6 +126,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| 새들의 낙원 | 파일 `downloads/Bird-Paradise-1.0.1.apk` |
 | 무음 카메라 (SilentCam) | `silent-cam-v1.0.0` |
 | MyAlarm | `my-alarm-v1.0.7` |
 | MyVision | `my-vision-v1.0.0` |
