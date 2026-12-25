@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-24T18:07:00+09:00",
+ "updated_at": "2026-12-25T09:04:12+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -413,15 +413,15 @@
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "5.0.0",
-   "version_code": 500,
-   "updated_at": "2026-12-23T15:59:25Z",
-   "notes": "해솔과 미래시 200대, 열차·버스 교류, 가족 탄생과 백그라운드 요약 처리. 4.7.1과 같은 서명입니다. 저장 형식이 변경되므로 업데이트 전 백업을 권장합니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/cb2a6bf4155373889bc5d84421a4288eb37c4b67/downloads/Haesol-100-5.0.0-arm64.apk",
-   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v5.0.0",
-   "apk_size": 2643643,
-   "apk_sha256": "51febdb95d8a8cfaf1f9531076f4e4affa20e70e02569215a7eb636659c61d40",
-   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v5.0.0"
+   "latest_version": "5.3.0",
+   "version_code": 530,
+   "updated_at": "2026-12-25T00:04:12Z",
+   "notes": "주민 200대 대통령 선거와 새봄마을 공동 건설, 미래시 중앙공원과 야간 외출, 순환열차와 세 항구 유람선 탑승. 5.0.0과 동일한 서명이며 저장 형식 변경으로 설치 전 백업을 권장합니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/c5124a13fcff1cf5734352d09691b93afb24ca6b/downloads/RustPet-GTP-5.3.0-arm64.apk",
+   "release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v5.3.0",
+   "apk_size": 2676533,
+   "apk_sha256": "525ae3608ebfe8837fded374f550bb0189f7c3d4ff85e8e6913ad4fc705c2d11",
+   "source_release_url": "https://github.com/HSH88888/Rust-llm-pet-gtp/releases/tag/v5.3.0"
   },
   {
    "id": "rust-brain",

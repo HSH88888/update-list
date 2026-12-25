@@ -41,7 +41,7 @@
 | **캡처 드로우 (CaptureDraw)** | `com.hsh.photodraw` | 1.4.2 | 8 | 157KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/capture-draw-v1.4.2/CaptureDraw-v1.4.2.apk) | 2026-12-20 17:33 |
 | **MDIR** | `com.hsh.mdir` | 1.0.35 | 36 | 1.6MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mdir-v1.0.35/mdir-v1.0.35-docviewer.apk) | 2026-12-19 07:56 |
 | **HWP·PDF 뷰어** | `com.hsh.hwpviewer` | 1.3.1 | 10 | 925KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/hwp-pdf-viewer-v1.3.1/hwp-pdf-viewer-v1.3.1.apk) | 2026-12-19 07:56 |
-| **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 5.0.0 | 500 | 2.64MB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/cb2a6bf4155373889bc5d84421a4288eb37c4b67/downloads/Haesol-100-5.0.0-arm64.apk) | 2026-12-24 00:59 |
+| **러스트 펫 GTP** | `com.hsh88888.rustpet.gtp` | 5.3.0 | 530 | 2.68MB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/c5124a13fcff1cf5734352d09691b93afb24ca6b/downloads/RustPet-GTP-5.3.0-arm64.apk) | 2026-12-25 09:04 |
 | **러스트 펫 (Gemini 판)** | `com.hsh88888.rustpet.gemini` | 4.2.2 | 422 | 2.4MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rust-llm-pet-v4.2.2-build57/Rust-llm-pet-v4.2.2-build57.apk) | 2026-12-16 16:05 |
 | **내 브라우저 (MyBrowser Anti)** | `com.hsh.mybrowser.antigravity` | 2.0.90-ag | 90 | 808KB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.90/MyBrowser-Anti-2.0.90.apk) | 2026-12-24 18:07 |
 | **Diagram Brain** | `com.hsh.diagrambrain` | 2.1.4 | 12 | 56.8MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/diagrams-brain-v2.1.4-build7/Diagrams-Brain-2.1.4-build7.apk) | 2026-12-15 02:44 |
