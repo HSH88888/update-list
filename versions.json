@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-25T15:53:39+09:00",
+ "updated_at": "2026-12-25T16:18:14+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -23,20 +23,20 @@
   {
    "id": "bird-paradise",
    "name": "새들의 낙원 (Bird Paradise)",
-   "subtitle": "인형 새가 날아다니는 네 계절 섬 모험",
+   "subtitle": "인형 새가 날아다니는 네 개의 섬 모험",
    "category": "게임",
    "repo": "https://github.com/HSH88888/bird-paradise",
    "source": "public",
    "package": "com.birdparadise.app",
-   "latest_version": "1.0.1",
-   "version_code": 1,
-   "updated_at": "2026-12-25T06:53:39Z",
-   "notes": "첫 배포 — 인형 새가 되어 봄·여름·가을·겨울이 한곳에 있는 네 계절 섬을 자유롭게 날아다니는 모험 게임. 새 친구 넷, 금빛 깃털 40개, 바람 고리, 상승기류, 노을 엔딩. 새 추가(모양·질감·눈·부리·색·이름), 섬 고르기(구름봉·불꽃산·초승달 섬은 준비 중), 보이는 거리 조절. 섬·비행·판단·그림 계산은 순수 Rust, 인터넷 권한 없음. 이 목록의 APK는 고정 서명이라 다음 판을 덮어 설치할 수 있습니다(게임 저장소 릴리스의 1.0.1 은 임시 서명이라 섞어 설치되지 않음).",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/acffac9ea0d26dac74efe90fb13615ad97d1b122/downloads/Bird-Paradise-1.0.1.apk",
-   "release_url": "https://github.com/HSH88888/bird-paradise/releases/tag/v1.0.1",
-   "apk_size": 800001,
-   "apk_sha256": "d56033d1e1aea12a04055d05ed6f22b4755e6ed0603f291520cbb0b347727232",
-   "source_release_url": "https://github.com/HSH88888/bird-paradise/releases/tag/v1.0.1"
+   "latest_version": "1.0.2",
+   "version_code": 2,
+   "updated_at": "2026-12-25T07:18:14Z",
+   "notes": "섬 3개 추가 — 구름봉 섬(설산·폭포 협곡·등대), 불꽃산 섬(하늘 호수·용암 벌판·온천·밀림), 초승달 섬(산호 바다·야자 숲·꼬마 섬들·등대). 섬마다 새 친구 4마리(모두 16마리)와 금빛 깃털 40개, 진행 기록은 섬별 저장. 카메라가 나뭇잎에 파묻히던 문제 수정. 이 목록의 1.0.1 과 같은 고정 서명이라 덮어 설치됩니다(게임 저장소 릴리스의 APK 는 임시 서명이라 섞어 설치되지 않음).",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/3786d431f2290a6a766ef65d6899d7362fcfe5b6/downloads/Bird-Paradise-1.0.2.apk",
+   "release_url": "https://github.com/HSH88888/bird-paradise/releases/tag/v1.0.2",
+   "apk_size": 904785,
+   "apk_sha256": "7d4125e3b0f3dfd214b7a6aa5f6ab6e63471f10f963c61f7a40eac4b320829cf",
+   "source_release_url": "https://github.com/HSH88888/bird-paradise/releases/tag/v1.0.2"
   },
   {
    "id": "silent-cam",
