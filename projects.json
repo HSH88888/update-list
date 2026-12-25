@@ -14,7 +14,7 @@
  },
  {
   "name": "bird-paradise",
-  "description": "새들의 낙원 — 인형 새가 네 섬에서 새 40종을 만나는 모험 게임, 새 도감·새 꾸미기 (순수 Rust, 1.0.3)",
+  "description": "새들의 낙원 — 인형 새의 네 섬 모험과 새 100종이 사는 낙원 섬, 새 도감·새 꾸미기 (순수 Rust, 1.0.4)",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-25T06:49:44Z",
