@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-26T05:28:00.231Z",
+ "updated_at": "2026-12-26T05:49:08Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -21,6 +21,24 @@
   "교육"
  ],
  "apps": [
+  {
+   "id": "person-3d",
+   "name": "3D 인물 (Person 3D)",
+   "subtitle": "캐릭터를 고르고 옷을 갈아입히며 움직이는 3D 인물",
+   "category": "게임",
+   "repo": "https://github.com/HSH88888/person-3d",
+   "source": "private",
+   "package": "com.hsh.person3d",
+   "latest_version": "1.2.0",
+   "version_code": 4,
+   "updated_at": "2026-12-26T05:49:08Z",
+   "notes": "하나 3D 캐릭터 추가, 카메라가 머리 위부터 발밑까지 끝까지 돌고 확대 범위 확대, 치마·원피스 안 속바지. 캐릭터 8가지, 옷 69벌과 타이즈·양말 5가지, 동작 9가지, 관절 조종, 조명 5가지. 동작·빛 계산과 옷 재단은 Rust. 인터넷 연결 안 함. Android 9 이상. 가상 폰에서 실행 확인, 옷 갈아입기는 실기기 미검증.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/692ae50de8310d8a0bc7da4c46b51b23e7ce5ae2/downloads/Person-3D-1.2.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/692ae50de8310d8a0bc7da4c46b51b23e7ce5ae2/downloads/Person-3D-1.2.0.apk",
+   "apk_size": 17110748,
+   "apk_sha256": "2837bb8fb94b574f25647603afd5838cfed84658f8258b61e3a38e67aab1fb0b",
+   "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
+  },
   {
    "id": "seoyeon-study",
    "name": "서연이 학습",

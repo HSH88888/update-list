@@ -23,6 +23,7 @@
 
 | 앱 | 패키지 | 버전 | versionCode | 크기 | 소스 | APK | 릴리스 |
 |---|---|---|---|---|---|---|---|
+| **3D 인물 (Person 3D)** | `com.hsh.person3d` | 1.2.0 | 4 | 17.1MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/692ae50de8310d8a0bc7da4c46b51b23e7ce5ae2/downloads/Person-3D-1.2.0.apk) | 2026-12-26 14:49 |
 | **새들의 낙원 (Bird Paradise)** | `com.birdparadise.app` | 1.0.4 | 4 | 1510KB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/d1ea4d9c5355f4c9290d74d3736393e37517b871/downloads/Bird-Paradise-1.0.4.apk) | 2026-12-26 01:35 |
 | **무음 카메라 (SilentCam)** | `com.hsh.silentcam` | 1.0.0 | 1 | 18.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/silent-cam-v1.0.0/silent-cam-1.0.0.apk) | 2026-12-22 09:35 |
 | **MyAlarm** | `com.hsh.myalarm` | 1.0.7 | 8 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.7/my-alarm-1.0.7.apk) | 2026-12-21 15:10 |
@@ -126,6 +127,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 
 | 앱 | 태그 |
 |---|---|
+| 3D 인물 | 파일 `downloads/Person-3D-1.2.0.apk` |
 | 새들의 낙원 | 파일 `downloads/Bird-Paradise-1.0.4.apk` |
 | 무음 카메라 (SilentCam) | `silent-cam-v1.0.0` |
 | MyAlarm | `my-alarm-v1.0.7` |
