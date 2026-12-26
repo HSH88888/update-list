@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-25T18:54:08+09:00",
+ "updated_at": "2026-12-26T04:39:43.754Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -17,9 +17,27 @@
   "LLM·판단",
   "자동매매",
   "홈·생활",
-  "게임"
+  "게임",
+  "교육"
  ],
  "apps": [
+  {
+   "id": "seoyeon-study",
+   "name": "서연이 학습",
+   "subtitle": "분수 피자 연구소와 선의 탐험 교실 · 구글 번역 음성 해설",
+   "category": "교육",
+   "source": "private",
+   "package": "com.hsh.seoyeonstudy",
+   "latest_version": "1.0.0",
+   "version_code": 1,
+   "updated_at": "2026-12-26T04:39:43.754Z",
+   "notes": "첫 배포: 분수·선분·반직선·직선 그림 조작, 24문제 퀴즈와 즉시 해설·유형별 점검, 오답 복습, 최근 점수 기기 저장. 온라인 구글 번역 음성 MP3(기존 MyBrowser Anti 방식, 해설만 전송), 오프라인 한국어 기기 TTS 대체, 속도 선택·정지. 교육 웹 콘텐츠는 앱 안에 포함되어 오프라인 사용 가능. Android 8 이상. 구글 MP3 응답 및 APK 서명 검증, 실기기 동작 미검증.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/c43961ea58e9ecdbefe29ee8a84bff6bb594baeb/downloads/Seoyeon-Study-1.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/c43961ea58e9ecdbefe29ee8a84bff6bb594baeb/downloads/Seoyeon-Study-1.0.0.apk",
+   "apk_size": 45812,
+   "apk_sha256": "11762da07784527a2bed6260a62e95d608b15102f31f5a63487abb8c8af7123e",
+   "source_note": "앱 소스는 로컬에 보관 중. 별도 GitHub 저장소 생성 대기."
+  },
   {
    "id": "bird-paradise",
    "name": "새들의 낙원 (Bird Paradise)",
