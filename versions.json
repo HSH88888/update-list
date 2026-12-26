@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-26T12:18:01Z",
+ "updated_at": "2026-12-26T15:25:42Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -21,6 +21,24 @@
   "교육"
  ],
  "apps": [
+  {
+   "id": "bird-heaven",
+   "name": "새천국 (Bird Heaven)",
+   "subtitle": "새가 되어 섬에서 쉬며 다른 사람의 새와 만나는 온라인 쉼터",
+   "category": "게임",
+   "repo": "https://github.com/HSH88888/bird-heaven",
+   "source": "public",
+   "package": "com.birdheaven.app",
+   "latest_version": "1.0.4",
+   "version_code": 4,
+   "updated_at": "2026-12-26T15:25:42Z",
+   "notes": "첫 배포. 새 100종 중에서 고르거나 직접 만든 새로 들어가면, 새가 스스로 돌아다니며 모이를 먹고 다른 새와 인사함. 직접 날 수도 있음. 모두의 섬(고르는 인사말)과 초대 코드로 들어가는 친구 섬(자유 채팅). 웹사이트 https://bird-heaven.saecheonguk.workers.dev 를 전체 화면으로 여는 앱이라, 섬을 고치면 다시 설치하지 않아도 반영됨. 인터넷 연결 필요. Android 9 이상. 임시 서명이라 다음 APK 가 나오면 지우고 설치해야 할 수 있음. 실기기 미검증.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/e25c6ea05f0c87e35191e439efb6b65880d85bb1/downloads/Bird-Heaven-1.0.4.apk",
+   "release_url": "https://github.com/HSH88888/bird-heaven/releases/tag/v1.0.4",
+   "apk_size": 91432,
+   "apk_sha256": "fdfed474ec67c5cde6a9d7589dc7485e492842c2b7a846ae0d3bb387dee34d9c",
+   "source_release_url": "https://github.com/HSH88888/bird-heaven/releases/tag/v1.0.4"
+  },
   {
    "id": "person-3d",
    "name": "3D 인물 (Person 3D)",
