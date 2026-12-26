@@ -2,7 +2,7 @@
  {
   "name": "bird-heaven",
   "description": "새천국 — 새가 되어 섬에서 쉬며 다른 사람의 새와 만나는 온라인 쉼터 (Rust, 1.0.4)",
-  "visibility": "public",
+  "visibility": "private",
   "language": "Rust",
   "created_at": "2026-12-26T14:52:15Z",
   "pushed_at": "2026-12-26T15:25:42Z",
