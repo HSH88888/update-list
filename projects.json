@@ -1,13 +1,13 @@
 [
  {
   "name": "bird-heaven",
-  "description": "새천국 — 새가 되어 섬에서 쉬며 다른 사람의 새와 만나는 온라인 쉼터 (Rust, 1.0.4)",
+  "description": "새천국 — 새가 되어 섬에서 쉬며 다른 사람의 새와 만나는 온라인 쉼터 (Rust, 1.0.6)",
   "visibility": "private",
   "language": "Rust",
   "created_at": "2026-12-26T14:52:15Z",
-  "pushed_at": "2026-12-26T15:25:42Z",
-  "latest_release": "v1.0.4",
-  "latest_release_at": "2026-12-26T15:25:42Z",
+  "pushed_at": "2026-12-26T23:33:50Z",
+  "latest_release": "v1.0.6",
+  "latest_release_at": "2026-12-26T23:33:50Z",
   "category": "게임·실험",
   "url": "https://github.com/HSH88888/bird-heaven",
   "days_since_push": 0
