@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-26T11:12:11Z",
+ "updated_at": "2026-12-26T12:18:01Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -29,14 +29,14 @@
    "repo": "https://github.com/HSH88888/person-3d",
    "source": "private",
    "package": "com.hsh.person3d",
-   "latest_version": "1.3.0",
-   "version_code": 6,
-   "updated_at": "2026-12-26T11:12:11Z",
-   "notes": "실사 캐릭터의 머리를 공개 표준 얼굴 모형(GNM Head, Apache 2.0)으로 교체, 얼굴 탭 추가(얼굴·눈·코·입 막대 20개, 피부·입술·눈동자색, 추천 얼굴, 되돌리기, 값 복사), 얼굴은 밝게 두고 그림자는 턱 아래와 목에만, 하나 3D 입 둘레 줄무늬와 셔츠 깃 점선 수정. 캐릭터 9가지, 옷 69벌과 타이즈·양말 5가지, 동작 9가지. 인터넷 연결 안 함. Android 9 이상. 실기기 미검증.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/c1caf3d017327e73df16ce92696635d1fc04f46e/downloads/Person-3D-1.3.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/c1caf3d017327e73df16ce92696635d1fc04f46e/downloads/Person-3D-1.3.0.apk",
-   "apk_size": 22858744,
-   "apk_sha256": "29c88a98d5c3fd5bfa8c6c41da78af17bd7bf412566049aca740174d80d56c37",
+   "latest_version": "1.3.1",
+   "version_code": 7,
+   "updated_at": "2026-12-26T12:18:01Z",
+   "notes": "그림 캐릭터의 머리도 공개 표준 얼굴 모형(GNM Head, Apache 2.0)으로 교체해 비스듬히 볼 때 울퉁불퉁하던 볼 윤곽과 눈 옆 틈을 고침, 얼굴 탭(막대 20개, 피부·입술·눈동자색, 추천 얼굴)을 실사와 그림 모두에서 사용. 캐릭터 9가지, 옷 69벌과 타이즈·양말 5가지, 동작 9가지. 인터넷 연결 안 함. Android 9 이상. 1.3.1은 실기기 미검증.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/3cda11ce557b4d73977005259179a81ceb48475f/downloads/Person-3D-1.3.1.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/3cda11ce557b4d73977005259179a81ceb48475f/downloads/Person-3D-1.3.1.apk",
+   "apk_size": 21843143,
+   "apk_sha256": "47f1ec03435bfd1be2322cdb1237f663541221100660b0286d9f75e35e333bfa",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
