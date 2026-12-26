@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-26T05:49:08Z",
+ "updated_at": "2026-12-26T06:05:14Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -29,14 +29,14 @@
    "repo": "https://github.com/HSH88888/person-3d",
    "source": "private",
    "package": "com.hsh.person3d",
-   "latest_version": "1.2.0",
-   "version_code": 4,
-   "updated_at": "2026-12-26T05:49:08Z",
-   "notes": "하나 3D 캐릭터 추가, 카메라가 머리 위부터 발밑까지 끝까지 돌고 확대 범위 확대, 치마·원피스 안 속바지. 캐릭터 8가지, 옷 69벌과 타이즈·양말 5가지, 동작 9가지, 관절 조종, 조명 5가지. 동작·빛 계산과 옷 재단은 Rust. 인터넷 연결 안 함. Android 9 이상. 가상 폰에서 실행 확인, 옷 갈아입기는 실기기 미검증.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/692ae50de8310d8a0bc7da4c46b51b23e7ce5ae2/downloads/Person-3D-1.2.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/692ae50de8310d8a0bc7da4c46b51b23e7ce5ae2/downloads/Person-3D-1.2.0.apk",
-   "apk_size": 17110748,
-   "apk_sha256": "2837bb8fb94b574f25647603afd5838cfed84658f8258b61e3a38e67aab1fb0b",
+   "latest_version": "1.2.3",
+   "version_code": 5,
+   "updated_at": "2026-12-26T06:05:14Z",
+   "notes": "그림 캐릭터의 얼굴을 어느 각도에서나 하나로 고정, 턱·목 그림자가 조명 방향을 따라 움직임, 손·팔·다리를 공개 인체 모형(MakeHuman, CC0) 바탕으로 교체, 반바지·치마 속으로 살이 비치던 문제 수정, 카메라가 몸과 옷 안으로 들어가지 않음. 캐릭터 8가지, 옷 69벌과 타이즈·양말 5가지, 동작 9가지. 인터넷 연결 안 함. Android 9 이상. 실기기 미검증.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/163865e3a3a9a737c97ada0679dd610ede850bb1/downloads/Person-3D-1.2.3.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/163865e3a3a9a737c97ada0679dd610ede850bb1/downloads/Person-3D-1.2.3.apk",
+   "apk_size": 21859041,
+   "apk_sha256": "18cbb1eb4616f98b5bb3fca16ce06345265d2353c6cf0e3720ba6f99e2767036",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
