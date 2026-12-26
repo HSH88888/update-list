@@ -13,6 +13,19 @@
   "days_since_push": 0
  },
  {
+  "name": "seoyeon-study",
+  "description": "초등 수학 그림 학습 앱",
+  "visibility": "private",
+  "language": "HTML",
+  "created_at": "2026-12-26T05:27:16Z",
+  "pushed_at": "2026-12-26T05:27:49Z",
+  "latest_release": null,
+  "latest_release_at": null,
+  "category": "앱·도구",
+  "url": "https://github.com/HSH88888/seoyeon-study",
+  "days_since_push": 0
+ },
+ {
   "name": "bird-paradise",
   "description": "새들의 낙원 — 인형 새의 네 섬 모험과 새 100종이 사는 낙원 섬, 새 도감·새 꾸미기 (순수 Rust, 1.0.4)",
   "visibility": "public",
