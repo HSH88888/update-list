@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-26T04:39:43.754Z",
+ "updated_at": "2026-12-26T05:28:00.231Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -36,7 +36,8 @@
    "release_url": "https://github.com/HSH88888/update-list/blob/c43961ea58e9ecdbefe29ee8a84bff6bb594baeb/downloads/Seoyeon-Study-1.0.0.apk",
    "apk_size": 45812,
    "apk_sha256": "11762da07784527a2bed6260a62e95d608b15102f31f5a63487abb8c8af7123e",
-   "source_note": "앱 소스는 로컬에 보관 중. 별도 GitHub 저장소 생성 대기."
+   "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포",
+   "repo": "https://github.com/HSH88888/seoyeon-study"
   },
   {
    "id": "bird-paradise",
