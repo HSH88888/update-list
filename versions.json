@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-26T23:33:50Z",
+ "updated_at": "2026-12-27T02:39:00Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -431,17 +431,18 @@
    "name": "MyBrowser Anti AdBlock",
    "subtitle": "광고 차단 특화 브라우저 — Brave adblock-rust (EasyList · List-KR)",
    "category": "브라우저",
-   "source": "private",
+   "source": "public",
+   "repo": "https://github.com/HSH88888/Mybrowser-anti-adblock",
    "package": "com.hsh.mybrowser.adblock",
-   "latest_version": "1.0.2",
-   "version_code": 3,
-   "updated_at": "2026-12-22T08:54:05+09:00",
-   "notes": "v1.0.2 — 더보기(⋮) 첫 화면(바둑판은 자주 쓰는 것)에 「광고 데이터 추출」 버튼을 넣었습니다. 광고가 뜬 화면에서 한 번 누르면 ① 기본 정보(시각 KST·앱 버전·페이지 주소·제목·광고 차단 켬/끔·필터 목록 규칙 줄 수·코스메틱 CSS 상태) ② 최근 네트워크 요청 최신 300건(막음/통과·종류·호스트·발생 페이지·이유·정리한 주소, 누적 전체/막음/통과) ③ 페이지의 iframe(최대 30개)과 광고 의심 DOM(script/img/a/div/ins/aside, 합쳐 최대 80개: 태그·id·class·src/href·크기·보임) + 주입된 광고 숨김 style 태그(myb-adblock-css) 규칙/길이를 한 글(.txt)로 뽑아 클립보드에 바로 복사하고 [클립보드 복사]·[파일 저장/공유] 카드를 띄웁니다. 공유는 파일(.txt)과 글을 함께 보내며 cacheDir/share를 ShareProvider content://로 엽니다. 주소의 쿼리 값(토큰)·#조각·아이디:비밀번호는 지우고 헤더(쿠키·Authorization)는 기록하지 않습니다. 1.0.1 웹뷰 IO 스레드 핫픽스는 그대로. 약 4.3MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.2/mybrowser-anti-adblock-1.0.2.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.2",
-   "apk_size": 4524830,
-   "apk_sha256": "82a18363740b21e00f19bb5d6668748c916c21ba1c868ade0cc2cee40bec91a1",
-   "source_note": "로컬 저장소(비공개) — GitHub 소스 저장소는 아직 만들지 않음, APK만 배포"
+   "latest_version": "1.0.3",
+   "version_code": 4,
+   "updated_at": "2026-12-27T11:39:00+09:00",
+   "notes": "v1.0.3 — 유튜브 광고 즉시 넘기기. 유튜브가 자기 도메인 안에서 부르는 광고 경로(||youtube.com/api/stats/ads·||youtube.com/ytcs/adview·||youtube.com/ytcs/adinteraction·||youtube.com/pagead/)를 광고 차단이 켜져 있을 때만 막고, 플레이어 광고 스크립트(/s/player/.../ad.js)는 빈 스크립트(application/javascript, 200 OK, /* blocked */)로 대신 돌려줍니다. 유튜브 페이지에는 yt_ad_scrub.js를 넣어 /youtubei/v1/player·/get_watch 응답의 광고 칸(adPlacements·playerAds·adSlots·adBreakHeartbeatParams·adBreakParams, 중첩 playerResponse 포함)을 지우고, .ad-showing·.ad-interrupting·보이는 .ytp-ad-player-overlay가 뜬 순간 음소거(끝나면 원래 muted 복원)·currentTime=duration·보이는 건너뛰기/닫기 버튼 클릭을 합니다. 광고 데이터 추출의 DOM JSON에 ytAd(스크럽 횟수·지금 광고 여부)가 남습니다. 1.0.1 웹뷰 IO 스레드 핫픽스 유지. 약 4.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.3/mybrowser-anti-adblock-1.0.3.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.3",
+   "apk_size": 4527968,
+   "apk_sha256": "3d4c389371b1b521f79016503d7849a3e4cc505954acf10a58f6e98ef3b53483",
+   "source_note": "공개 소스 저장소 https://github.com/HSH88888/Mybrowser-anti-adblock — APK는 update-list 릴리스에서 배포"
   },
   {
    "id": "diagrams-brain",
