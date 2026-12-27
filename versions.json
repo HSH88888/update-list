@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-27T02:39:00Z",
+ "updated_at": "2026-12-27T04:29:00Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -434,14 +434,14 @@
    "source": "public",
    "repo": "https://github.com/HSH88888/Mybrowser-anti-adblock",
    "package": "com.hsh.mybrowser.adblock",
-   "latest_version": "1.0.3",
-   "version_code": 4,
-   "updated_at": "2026-12-27T11:39:00+09:00",
-   "notes": "v1.0.3 — 유튜브 광고 즉시 넘기기. 유튜브가 자기 도메인 안에서 부르는 광고 경로(||youtube.com/api/stats/ads·||youtube.com/ytcs/adview·||youtube.com/ytcs/adinteraction·||youtube.com/pagead/)를 광고 차단이 켜져 있을 때만 막고, 플레이어 광고 스크립트(/s/player/.../ad.js)는 빈 스크립트(application/javascript, 200 OK, /* blocked */)로 대신 돌려줍니다. 유튜브 페이지에는 yt_ad_scrub.js를 넣어 /youtubei/v1/player·/get_watch 응답의 광고 칸(adPlacements·playerAds·adSlots·adBreakHeartbeatParams·adBreakParams, 중첩 playerResponse 포함)을 지우고, .ad-showing·.ad-interrupting·보이는 .ytp-ad-player-overlay가 뜬 순간 음소거(끝나면 원래 muted 복원)·currentTime=duration·보이는 건너뛰기/닫기 버튼 클릭을 합니다. 광고 데이터 추출의 DOM JSON에 ytAd(스크럽 횟수·지금 광고 여부)가 남습니다. 1.0.1 웹뷰 IO 스레드 핫픽스 유지. 약 4.3MB",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.3/mybrowser-anti-adblock-1.0.3.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.3",
+   "latest_version": "1.0.4",
+   "version_code": 5,
+   "updated_at": "2026-12-27T13:29:00+09:00",
+   "notes": "v1.0.4 — 유튜브 로딩 4~6초 지연 수정. 1.0.3은 광고 차단이 100% 동작했지만 static.doubleclick.net/instream/ad_status.js 와 googleads.g.doubleclick.net/pagead/id 가 빈 text/plain 으로 막혀 플레이어가 실패로 보고 재시도하며 영상 시작이 4~6초 늦었습니다. 이제 Brave처럼 200 OK 서로게이트로 돌려줍니다 — ad_status.js → application/javascript 200 OK window.google_ad_status = 1;, pagead/id → application/json 200 OK {} (둘 다 Access-Control-Allow-Origin: * · Cache-Control: no-store, doubleclick.net 하위 도메인에서만, 광고 차단이 켜져 있을 때만 adblock-rust 판정보다 먼저). 남아 있던 측정 핑 ||youtube.com/measurement/follow_on/ 도 함께 막습니다. 광고 데이터 추출의 차단 이유에 서로게이트 ad_status.js (200 OK) · 서로게이트 pagead/id (200 OK)로 남습니다. 1.0.3의 유튜브 광고 즉시 넘기기(자체 광고 경로 차단·ad.js 빈 스크립트·yt_ad_scrub.js)와 1.0.1 웹뷰 스레드 핫픽스·1.0.2 광고 데이터 추출은 그대로. 약 4.3MB",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.4/mybrowser-anti-adblock-1.0.4.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-adblock-v1.0.4",
    "apk_size": 4527968,
-   "apk_sha256": "3d4c389371b1b521f79016503d7849a3e4cc505954acf10a58f6e98ef3b53483",
+   "apk_sha256": "81b4076b09f4f530ebcb89b0434a3d7863635e67da0edbf776333a83a0463d65",
    "source_note": "공개 소스 저장소 https://github.com/HSH88888/Mybrowser-anti-adblock — APK는 update-list 릴리스에서 배포"
   },
   {
