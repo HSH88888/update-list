@@ -28,7 +28,7 @@
 | **새들의 낙원 (Bird Paradise)** | `com.birdparadise.app` | 1.0.7 | 7 | 1533KB | 공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/98d47c650105e2b3441fe25a588d6e5d073787c9/downloads/Bird-Paradise-1.0.7.apk) | 2026-12-26 21:40 |
 | **무음 카메라 (SilentCam)** | `com.hsh.silentcam` | 1.0.0 | 1 | 18.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/silent-cam-v1.0.0/silent-cam-1.0.0.apk) | 2026-12-22 09:35 |
 | **MyAlarm** | `com.hsh.myalarm` | 1.0.7 | 8 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-alarm-v1.0.7/my-alarm-1.0.7.apk) | 2026-12-21 15:10 |
-| **MyBrowser Anti AdBlock** | `com.hsh.mybrowser.adblock` | 1.0.7 | 8 | 4.3MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.7/mybrowser-anti-adblock-1.0.7.apk) | 2026-12-27 14:38 |
+| **MyBrowser Anti AdBlock** | `com.hsh.mybrowser.adblock` | 1.0.8 | 9 | 4.3MB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-adblock-v1.0.8/mybrowser-anti-adblock-1.0.8.apk) | 2026-12-27 21:16 |
 | **MyVision** | `com.hsh.myvision` | 1.0.0 | 1 | 7.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-vision-v1.0.0/my-vision-1.0.0.apk) | 2026-12-20 15:29 |
 | **포커스폰 웹 (Force Phone Web)** | `com.focusphone.web` | 0.2.130-web | 130 | 2.9MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-web-v0.2.130/force-phone-web-0.2.130.apk) | 2026-12-20 11:11 |
 | **MyBrowser Upscaling** | `com.hsh.mybrowserupscale` | 1.0.0 | 1 | 7.1MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-browser-upscale-v1.0.0/my-browser-upscale-1.0.0.apk) | 2026-12-20 09:22 |
@@ -147,7 +147,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | HWP·PDF 뷰어 | `hwp-pdf-viewer-v1.3.1` |
 | 러스트 펫 (Gemini 판) | `rust-llm-pet-v4.2.2-build57` |
 | 내 브라우저 (MyBrowser Anti) | `mybrowser-anti-2.0.90` |
-| MyBrowser Anti AdBlock | `mybrowser-anti-adblock-v1.0.7` |
+| MyBrowser Anti AdBlock | `mybrowser-anti-adblock-v1.0.8` |
 | RustUsbNet | `rustusbnet-v2.0.12` |
 | 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.15` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
