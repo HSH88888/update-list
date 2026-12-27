@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-27T04:29:00Z",
+ "updated_at": "2026-12-27T14:21:07Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -308,14 +308,14 @@
    "repo": "https://github.com/HSH88888/mytape-player-claude",
    "source": "private",
    "package": "com.hsh.mytapeclaude",
-   "latest_version": "2.0.2",
-   "version_code": 202,
-   "updated_at": "2026-12-18T07:25:00+09:00",
-   "notes": "스킨을 쉽게 만들도록 처음부터 다시 짠 새 MyTape (예전 앱과 나란히 설치). 만들기 화면 반반(두 손가락 확대·그림 단추·되돌리기), 화면 배경(색·사진·움직이는 배경 6가지), 아래 판 색 고르기 고침, 스캔을 뒤에서 처리(튕김 방지), 꺼지면 까닭을 기록에 남김, 그림 메모리 절약, 주황 아이콘",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/a6ea2c97b8dfff728848c0528bb998a6328eb02f/downloads/MyTape-Claude-2.0.2.apk",
-   "apk_size": 8479285,
-   "apk_sha256": "398c61481d1f832c49d8511479148c5648b7f61bdbe5a1d6ae3634192a3c224e",
+   "latest_version": "2.1.0",
+   "version_code": 210,
+   "updated_at": "2026-12-27T14:21:07Z",
+   "notes": "새 스킨 방식(재질·빛·판형 4가지·실사 테이프 사진·움직임), 샴페인 하이파이 스킨, 새 만들기 화면, SKIN 창에서 스킨 4종 받기",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/2743243026188720b587878613d9ee147ac35401/downloads/MyTape-Claude-2.1.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/2743243026188720b587878613d9ee147ac35401/downloads/MyTape-Claude-2.1.0.apk",
+   "apk_size": 8900769,
+   "apk_sha256": "121cc29d7cf5fc6f3565b70d13e821bc1ac22c5f2e05898ce5dce6a0fed25413",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
