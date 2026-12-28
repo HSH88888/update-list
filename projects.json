@@ -66,11 +66,11 @@
  },
  {
   "name": "Rust-llm-pet-gtp",
-  "description": "러스트 펫 GTP · 주민 200대, 대통령 선거와 새봄마을 건설, 유람선 순환 (5.3.0)",
+  "description": "러스트 펫 GTP · 스타쉽·메카질라 젓가락 캐치, 에코 헥사 우주 거주지, 수덕사 스님 로봇, 달빛 정원 마을·하늘공항 (5.9.9)",
   "visibility": "public",
   "language": "Rust",
   "created_at": "2026-12-16T05:37:48Z",
-  "pushed_at": "2026-12-25T00:03:58Z",
+  "pushed_at": "2026-12-28T09:37:41Z",
   "latest_release": "v5.3.0",
   "latest_release_at": "2026-12-25T00:03:58Z",
   "category": "앱·도구",
