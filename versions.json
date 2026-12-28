@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-28T13:42:43Z",
+ "updated_at": "2026-12-28T13:51:37Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -416,14 +416,14 @@
    "repo": "https://github.com/HSH88888/my-browser-antigravity",
    "source": "private",
    "package": "com.hsh.mybrowser.antigravity",
-   "latest_version": "2.0.90-ag",
-   "version_code": 90,
-   "updated_at": "2026-12-24T09:07:00Z",
-   "notes": "AI 질문 슬림 TTS 바(2.0.90 — 실기기 피드백) — ① 머리줄은 ✦ AI 질문 · [🔊 전체 듣기]/[⏹ 정지] · [✕] 만 남기고(2.0.89 엔진·속도 알약 제거), 머리줄 바로 아래 슬림 `TTS:` 바 2줄(각 30dp+1dp 구분선=61dp, 약간 깊은 보라 바탕+하단 구분선, AI 질문 모드일 때만·번역 창 숨김). ② 2-a 줄: `TTS:` + 설정창과 같은 정확한 풀네임 고대비 알약 [구글 번역 음성 (MP3)] → 탭마다 구글 번역 음성 (MP3) → 구글 음성 서비스 → 기기 기본 TTS 순환(줄임말 없음, 토스트 동일, aiAccent 바탕·1dp 테두리·굵게). 가장 긴 풀네임 기준 고정 최소 폭(setMinWidth)이라 바꿔도 폭·슬라이더가 흔들리지 않음 + `탭해 변경 ▾` 힌트. ③ 2-b 줄: `속도` + SeekBar(weight=1, max=6 7스냅 0.75×·0.9×·1.0×·1.2×·1.5×·2.0×·3.0×, 보라 강조색 트랙·썸) + `1.0×` 42dp 고정 라벨. 좌우로 끌면 숫자가 실시간으로 바뀌고 손 뗄 때 Prefs.AI_SPEAK_RATE 저장 + `속도 …` 토스트. 슬라이더 ACTION_DOWN 에서 requestDisallowInterceptTouchEvent(true) — 패널 드래그와 충돌 방지. ④ 360dp 화면에서도 슬라이더 조작 폭 ≥ 150dp(Pure.sliderWidthDp/sliderFits), 풀네임 알약 잘림 없음(ttsBarFits 360·344dp ✓). ⑤ 기존 점선 밑줄·문장 끝 🔊 아이콘·재생 문장 강조·길게 showSettings()·AI 질문 설정의 `🔊 AI 소리 듣기 설정` 줄·7단계 속도·0.5~3.0 클램프 그대로. ThemeHelper·FullscreenBar·VideoControls 무수정(Translate 1줄: addTtsBar(panelHead)). 포함: 2.0.89 머리줄 알약·속도 7단계, 2.0.88 AI 답변 듣기 UI, 2.0.86 전체 듣기·TTS 3종, 2.0.85 업데이트 확인",
-   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.90/MyBrowser-Anti-2.0.90.apk",
-   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.90",
-   "apk_size": 827836,
-   "apk_sha256": "0a7c0b9f550bbc27f32cc7bf9ab86f08b358e484725696db7a615a87fc1cd7dc",
+   "latest_version": "2.0.91-ag",
+   "version_code": 91,
+   "updated_at": "2026-12-28T13:51:37Z",
+   "notes": "유튜브 무광고·소리 복원 이식(MyBrowser Anti AdBlock 1.0.10 그대로) — ① 유튜브에 처음부터 광고를 배정하지 않게: /youtubei/v1/player·get_watch 요청 본문(일반 영상 · 쇼츠 제외 · lactMilliseconds 보존)에 params=eAFgAQ 를 걸고 appInstallData 제거, 응답 JSON 글의 adPlacements→no_ads · adSlots→no_ads_slots · playerAds→no_ads_player 키 이름만 치환(adBreak* 보존), ytInitialPlayerResponse 정리. ② 소리 복원: 패치한 videoId(최근 30개) 영상 응답만 muteOnStart:true→false (미리보기·호버는 그대로 무음). ③ 유튜브 자체 광고 경로(api/stats/ads · ytcs/adview · ytcs/adinteraction · pagead/ · measurement/follow_on/) 차단 + ad_status.js·pagead/id 200 OK 서로게이트 + ad.js 원본 통과. ④ 광고가 새면 음소거·끝 직전 이동·16배속·건너뛰기 클릭 최후 안전망(원래 mute·배속 복원). ⑤ 첫 영상 자동 새로고침·광고 새로고침 주입은 꺼 둠(광고 차단을 끄면 예전대로). ThemeHelper·FullscreenBar·VideoControls·MainActivity 0줄 · rust 엔진(libmybengine.so) 그대로 · adblock-rust 없음. APK 831KB · 서명 2.0.90과 동일 · 실기기 유튜브 미검증(흉내 페이지 Playwright·V8 하네스 통과)",
+   "apk_url": "https://github.com/HSH88888/update-list/releases/download/mybrowser-anti-2.0.91/MyBrowser-Anti-2.0.91.apk",
+   "release_url": "https://github.com/HSH88888/update-list/releases/tag/mybrowser-anti-2.0.91",
+   "apk_size": 851130,
+   "apk_sha256": "c7376674a9ac9b570684ba23375a08ff0c70181fc997be2d4ed201cd36836020",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
