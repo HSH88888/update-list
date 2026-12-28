@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-28T13:51:37Z",
+ "updated_at": "2026-12-28T23:40:04Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -308,14 +308,14 @@
    "repo": "https://github.com/HSH88888/mytape-player-claude",
    "source": "private",
    "package": "com.hsh.mytapeclaude",
-   "latest_version": "2.1.0",
-   "version_code": 210,
-   "updated_at": "2026-12-27T14:21:07Z",
-   "notes": "새 스킨 방식(재질·빛·판형 4가지·실사 테이프 사진·움직임), 샴페인 하이파이 스킨, 새 만들기 화면, SKIN 창에서 스킨 4종 받기",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/2743243026188720b587878613d9ee147ac35401/downloads/MyTape-Claude-2.1.0.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/2743243026188720b587878613d9ee147ac35401/downloads/MyTape-Claude-2.1.0.apk",
-   "apk_size": 8900769,
-   "apk_sha256": "121cc29d7cf5fc6f3565b70d13e821bc1ac22c5f2e05898ce5dce6a0fed25413",
+   "latest_version": "2.1.1",
+   "version_code": 211,
+   "updated_at": "2026-12-28T23:40:04Z",
+   "notes": "유튜브 광고 로직을 MyBrowser Anti AdBlock 1.0.10 방식으로 교체 — 광고 없는 요청·응답 정리·소리 복원, 광고 길 막기, 페이지보다 먼저 심기. 예전 광고 넘기기와 30초 새로고침은 제거. 실기기 유튜브 미검증",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/dba9a3879891d4f730b48f859905dee6483a9096/downloads/MyTape-Claude-2.1.1.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/dba9a3879891d4f730b48f859905dee6483a9096/downloads/MyTape-Claude-2.1.1.apk",
+   "apk_size": 8913572,
+   "apk_sha256": "46e5a969280131ab7f35630cfcb66482f67bd422f89531ade7bbca12d69de36e",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
   },
   {
