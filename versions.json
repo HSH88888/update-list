@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-29T11:10:24Z",
+ "updated_at": "2026-12-30T07:20:00+09:00",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -21,6 +21,22 @@
   "교육"
  ],
  "apps": [
+  {
+   "id": "value-invest-100",
+   "name": "가치투자 100",
+   "subtitle": "시총 100 기업 · 적정 가격 · 버핏의 질문",
+   "category": "투자",
+   "source": "private",
+   "package": "com.hsh.darttop100.value",
+   "latest_version": "3.0.0",
+   "version_code": 30,
+   "updated_at": "2026-12-30T07:20:00+09:00",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/baf1e3c9823b1154a00f276871fd2b738d2ee8e9/downloads/ValueInvest-3.0.0.apk",
+   "release_url": "https://github.com/HSH88888/update-list/tree/main/downloads",
+   "apk_size": 1602272,
+   "apk_sha256": "a5a8bd2bf374799632da1db3c1420c59f901b465faf0d139742a29494bab459e",
+   "notes": "적정 가격 범위와 안전마진, 회사 점수, 버핏의 질문과 재무제표에서 찾기, 값 바꿔 보기, 관심 기업 목표 가격 알림, 한국투자증권 시세 연결(주문 기능 없음). DART 인증키가 필요합니다."
+  },
   {
    "id": "bird-heaven",
    "name": "새천국 (Bird Heaven)",
