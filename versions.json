@@ -3,7 +3,7 @@
  "owner": "HSH88888",
  "hub": "https://github.com/HSH88888/update-list",
  "pages": "https://hsh88888.github.io/update-list/",
- "updated_at": "2026-12-28T23:40:04Z",
+ "updated_at": "2026-12-29T11:10:24Z",
  "how_to_use": {
   "fetch": "https://raw.githubusercontent.com/HSH88888/update-list/main/versions.json",
   "rule": "apps[]에서 id 또는 package 로 찾아 latest_version·version_code 를 비교하고 apk_url 로 내려받는다. version_code 가 앱의 versionCode 보다 크면 새 버전이다."
@@ -488,14 +488,14 @@
    "repo": "https://github.com/HSH88888/Rust-llm-pet-gtp",
    "source": "public",
    "package": "com.hsh88888.rustpet.gtp",
-   "latest_version": "5.9.9",
-   "version_code": 599,
-   "updated_at": "2026-12-28T13:42:43Z",
-   "notes": "스타쉽 2단 분리와 메카질라 젓가락 캐치(2기 120초 연속 사이클), 에코 헥사 유리 돔 우주 거주지와 1인칭 로켓 탑승 3시점, 수덕사 스님 로봇 3기, 달빛 정원 마을 50마리(총 300마리), 외곽 공항철도·하늘공항역과 여객기 1인칭 탑승, 오리배·한국어 대화 UI·소비 버그 수정. 5.4.0 이후 판과 같은 서명(67024ff3…)이라 5.3.0에서 올릴 때는 앱을 지우고 설치해야 합니다.",
-   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/4a5e1d9ba29e8054f254c7f747c34695ab5bc6b0/downloads/RustPet-GTP-5.9.9-arm64.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/4a5e1d9ba29e8054f254c7f747c34695ab5bc6b0/downloads/RustPet-GTP-5.9.9-arm64.apk",
-   "apk_size": 3031342,
-   "apk_sha256": "28347de8123d91cd4a00b87b5f67258475ed307957818b9117151ef84a3b6c13"
+   "latest_version": "5.9.18",
+   "version_code": 608,
+   "updated_at": "2026-12-29T11:10:24Z",
+   "notes": "금융허브 중앙역(6번째 정차역)과 센트럴파크·검정 우주, 도로 복원·전 시설 WebAudio 효과음, 맨해튼 마천루 102동·야경 모드, 지구 궤도 1바퀴 비행, 관광 헬기 2기·1인칭 조종석, 전용 궤도 발사대·발사장, 11.6배 우주 마을+5가지 우주 활동+setRGB 크래시 수정, 한옥 강변 마을 100채·로봇 400마리. 5.4.0 이후 판과 같은 서명(67024ff3…)이라 덮어 설치할 수 있고, 5.3.0 이하는 앱을 지우고 설치해야 합니다.",
+   "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/29a17f5cb3f31e44c777c7f71f21124c7d8d8dfa/downloads/RustPet-GTP-5.9.18-arm64.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/29a17f5cb3f31e44c777c7f71f21124c7d8d8dfa/downloads/RustPet-GTP-5.9.18-arm64.apk",
+   "apk_size": 3230889,
+   "apk_sha256": "c62dfd1b5ca7519d2477804e91a4f412feb4cb0a0b47f68e648ff8a7d4fbfd81"
   },
   {
    "id": "rust-brain",
