@@ -36,7 +36,7 @@
 | **MyControl** | `com.hsh.mycontrol` | 1.0.0 | 1 | 7.3MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/my-control-v1.0.0/my-control-1.0.0.apk) | 2026-12-19 12:53 |
 | **English 1000** | `com.hsh.english1000` | 1.0.5 | 6 | 8.6MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/english-1000-v1.0.5/english-1000-1.0.5.apk) | 2026-12-20 09:31 |
 | **가치투자 100** | `com.hsh.darttop100.value` | 3.0.0 | 30 | 1.6MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/baf1e3c9823b1154a00f276871fd2b738d2ee8e9/downloads/ValueInvest-3.0.0.apk) | 2026-12-30 07:20 |
-| **MyTape Claude** | `com.hsh.mytapeclaude` | 2.1.1 | 211 | 8.5MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/dba9a3879891d4f730b48f859905dee6483a9096/downloads/MyTape-Claude-2.1.1.apk) | 2026-12-29 08:40 |
+| **MyTape Claude** | `com.hsh.mytapeclaude` | 2.1.2 | 212 | 8.5MB | 비공개 | [내려받기](https://raw.githubusercontent.com/HSH88888/update-list/b2fd640379cd44e330eb7ccaaf5613b6c111566e/downloads/MyTape-Claude-2.1.2.apk) | 2027-01-01 13:00 |
 | **포커스폰 (Force Phone)** | `com.focusphone` | 0.2.132 | 132 | 2.8MB | 비공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/force-phone-v0.2.132/force-phone-0.2.132.apk) | 2026-12-20 15:41 |
 | **RustUsbNet** | `com.hsh.usbnet` | 2.0.12 | 18 | 341KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/rustusbnet-v2.0.12/RustUsbNet-v2.0.12.apk) | 2026-12-16 11:46 |
 | **폰투폰테더링 (PhoneToPhoneTether)** | `com.hsh.p2ptether` | 2.0.15 | 21 | 594KB | 공개 | [내려받기](https://github.com/HSH88888/update-list/releases/download/p2ptether-v2.0.15/PhoneToPhoneTether-v2.0.15.apk) | 2026-12-16 13:05 |
@@ -154,7 +154,7 @@ let json = ureq::get("https://raw.githubusercontent.com/HSH88888/update-list/mai
 | 폰투폰테더링 (PhoneToPhoneTether) | `p2ptether-v2.0.15` |
 | Diagram Brain | `diagrams-brain-v2.1.4-build7` |
 | 가치투자 100 | 파일 `downloads/ValueInvest-3.0.0.apk` |
-| MyTape Claude | 파일 `downloads/MyTape-Claude-2.1.1.apk` |
+| MyTape Claude | 파일 `downloads/MyTape-Claude-2.1.2.apk` |
 | MyTape Player | `mytape-player-v1.1.19` |
 | 무전기 (Walkie) | `walkie-v1.0.1` |
 | 업비트 자동매매 | `upbit-auto-trading-v2.0.1` |
