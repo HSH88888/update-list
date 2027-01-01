@@ -329,7 +329,7 @@
    "updated_at": "2027-01-01T13:00:15+09:00",
    "notes": "백그라운드 재생을 내 브라우저(MyBrowser Anti) 방식으로 변경 — 네이버 지도 길 안내 때 노래가 멈추던 문제 수정(다른 앱 마이크 감지 기본 끔, 0.9초마다 억지로 다시 틀던 동작 제거), 안내가 끝나면 이어서 재생, 화면이 꺼져도 와이파이 유지. 실기기 미검증",
    "apk_url": "https://raw.githubusercontent.com/HSH88888/update-list/b2fd640379cd44e330eb7ccaaf5613b6c111566e/downloads/MyTape-Claude-2.1.2.apk",
-   "release_url": "https://github.com/HSH88888/update-list/blob/dba9a3879891d4f730b48f859905dee6483a9096/downloads/MyTape-Claude-2.1.1.apk",
+   "release_url": "https://github.com/HSH88888/update-list/blob/b2fd640379cd44e330eb7ccaaf5613b6c111566e/downloads/MyTape-Claude-2.1.2.apk",
    "apk_size": 8915643,
    "apk_sha256": "cb4dc284253cb50064d39ab0446ec70aa89938936bafba9d607af4dea8eb34cd",
    "source_note": "비공개 저장소 — 소스는 공개하지 않고 APK만 배포"
